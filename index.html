@@ -36,7 +36,7 @@
         if (j.ok) later(ok, j.v, uo); else later(bad, new Error(j.e || 'The ERP said no'), uo);
       })
       .catch(function (e) {
-        if (e && e.name === 'TypeError') e = new Error('Could not reach the ERP. Check the internet and try again. If it keeps happening, tell the ERP admin.');
+        if (e && e.name === 'TypeError') e = new Error('Could not reach the ERP (check the internet and try again; if it keeps happening, tell the ERP admin)');
         later(bad, e instanceof Error ? e : new Error(String(e)), uo);
       });
   }
