@@ -91,7 +91,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · Index (HTML file) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · Index (HTML file) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -110,9 +110,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.8.1 · 26-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.9 · 27-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3484 lines, longest 568 (line 2247)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3498 lines, longest 568 (line 2248)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1132,6 +1132,9 @@ body.v9auth-on{overflow:hidden}
 .v9a-card.fm .v9a-fl{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#475569;margin:16px 0 7px}
 .v9a-fl .fn{width:20px;height:20px;border-radius:6px;background:#EEF2FF;color:#4338CA;display:grid;place-items:center;font-size:11px;letter-spacing:0}
 .v9a-fl em{color:#E11D48;font-style:normal}
+.v9a-nm{margin:0 0 16px}
+.v9a-nm .v9a-okb{margin-bottom:14px}
+.v9a-nm .v9a-fl{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#475569;margin:0 0 7px}
 .v9a-fi{display:flex;align-items:center;gap:10px;height:48px;border-radius:12px;border:2px solid #CBD5E1;padding:0 12px;background:#fff}
 .v9a-fi+.v9a-fi{margin-top:8px}
 .v9a-fi:focus-within{border-color:#6366F1;box-shadow:0 0 0 4px rgba(99,102,241,.14)}
@@ -1487,7 +1490,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v9.8.1 · 26-Nov-2026</p>
+<p class="bver">Index v9.9 · 27-Nov-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1502,7 +1505,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v9.8.1 · 26-Nov-2026</p>
+<p class="bver">Index v9.9 · 27-Nov-2026</p>
 </div>
 </div>
 </main>
@@ -1815,7 +1818,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v9.8.1 · 26-Nov-2026';
+const APP_VER = 'v9.9 · 27-Nov-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -4053,6 +4056,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v9.9', '27-Nov-2026', 'No approval for new people: with Mail Settings › Approval for new people = Off, a company email that is not on the list opens the ERP straight away after the code (view only, no Excel). The first time, the code page asks for their full name once. No admin or boss approval, no form; User Manage and the Activity Log keep the record (NEW).'],
     ['v9.8.1', '26-Nov-2026', 'Short screens (a laptop zoomed in, a small laptop, a phone turned sideways): the Not billed list and the Remarks list keep their room. The top part of those two boxes takes less space, and the box scrolls when the screen is very short.'],
     ['v9.8', '26-Nov-2026', 'Indinno (ITPL): Mark billed / Not billable in the Unbilled DN register too, the same way as Zenexel. Its marks are saved in the same DN Override tab of the All Company ERP Setting sheet, with ITPL in the COMPANY column.'],
     ['v9.7', '26-Nov-2026', 'Zenexel: Mark billed / Not billable in the Unbilled DN register, as for N.G. Brothers. A mark is saved in the DN Override tab of the All Company ERP Setting sheet and takes the DN out of the unbilled list everywhere; Undo for 15 seconds. Only the admin, and sub admins with MARK BILLED Yes, see the buttons.'],
@@ -4529,7 +4533,7 @@ setInterval(() => { if (GAS && !document.hidden && !LOAD[S.co] && !MARKING && !M
 
 
  
-const V9A = { scr: '', email: '', masked: '', resendAt: 0, rt: 0, busy: false, can: false, step: 1, ft: '', fi: null, bt: '', ba: '', b: null, poll: 0 };
+const V9A = { scr: '', email: '', masked: '', resendAt: 0, rt: 0, busy: false, can: false, step: 1, ft: '', fi: null, bt: '', ba: '', b: null, poll: 0, isNew: false, nm: '' };
 let LOGQ = { q: [], v: null, key: '', fk: '', tm: 0 };
 const v9Ls = { get(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {   } } };
 function v9Boot() {
@@ -4772,7 +4776,7 @@ function v9Screen(scr, o) {
       'Enter your email. A new code will come to it.'}</p>${v9Flash(o)}${v9MailBox(s.email)}<button type="button" class="v9a-btn" data-a="send">Send code ${ic('send', 18)}</button>${rec}</div>` + v9Foot();
   if (scr === 'code' || scr === 'ucode') return v9Top('sm') + `<div class="v9a-card">${scr === 'ucode'
       ? `<div class="v9a-okb"><span class="v9a-oi">${ic('checkc', 22, 2.2)}</span><div><b>Approved</b><span>${esc(o && o.approved ? o.approved : 'Both approvals are done.')} A code was sent to your email.</span></div></div>`
-      : `<button type="button" class="v9a-back" data-a="change">${ic('chevL', 16, 2.4)}Use a different email</button>`}<h2>Enter the code</h2><p>We sent a 6-digit code to <b>${esc(s.masked)}</b></p>${v9Flash(o)}${v9Otp(
+      : `<button type="button" class="v9a-back" data-a="change">${ic('chevL', 16, 2.4)}Use a different email</button>`}<h2>Enter the code</h2><p>We sent a 6-digit code to <b>${esc(s.masked)}</b></p>${scr === 'code' && s.isNew ? v9NewBox(s) : ''}${v9Flash(o)}${v9Otp(
           )}<button type="button" class="v9a-btn" data-a="verify">Verify &amp; open ERP ${ic('chevR', 18, 2.6)}</button>`
     + `<div class="v9a-row"><span>Did not get it?</span><button type="button" class="v9a-link" data-a="resend" id="v9aRes">Send a new code</button></div>`
     + `<div class="v9a-note">${ic('key', 16)}<span>${scr === 'ucode' ? 'Next time just your email and a new code. No form again.' : AUTH.otpTries + ' wrong codes lock this email for ' + AUTH.lockMin + ' minutes. No click for ' + AUTH.idleMin + ' minutes signs you out.'}</span></div></div>`;
@@ -4809,6 +4813,11 @@ function v9Screen(scr, o) {
   }
   return '';
 }
+ 
+function v9NewBox(s) {
+  return `<div class="v9a-nm"><div class="v9a-okb"><span class="v9a-oi">${ic('userPlus', 22, 2.2)}</span><div><b>New here?</b><span>No approval is needed. Write your full name once, then the code.</span></div></div>`
+    + `<label class="v9a-fl" for="v9aName">YOUR FULL NAME <em>*</em></label><div class="v9a-fi">${ic('user', 17)}<input id="v9aName" type="text" autocomplete="name" spellcheck="false" maxlength="60" placeholder="Your full name" value="${esc(s.nm || '')}"></div></div>`;
+}
 function v9Show(scr, o) {
   let a = $('#v9auth');
   if (!a) {
@@ -4825,7 +4834,8 @@ function v9Show(scr, o) {
   a.hidden = false; document.body.classList.add('v9auth-on');
   try { a.scrollTop = 0; window.scrollTo(0, 0); } catch (e) {   }
   const aid = a.querySelector('#v9aAid');
-  const f = a.querySelector('.v9a-otp input') || a.querySelector('#v9fName') || (scr === 'email' || scr === 'signedout' || scr === 'notlisted' ? a.querySelector('#v9aEmail') : null)
+  const nmIn = scr === 'code' && V9A.isNew && !(V9A.nm || '').trim() ? a.querySelector('#v9aName') : null;   
+  const f = nmIn || a.querySelector('.v9a-otp input') || a.querySelector('#v9fName') || (scr === 'email' || scr === 'signedout' || scr === 'notlisted' ? a.querySelector('#v9aEmail') : null)
     || (scr === 'alogin' && aid && !aid.value ? aid : scr === 'alogin' || scr === 'anew' ? a.querySelector('#v9aPw') : null);    
   if (f && !(o && o.noFocus)) setTimeout(() => { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } }, 60);
   if (scr === 'code' || scr === 'ucode' || scr === 'areset' || scr === 'asub') { v9ResTick(); V9A.rt = setInterval(v9ResTick, 1000); }    
@@ -4860,7 +4870,7 @@ function v9Click(e) {
   if (em) V9A.email = em.value.trim().toLowerCase();
   if (a === 'send') { v9Send(b); return; }
   if (a === 'resend') { v9Send(b, true); return; }
-  if (a === 'change') { v9Show('email'); return; }
+  if (a === 'change') { V9A.isNew = false; V9A.nm = ''; v9Show('email'); return; }
   if (a === 'verify') { v9Verify(b); return; }
   if (a === 'asignin') { admSignIn(b); return; }    
   if (a === 'anew') { admCreate(b); return; }
@@ -4895,6 +4905,7 @@ function v9Send(btn, again) {
   v9Run('sendCode', [em, AUTH.ref, AUTH.info], r => {
     if (r.state === 'sent') {
       V9A.masked = r.masked || em; if (r.min) AUTH.otpMin = r.min;
+      V9A.isNew = !!r.isNew;   
       V9A.resendAt = Date.now() + (r.resendIn || 60) * 1000;
       v9Ls.set('ngb_erp_e', em);
       v9Show(V9A.scr === 'ucode' ? 'ucode' : 'code', again ? { flash: r.same ? 'The last code is still on its way. Check the inbox and the spam folder.' : 'A new code is on its way.', kind: 'ok' } : null);
@@ -4908,9 +4919,13 @@ function v9Send(btn, again) {
   }, btn);
 }
 function v9Verify(btn) {
+  if (V9A.scr === 'code' && V9A.isNew) {   
+    const ni = $('#v9aName'); if (ni) V9A.nm = ni.value;
+    if ((V9A.nm || '').trim().length < 2) { if (ni) { ni.closest('.v9a-fi').classList.add('bad'); ni.focus(); } return; }
+  }
   const c = v9Code();
   if (!/^\d{6}$/.test(c)) { const f = Array.prototype.find.call(document.querySelectorAll('#v9auth .v9a-otp input'), i => !i.value); if (f) f.focus(); return; }
-  v9Run('verifyCode', [V9A.email, c, AUTH.ref, AUTH.info], r => {
+  v9Run('verifyCode', [V9A.email, c, AUTH.ref, AUTH.info, V9A.isNew ? (V9A.nm || '').trim() : ''], r => {
     if (r.ok && r.token) { v9In(r.token); return; }
     if (r.locked) { v9Show('msg', { title: 'Locked for now', text: r.msg, icon: 'lock', kind: 'err', back: 'Back' }); return; }
     v9Show(V9A.scr, { flash: esc(r.msg || 'Wrong code.'), kind: 'err', approved: V9A.approved });
@@ -4940,6 +4955,7 @@ function v9Fill(from, digits) {
 }
 function v9Input(e) {
   const t = e.target;
+  if (t.id === 'v9aName') V9A.nm = t.value;   
   if (t.closest && t.closest('.v9a-inp')) { t.closest('.v9a-inp').classList.remove('bad'); return; }    
   if (t.closest && t.closest('.v9a-fi')) { t.closest('.v9a-fi').classList.remove('bad'); return; }
   if (!t.matches('.v9a-otp input')) return;
@@ -5192,6 +5208,7 @@ function v9FormState(r) {
       '.' }); v9FormPoll(); return; }
   if (r.state === 'active') { V9A.email = r.mail; V9A.masked = r.masked; V9A.resendAt = Date.now() + 60000; V9A.approved = 'The admin and ' + (r.boss || 'your reporting boss') + ' approved.'; v9Show('ucode', { approved: V9A.approved }); return; }
   if (r.state === 'rejected') { v9Show('msg', { xs: 1, title: 'Not approved', text: 'Your request for access was not approved.', icon: 'xc', kind: 'err' }); return; }
+  if (r.state === 'free') { clearInterval(V9A.poll); V9A.poll = 0; V9A.email = r.mail || V9A.email; v9Show('msg', { xs: 1, title: 'No form needed now', html: 'No approval is needed any more. Sign in with <b>' + esc(r.masked || 'your email') + '</b> and a code.', icon: 'checkc', kind: 'ok', back: 'Sign in' }); return; }   
   v9Show('msg', { xs: 1, title: 'Link not valid', text: r.msg || 'Please use the link in the mail.', icon: 'xc', kind: 'err' });
 }
 function v9FormPoll() {
