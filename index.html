@@ -91,7 +91,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · Index (HTML file) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · Index (HTML file) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -110,9 +110,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.9 · 27-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.10 · 27-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3498 lines, longest 568 (line 2248)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3524 lines, longest 568 (line 2249)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1072,6 +1072,10 @@ body.v9auth-on{overflow:hidden}
 .v9a-inp input{flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:#0F172A}
 .v9a-btn{width:100%;margin-top:16px;height:54px;border:0;border-radius:14px;background:linear-gradient(135deg,#6366F1,#4F46E5);color:#fff;font:inherit;font-weight:700;font-size:16.5px;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 14px 26px -12px rgba(79,70,229,.85);cursor:pointer}
 .v9a-btn:hover{filter:brightness(1.05)}
+a.v9a-btn{text-decoration:none;box-sizing:border-box}
+a.v9a-btn.dis{opacity:.55;pointer-events:none}
+.v910-tg{display:flex;align-items:center;gap:8px;margin:14px 0 0;padding:10px 12px;border-radius:12px;background:#F1F5F9;color:#334155;font-size:13.5px;line-height:1.45;text-align:left}
+.v910-tg[hidden]{display:none}
 .v9a-btn:disabled{opacity:.6;cursor:default}
 .v9a-btn.busy{position:relative;color:transparent}
 .v9a-btn.busy svg{opacity:0}
@@ -1490,7 +1494,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v9.9 · 27-Nov-2026</p>
+<p class="bver">Index v9.10 · 27-Nov-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1505,7 +1509,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v9.9 · 27-Nov-2026</p>
+<p class="bver">Index v9.10 · 27-Nov-2026</p>
 </div>
 </div>
 </main>
@@ -1818,7 +1822,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v9.9 · 27-Nov-2026';
+const APP_VER = 'v9.10 · 27-Nov-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -4056,6 +4060,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v9.10', '27-Nov-2026', 'Users › CAN SEE: a dropdown beside each email decides which ERP it opens. Target ERP · own targets goes to the NGB Target ERP sign in; Target ERP · all CRMs sees only the Target dashboard (all CRMs, view only). COMPANIES is a dropdown too.'],
     ['v9.9', '27-Nov-2026', 'No approval for new people: with Mail Settings › Approval for new people = Off, a company email that is not on the list opens the ERP straight away after the code (view only, no Excel). The first time, the code page asks for their full name once. No admin or boss approval, no form; User Manage and the Activity Log keep the record (NEW).'],
     ['v9.8.1', '26-Nov-2026', 'Short screens (a laptop zoomed in, a small laptop, a phone turned sideways): the Not billed list and the Remarks list keep their room. The top part of those two boxes takes less space, and the box scrolls when the screen is very short.'],
     ['v9.8', '26-Nov-2026', 'Indinno (ITPL): Mark billed / Not billable in the Unbilled DN register too, the same way as Zenexel. Its marks are saved in the same DN Override tab of the All Company ERP Setting sheet, with ITPL in the COMPANY column.'],
@@ -4369,6 +4374,7 @@ function loadGas(auto, only) {
       try {
         d = typeof json === 'string' ? JSON.parse(json) : json;
         if (d && (d.needLogin || d.switchCo)) { v9Gate(d, co); return; }
+        if (d && d.tgtOnly) { v910TgtOnly(d); return; }   
         { const emp = emptyTabs(d); if (emp) throw new Error(emp); }    
       } catch (e) { err = e.message; }
       if (!err && (d.co || 'NGB') !== co) {       
@@ -4580,11 +4586,23 @@ function v9TLink(force) {
     TLINK.url = (r && r.url) || ''; TLINK.at = Date.now();
     const a = $('#terpBtn');
     if (a && TLINK.url) { a.href = TLINK.url; a.classList.remove('dis'); }
-    else if (a && r && r.url === '') a.remove();
+    else if (a && r && r.url === '') { a.remove(); const n = $('#v910None'); if (n) n.hidden = false; }
   }).withFailureHandler(() => { TLINK.busy = false; }).targetLink(AUTH.t);
 }
 setInterval(() => { if ($('#terpBtn') && document.visibilityState !== 'hidden') v9TLink(false); }, 20000);
 window.addEventListener('pageshow', ev => { if (ev.persisted) { TLINK.url = ''; v9TLink(true); } });
+ 
+function v910TgtOnly(d) {
+  ROLE = 'viewer'; USER = d.user || null;
+  LINKS = Object.assign({ targetErp: '' }, d.links || {}, { targetUser: true });
+  PERM = Object.assign({}, d.perm || {}, { export: false, drive: false });
+  v9Ip(PERM.logIp !== false); AUTH.idleMin = PERM.idleMin || 10; idleStart();
+  const nm = USER && USER.name ? USER.name : '';
+  v9Show('tgt', { title: 'Your ERP is the NGB Target ERP', html: (nm ? `Hello <b>${esc(nm)}</b>. ` : '')
+    + 'You see the targets of <b>all CRMs</b> on the Target dashboard, view only. The All Company ERP pages are not part of your sign-in.',
+    go: 'Open Target dashboard', tid: 'terpBtn', href: TLINK.url && Date.now() - TLINK.at < 60000 ? TLINK.url : '', none: 1, out: 1 });
+  v9TLink(true);
+}
 function v9Live(d) {
   document.body.classList.remove('v9wait');
   v9Hide();
@@ -4600,7 +4618,7 @@ function v9NeedLogin(d) {
   if (d.admin) { admGate(d.admin); admForget(); v9Show(ADM.has ? 'alogin' : 'anew'); return; }    
   V9A.email = V9A.email || v9Ls.get('ngb_erp_e');
   if (d.why === 'idle') { v9Show('signedout'); return; }
-  v9Show('email', { flash: d.why === 'removed' ? 'Your access was stopped. Please contact NG Brothers.' : had ? 'Your sign-in has ended. Please sign in again.' : '', kind: d.why === 'removed' ? 'err' : 'info' });
+  v9Show('email', { flash: d.why === 'removed' ? 'Your access was stopped. Please contact NG Brothers.' : d.why === 'moved' ? 'Your email now opens the NGB Target ERP. Press Send code to go there.' : had ? 'Your sign-in has ended. Please sign in again.' : '', kind: d.why === 'removed' ? 'err' : 'info' });
 }
  
 function v9Clear() {
@@ -4788,6 +4806,11 @@ function v9Screen(scr, o) {
   if (scr === 'asked') return v9Top('sm') + `<div class="v9a-card"><div class="v9a-done">${ic('checkc', 30, 2.2)}</div><h2>${o && o.title ? esc(o.title) : o && o.again ? 'Request already sent' : 'Request sent'}</h2><p>${o && o.text ? esc(
       o.text) : `The admin will look at it. If they approve, a short form comes to <b>${esc(s.email)}</b>.`}</p>${v9Steps(s.step)}`
     + `<div class="v9a-note">${ic('lock', 16)}<span>You can close this page. Nothing opens before both approvals.</span></div>${V9A.ft ? '' : '<div class="v9a-row"><span>Another email?</span><button type="button" class="v9a-link" data-a="change">Change email</button></div>'}</div>`;
+  if (scr === 'tgt') return v9Top('sm') + `<div class="v9a-card"><div class="v9a-big info">${ic('target', 30, 2.2)}</div><h2>${esc(o.title || '')}</h2><p>${o.html || ''}</p>`   
+    + (o.go ? `<a class="v9a-btn${o.href ? '' : ' dis'}"${o.tid ? ` id="${o.tid}"` : ''}${o.href ? ` href="${esc(o.href)}"` : ''} target="_top" rel="noopener">${ic('target', 18, 2.2)}${esc(o.go)}${ic('chevR', 16, 2.4)}</a>` : '')
+    + (o.none ? '<div class="v910-tg" id="v910None" hidden>The Target dashboard link is not ready. Please contact NG Brothers.</div>' : '')
+    + (o.out ? `<button type="button" class="v9a-btn ghost" data-a="tout">${ic('logout', 18, 2.2)}Sign out</button>` : '')
+    + (o.back ? `<button type="button" class="v9a-btn ghost" data-a="change">${ic('chevL', 18, 2.4)}${esc(o.back)}</button>` : '') + '</div>' + v9Foot();
   if (scr === 'msg') return v9Top(o && o.xs ? 'xs' : 'sm') + `<div class="v9a-card"><div class="v9a-big ${o.kind || 'info'}">${ic(o.icon || 'info', 30, 2.2)}</div><h2>${esc(o.title)}</h2><p>${o.html || esc(o.text || '')}</p>`
     + (o.back ? `<button type="button" class="v9a-btn ghost" data-a="change">${ic('chevL', 18, 2.4)}${esc(o.back)}</button>` : '') + '</div>' + v9Foot();
   if (scr === 'form') {
@@ -4871,6 +4894,7 @@ function v9Click(e) {
   if (a === 'send') { v9Send(b); return; }
   if (a === 'resend') { v9Send(b, true); return; }
   if (a === 'change') { V9A.isNew = false; V9A.nm = ''; v9Show('email'); return; }
+  if (a === 'tout') { v9SignOut('user'); return; }   
   if (a === 'verify') { v9Verify(b); return; }
   if (a === 'asignin') { admSignIn(b); return; }    
   if (a === 'anew') { admCreate(b); return; }
@@ -4912,6 +4936,12 @@ function v9Send(btn, again) {
       return;
     }
     if (r.state === 'notListed') { V9A.can = !!r.canAsk; v9Show('notlisted'); return; }
+    if (r.state === 'target') {   
+      v9Ls.set('ngb_erp_e', em);
+      v9Show('tgt', { title: 'Your ERP is the NGB Target ERP', html: `<b>${esc(em)}</b> sees its own targets in the NGB Target ERP, not in this ERP. `
+        + (r.url ? 'Open it and sign in there with the same email: a code comes to your email.' : esc(r.msg || '')), go: r.url ? 'Open NGB Target ERP' : '', href: r.url || '', back: 'Use a different email' });
+      return;
+    }
     if (r.state === 'pending') { V9A.step = r.step || 1; v9Show('asked', { again: true, text: r.msg }); return; }
     if (r.state === 'rejected') { v9Show('msg', { title: 'Not approved', text: r.msg, icon: 'xc', kind: 'err', back: 'Use a different email' }); return; }
     if (r.state === 'locked') { v9Show('msg', { title: 'Locked for now', text: r.msg, icon: 'lock', kind: 'err', back: 'Back' }); return; }
