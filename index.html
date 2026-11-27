@@ -91,7 +91,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · Index (HTML file) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · Index (HTML file) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -110,9 +110,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.8 · 26-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.8.1 · 26-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3483 lines, longest 568 (line 2246)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3484 lines, longest 568 (line 2247)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1438,6 +1438,42 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
   .nb-mw .mhint{display:none}
   .nb-lp{display:none}.nb-ph{display:inline}
 }
+/* ---------- v9.8.1: short screens (laptop zoomed in, small laptop, phone turned sideways): the Not billed list and the Remarks list keep their room ---------- */
+@media (min-width:861px) and (max-height:720px){
+  .mw.nb-mw,.mw.rmk-mw{padding:14px 30px}
+  .mw.nb-mw .mbox,.mw.rmk-mw .mbox{max-height:calc(100vh - 28px)}
+  .nb-mw .mstats{display:none}
+}
+@media (min-width:861px) and (max-height:620px){
+  .nb-mw .mtop,.rmk-mw .mtop{padding-top:14px;padding-bottom:12px}
+  .nb-mw .mhint{display:none}
+  .rmk-w{padding-top:10px;padding-bottom:12px;margin-top:6px}
+  .rmk-w textarea{min-height:0;height:62px}
+}
+@media (min-width:861px) and (max-height:520px){
+  .nb-mw .mtop p,.rmk-mw .mtop p{display:none}
+  .nb-bar{padding-top:10px;padding-bottom:8px}
+  .rmk-list{padding-top:12px}
+  .rmk-note{display:none}
+  .rmk-cnt{margin-left:auto}
+}
+@media (max-width:860px) and (max-height:500px){
+  .mw.nb-mw .mbox,.mw.rmk-mw .mbox{max-height:calc(100vh - 6px)}
+  .nb-mw .mtop p,.rmk-mw .mtop p{display:none}
+  .nb-mw .mtop,.rmk-mw .mtop{padding-top:12px;padding-bottom:10px}
+  .nb-bar{flex-wrap:nowrap;padding:8px 16px}
+  .nb-bar .search{width:auto;flex:1 1 auto;order:0;min-width:0}
+  .nb-cnt{flex:none;order:0}
+  .nb-bar .btn{order:0}
+  .rmk-w{padding:8px 16px 10px;margin-top:4px}
+  .rmk-w textarea{min-height:0;height:62px}
+  .rmk-note{display:none}
+  .rmk-wf{flex-wrap:nowrap;margin-top:8px}
+}
+@media (max-width:860px){table.nbt td.nb-d b,table.nbt td.nb-d .age{white-space:nowrap}}
+.mw.nb-mw .mbox,.mw.rmk-mw .mbox{overflow:hidden auto}
+.nb-tw{min-height:120px}
+.rmk-list{min-height:90px}
 </style>
 </head>
 <body data-mod="SALE">
@@ -1451,7 +1487,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v9.8 · 26-Nov-2026</p>
+<p class="bver">Index v9.8.1 · 26-Nov-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1466,7 +1502,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v9.8 · 26-Nov-2026</p>
+<p class="bver">Index v9.8.1 · 26-Nov-2026</p>
 </div>
 </div>
 </main>
@@ -1779,7 +1815,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v9.8 · 26-Nov-2026';
+const APP_VER = 'v9.8.1 · 26-Nov-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -4017,6 +4053,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v9.8.1', '26-Nov-2026', 'Short screens (a laptop zoomed in, a small laptop, a phone turned sideways): the Not billed list and the Remarks list keep their room. The top part of those two boxes takes less space, and the box scrolls when the screen is very short.'],
     ['v9.8', '26-Nov-2026', 'Indinno (ITPL): Mark billed / Not billable in the Unbilled DN register too, the same way as Zenexel. Its marks are saved in the same DN Override tab of the All Company ERP Setting sheet, with ITPL in the COMPANY column.'],
     ['v9.7', '26-Nov-2026', 'Zenexel: Mark billed / Not billable in the Unbilled DN register, as for N.G. Brothers. A mark is saved in the DN Override tab of the All Company ERP Setting sheet and takes the DN out of the unbilled list everywhere; Undo for 15 seconds. Only the admin, and sub admins with MARK BILLED Yes, see the buttons.'],
     ['v9.6', '24-Nov-2026', 'Not billed popup on the DN-Bill Report: in “DN month → bill month”, click (on a phone, tap) a NOT BILLED amount, or the YTD one, to open a small register of those DN: DN date, DN no., site name and address, company, product and value, oldest first, with the total at the bottom. It follows the filters of the page, so its total is the amount you clicked. Search finds a DN by number, site, address, company or product, and Excel downloads the list. The site name and address come from the RO NAME column of the DN sheet.'],
