@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v10.0, 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v10.1, 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -28,14 +28,20 @@
   /* calls made while leaving the page (activity log, sign out, keep-alive, the app was closed): keepalive lets them finish after the page is gone */
   var LEAVE = { logActs: 1, touch: 1, signOut: 1, appLeave: 1 };
   function later(f, a, b) { if (typeof f === 'function') setTimeout(function () { f(a, b); }, 0); }
+  /* v10.1: the time a call may take (ms). A call with no answer by then is stopped and ends with a clear message: before v10.1
+     a stalled internet connection left the page waiting for ever. The calls made while leaving the page have no limit. */
+  var LIMIT = { getErpData: 90000, adminRun: 90000 }, LIMIT_ALL = 45000;
   function call(fn, args, ok, bad, uo) {
     var body;
     try { body = JSON.stringify({ fn: fn, args: args }); } catch (e) { later(bad, new Error('This could not be sent.'), uo); return; }
+    var keep = LEAVE[fn] === 1 && body.length < 30000, ms = LIMIT[fn] || LIMIT_ALL, ac = null, tm = 0;
+    try { if (!keep && typeof AbortController === 'function') { ac = new AbortController(); tm = setTimeout(function () { try { ac.abort(); } catch (x) { /* done */ } }, ms); } } catch (x) { ac = null; }
     fetch(API, { method: 'POST', body: body, headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       credentials: 'omit', cache: 'no-store', redirect: 'follow', referrerPolicy: 'no-referrer',
-      keepalive: LEAVE[fn] === 1 && body.length < 30000 })
+      keepalive: keep, signal: ac ? ac.signal : undefined })
       .then(function (r) { return r.text().then(function (t) { return { s: r.status, t: t }; }); })
       .then(function (x) {
+        clearTimeout(tm);
         var j = null;
         try { j = JSON.parse(x.t); } catch (e) { j = null; }
         if (!j || typeof j !== 'object') {
@@ -45,7 +51,9 @@
         if (j.ok) later(ok, j.v, uo); else later(bad, new Error(j.e || 'The ERP said no'), uo);
       })
       .catch(function (e) {
-        if (e && e.name === 'TypeError') e = new Error('Could not reach the ERP (check the internet and try again; if it keeps happening, tell the ERP admin)');
+        clearTimeout(tm);
+        if (e && e.name === 'AbortError') e = new Error('The ERP did not answer in ' + Math.round(ms / 1000) + ' seconds (the internet is slow or stopped, or Google is busy)');
+        else if (e && e.name === 'TypeError') e = new Error('Could not reach the ERP (check the internet and try again; if it keeps happening, tell the ERP admin)');
         later(bad, e instanceof Error ? e : new Error(String(e)), uo);
       });
   }
@@ -101,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v10.0 (26-Nov-2026) of the Index (HTML file) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v10.1 (2-Dec-2026) of the Index (HTML file) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -120,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v10.0 · 27-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v10.1 · 2-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3970 lines, longest 853 (line 2242)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 4016 lines, longest 854 (line 2243)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1540,7 +1548,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v10.0 · 27-Nov-2026</p>
+<p class="bver">Index v10.1 · 2-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1555,7 +1563,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v10.0 · 27-Nov-2026</p>
+<p class="bver">Index v10.1 · 2-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -1868,7 +1876,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v10.0 · 27-Nov-2026';
+const APP_VER = 'v10.1 · 2-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -4105,7 +4113,8 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
-    ['v10.0', '27-Nov-2026', 'The ERP as an app on the phone and the laptop: Install app on the login page (on an iPhone: Share, then Add to Home Screen). Log in with your email ID and your own password. The first time, and after Forgot password?, a 6-digit OTP comes to the email and you make the password. One sign-in page for everyone: the email first, then the password (the admin and the sub admins: user ID and password, and a code by email on a new device). Users › CAN SEE decides which ERP opens: a CRM goes on to the NGB Target ERP with the same login, CAN SEE = all CRMs opens the Target dashboard. Every login is written in the new App Login Log tab: login and logout time, how it ended, time in, location, opened from the app or the mail link, and whether the email is new. Coming back to the app after 15 minutes reads the sheets again.'],
+    ['v10.1', '2-Dec-2026', 'Register, DN-Bill Report, DN and Unbilled open at once: when the first page is on screen, the ERP reads the other N.G. Brothers sheets in the background. If Google does not answer a read in 40 seconds (a slow or stopped internet connection), the page says so and shows Try again, instead of waiting for ever; an answer that still comes later is used.'],
+    ['v10.0', '27-Nov-2026',  'The ERP as an app on the phone and the laptop: Install app on the login page (on an iPhone: Share, then Add to Home Screen). Log in with your email ID and your own password. The first time, and after Forgot password?, a 6-digit OTP comes to the email and you make the password. One sign-in page for everyone: the email first, then the password (the admin and the sub admins: user ID and password, and a code by email on a new device). Users › CAN SEE decides which ERP opens: a CRM goes on to the NGB Target ERP with the same login, CAN SEE = all CRMs opens the Target dashboard. Every login is written in the new App Login Log tab: login and logout time, how it ended, time in, location, opened from the app or the mail link, and whether the email is new. Coming back to the app after 15 minutes reads the sheets again.'],
     ['v9.10', '27-Nov-2026', 'Users › CAN SEE: a dropdown beside each email decides which ERP it opens. Target ERP · own targets goes to the NGB Target ERP sign in; Target ERP · all CRMs sees only the Target dashboard (all CRMs, view only). COMPANIES is a dropdown too.'],
     ['v9.9', '27-Nov-2026', 'No approval for new people: with Mail Settings › Approval for new people = Off, a company email that is not on the list opens the ERP straight away after the code (view only, no Excel). The first time, the code page asks for their full name once. No admin or boss approval, no form; User Manage and the Activity Log keep the record (NEW).'],
     ['v9.8.1', '26-Nov-2026', 'Short screens (a laptop zoomed in, a small laptop, a phone turned sideways): the Not billed list and the Remarks list keep their room. The top part of those two boxes takes less space, and the box scrolls when the screen is very short.'],
@@ -4403,17 +4412,28 @@ const bootMsg = (title, text, retry, extra = '') => `<div class="boot"><div>${re
     ''}${extra}</div></div>`;
 
  
-const loadingMsg = () => skelPage();    
-function loadGas(auto, only) {    
-  const co = S.co, who = AUTH.t + '|' + ADM.t;    
+const loadingMsg = () => skelPage();
+
+
+
+
+const LOAD_LIMIT = 40000, LSEQ = {};
+
+function loadGas(auto, only, pre) {
+  const co = S.co, who = AUTH.t + '|' + ADM.t;
   if (LOAD[co]) return;
-  const ask = askParts(co, only), soft = ask.length === 1 && ask[0] === 'rmk';    
-  LOAD[co] = ask;    
+  const ask = askParts(co, only), soft = ask.length === 1 && ask[0] === 'rmk';
+  const seq = LSEQ[co] = (LSEQ[co] || 0) + 1, gone = () => LSEQ[co] !== seq;
+  LOAD[co] = ask;
+  let late = false;
+  const dog = setTimeout(() => { if (gone() || !LOAD[co]) return; late = true; LOAD[co] = false; loadLate(co, ask, !!auto, soft); }, LOAD_LIMIT);
   if (!auto && (!MODEL || hardMissing().length)) $('#main').innerHTML = loadingMsg();
   setLive('load', 'Reading ' + coNick(co) + ' from Google Sheets…');
-  if (!auto) renderStrip();
+  if (!auto || pre) renderStrip();
   gsr()
     .withSuccessHandler(json => {
+      clearTimeout(dog); if (gone()) return;
+      if (late) { const t = $('#toast'); if (t && !t.hidden && /did not answer/.test(t.textContent)) t.hidden = true; }    
       LOAD[co] = false;
       if (who !== AUTH.t + '|' + ADM.t) return;
       let d = null, err = '';
@@ -4436,16 +4456,21 @@ function loadGas(auto, only) {
       if (!err && ask.indexOf('rmk') >= 0 && (!Array.isArray(d.parts) || d.parts.indexOf('rmk') < 0)) {    
         d.rmkOld = true; d.remarks = {}; if (Array.isArray(d.parts)) d.parts = d.parts.concat('rmk');
       }
-      if (!err) CACHE[co] = mergeParts(co, d);    
-      if (co !== S.co) { setLive(LIVE.s, LIVE.t); return; }      
+      const had = Object.assign({}, gotParts(co));    
+      if (!err) CACHE[co] = mergeParts(co, d);
+      if (co !== S.co) { setLive(LIVE.s, LIVE.t); return; }
       if (err) { fail('The data came back incomplete: ' + esc(err) + '. Check the SALE and DN tabs, then press Refresh.'); return; }
-      if (soft) rmkSoft(co); else useCo(co, !!auto);
+      if (soft) rmkSoft(co);
+      else if (pre && !needParts(co, S.mod, S.page).some(p => ask.indexOf(p) >= 0 && !had[p])) useCoData(co);    
+      else useCo(co, !!auto);
       if (ask.indexOf('rmk') >= 0) rmkAfterRead(co, !!auto);
       if (!auto && !d.co) toast('Code.gs in Apps Script is older than v7: N.G. Brothers works, but ZIPL, ITPL and the Target ERP button need the v8 Code.gs. Paste it, Save, and deploy a new version.', 'err', 0);
       else if (!auto && TGT_ERR && ask.indexOf('tgt') >= 0) toast('Targets could not be read from NGB_Target_ERP: ' + esc(TGT_ERR), 'err', 12000);
       else if (!auto && CACHE[co].cmErr) toast('Credit notes (CM tab) of ' + esc(coNick(co)) + ' could not be read: ' + esc(CACHE[co].cmErr), 'err', 12000);
+      if (!auto) preloadSoon(co);    
     })
     .withFailureHandler(err => {
+      clearTimeout(dog); if (gone() || late) return;
       LOAD[co] = false;
       if (who !== AUTH.t + '|' + ADM.t) return;
       if (ask.indexOf('rmk') >= 0 && !gotParts(co).rmk) RMK.fail[co] = 1;    
@@ -4461,6 +4486,35 @@ function useCo(co, quiet) {
   rebuild();
   setLive(TGT_ERR || c.cmErr ? 'warn' : 'ok', 'Live · Google Sheets · ' + fTime(LIVE.at));
   render(quiet);
+}
+
+
+function useCoData(co) {
+  const c = CACHE[co];
+  RAW = c.raw; CAN_EDIT = c.canEdit; TGT_ERR = c.tgtErr; LIVE.at = c.at;
+  rebuild();
+  setLive(TGT_ERR || c.cmErr ? 'warn' : 'ok', 'Live · Google Sheets · ' + fTime(LIVE.at));
+  renderStrip();
+}
+
+
+function preloadSoon(co) {
+  if (co !== 'NGB') return;
+  setTimeout(() => {
+    if (!GAS || co !== S.co || LOAD[co] || !CACHE[co] || !MODEL || LIVE.s === 'bad' || document.body.classList.contains('v9auth-on')) return;
+    const got = gotParts(co), miss = PART_ALL.filter(p => !got[p] && !(p === 'rmk' && RMK.fail[co]));
+    if (miss.length) loadGas(true, miss, true);
+  }, 1200);
+}
+
+
+
+function loadLate(co, ask, auto, soft) {
+  if (ask.indexOf('rmk') >= 0 && !gotParts(co).rmk) RMK.fail[co] = 1;
+  if (co !== S.co) { setLive(LIVE.s, LIVE.t); return; }
+  if (auto && MODEL && !hardMissing().length) { setLive('warn', 'Last read ' + fTime(LIVE.at) + ' · Google did not answer'); renderStrip(); return; }
+  fail('Google did not answer in ' + LOAD_LIMIT / 1000 + ' seconds: the internet is slow or stopped, or Google is busy. Press Try again. If it happens again, close the ERP and open it again.');
+  if (soft && S.page === 'reg' && $('#regBody')) renderRegBody(true);
 }
 function setCo(k) {
   if (!GAS || k === S.co) return;
