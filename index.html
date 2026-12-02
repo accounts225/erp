@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v10.1, 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v10.1 (2-Dec-2026) of the Index (HTML file) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v10.2 (2-Dec-2026) of the Index (HTML file) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v10.1 · 2-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v10.2 · 2-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 4016 lines, longest 854 (line 2243)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 4018 lines, longest 854 (line 2245)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1548,7 +1548,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v10.1 · 2-Dec-2026</p>
+<p class="bver">Index v10.2 · 2-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1563,7 +1563,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v10.1 · 2-Dec-2026</p>
+<p class="bver">Index v10.2 · 2-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -1876,7 +1876,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v10.1 · 2-Dec-2026';
+const APP_VER = 'v10.2 · 2-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -2233,6 +2233,7 @@ function targetErpUrl() {
   return u + (u.indexOf('?') >= 0 ? '&' : '?') + 'admin=1' + (S.co !== 'NGB' ? '&co=' + encodeURIComponent(S.co) : '');
 }
 const saved = store.get('ngb_erp_v5') || {};
+if (saved.mod === 'SALE' && saved.page === 'dnbill') saved.mod = 'DN';   
 const S = {
   co: typeof saved.co === 'string' && /^[A-Z0-9]{2,12}$/.test(saved.co) ? saved.co : 'NGB',
   mod: ['SALE', 'DN', 'UNB'].includes(saved.mod) ? saved.mod : 'SALE',
@@ -2301,7 +2302,7 @@ const saveUi = () => store.set('ngb_erp_v5', { co: S.co, mod: S.mod, page: S.pag
 const PART_ALL = ['sale', 'dn', 'ovr', 'bill', 'tgt', 'rmk'];
 const PART_RAW = { sale: ['sale'], dn: ['dn'], ovr: ['override'], bill: ['dnBill'], tgt: ['targets', 'targetsError'], rmk: ['remarks', 'remarksError', 'rmkOld'] };
 const PART_NAME = { sale: 'Sale', dn: 'DN', bill: 'DN-Bill' };    
-const pageOf = (mod, page) => (mod === 'UNB' && page === 'target') || (mod !== 'SALE' && page === 'dnbill') ? 'dash' : page;
+const pageOf = (mod, page) => (mod === 'UNB' && page === 'target') || (mod !== 'DN' && page === 'dnbill') ? 'dash' : page;
 function needParts(co, mod, page) {
   if (co !== 'NGB') return PART_ALL.slice();
   const pg = pageOf(mod, page), n = ['sale', 'tgt'];
@@ -2513,7 +2514,7 @@ function renderStrip() {
 }
 const PAGES = [
   { k: 'dash' },
-  { k: 'dnbill', name: 'DN-Bill Report', ic: 'link', icc: '#2DD4BF', mods: ['SALE'] },
+  { k: 'dnbill', name: 'DN-Bill Report', ic: 'link', icc: '#2DD4BF', mods: ['DN'] },
   { k: 'target', name: 'Target vs Achievement', ic: 'target', icc: '#FB7185' },
   { k: 'mgmt', name: 'Management View', ic: 'briefcase', icc: '#38BDF8' },
   { k: 'kpi', name: 'KPI & KRA', ic: 'trophy', icc: '#A78BFA' },
@@ -2547,7 +2548,7 @@ function sideInfo() {
     const ov = S.mod === 'UNB' ? kpiUnb(rs, MODEL.invoiceRefShare).overall : kflow(S.mod, focusMonth()).overall;
     badge.kpi = `<span class="nb ${ov >= 0.9 ? 'good' : ov < 0.75 ? 'bad' : ''}" title="Overall KRA score">${fP(ov)}</span>`;
     badge.reg = `<span class="nb">${fN(regBase().length)}</span>`;
-    if (S.mod === 'SALE') { if (has(['dn', 'ovr', 'bill'])) { const db = dnBills(), nb = db.filter(isB).length; sub.dnbill = `${fN(nb)} of ${fN(db.length)} DN billed`; } badge.dnbill = '<span class="nb new">NEW</span>'; }
+    if (S.mod === 'DN') { if (has(['dn', 'ovr', 'bill'])) { const db = dnBills(), nb = db.filter(isB).length; sub.dnbill = `${fN(nb)} of ${fN(db.length)} DN billed`; } badge.dnbill = '<span class="nb new">NEW</span>'; }
   } else sub.dash = 'Loading…';
   const val = { SALE: has(['sale']) ? RL(sum(MODEL.sale)) : '', DN: has(['dn']) ? RL(sum(MODEL.dn)) : '', UNB: has(['sale', 'dn', 'ovr']) ? RL(sum(MODEL.dn.filter(isUnb))) : '' };
   return { sub: sub, badge: badge, val: val };
@@ -4113,6 +4114,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v10.2', '2-Dec-2026', 'DN-Bill Report is in the DN menu now, right under DN Dashboard (it was in the Sale menu). The page itself does not change: the same report, Not billed popup, Export and Save to Drive. If it was open when the ERP was closed, it opens again in the DN menu.'],
     ['v10.1', '2-Dec-2026', 'Register, DN-Bill Report, DN and Unbilled open at once: when the first page is on screen, the ERP reads the other N.G. Brothers sheets in the background. If Google does not answer a read in 40 seconds (a slow or stopped internet connection), the page says so and shows Try again, instead of waiting for ever; an answer that still comes later is used.'],
     ['v10.0', '27-Nov-2026',  'The ERP as an app on the phone and the laptop: Install app on the login page (on an iPhone: Share, then Add to Home Screen). Log in with your email ID and your own password. The first time, and after Forgot password?, a 6-digit OTP comes to the email and you make the password. One sign-in page for everyone: the email first, then the password (the admin and the sub admins: user ID and password, and a code by email on a new device). Users › CAN SEE decides which ERP opens: a CRM goes on to the NGB Target ERP with the same login, CAN SEE = all CRMs opens the Target dashboard. Every login is written in the new App Login Log tab: login and logout time, how it ended, time in, location, opened from the app or the mail link, and whether the email is new. Coming back to the app after 15 minutes reads the sheets again.'],
     ['v9.10', '27-Nov-2026', 'Users › CAN SEE: a dropdown beside each email decides which ERP it opens. Target ERP · own targets goes to the NGB Target ERP sign in; Target ERP · all CRMs sees only the Target dashboard (all CRMs, view only). COMPANIES is a dropdown too.'],
@@ -4393,7 +4395,7 @@ function render(quiet) {
   if (!MODEL) { document.body.dataset.mod = S.mod; renderShell(LOAD[S.co] ? loadingMsg() : ''); return; }    
   document.body.dataset.mod = S.mod;
   if (S.mod === 'UNB' && S.page === 'target') S.page = 'dash';
-  if (S.mod !== 'SALE' && S.page === 'dnbill') S.page = 'dash';
+  if (S.mod !== 'DN' && S.page === 'dnbill') S.page = 'dash';
   saveUi();
   if (lazyWait()) return;    
   syncFilters(); clearHover();
