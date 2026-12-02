@@ -4,20 +4,29 @@
 <base target="_top">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NGB MIS ERP</title>
+<title>NG Brothers ERP</title>
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1631'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='25' font-weight='800' fill='%23fff' text-anchor='middle'%3ENG%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0A1631">
+<meta name="application-name" content="NGB ERP">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NGB ERP">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v9.1, 18-Nov-2026). This page is the same page as on Google Apps Script, but it runs on a normal
-   website, so it opens in any browser window, even with several Google accounts signed in. It talks to the Apps Script
-   with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks everything: email + one-time code,
-   the sign-in, the companies, the sign out after no click. No data is kept on this website. */
+/* NGB website edition (v10.0, 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+   but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
+   It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
+   everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
+   No ERP data is kept on this website or in the app. */
 (function () {
   'use strict';
   var API = 'https://script.google.com/macros/s/AKfycby0yac8KAoVOzjQcdu5NTl_-PlWr_ytQ-5spnQpkEqG2ToUnXH_sGbUysmfleQuTNBJ/exec', PAGE = 'erp';
-  /* calls made while leaving the page (activity log, sign out, keep-alive): keepalive lets them finish after the page is gone */
-  var LEAVE = { logActs: 1, touch: 1, signOut: 1, apiErpTouch: 1, apiErpSignOut: 1, apiMgmtLogout: 1 };
+  /* calls made while leaving the page (activity log, sign out, keep-alive, the app was closed): keepalive lets them finish after the page is gone */
+  var LEAVE = { logActs: 1, touch: 1, signOut: 1, appLeave: 1 };
   function later(f, a, b) { if (typeof f === 'function') setTimeout(function () { f(a, b); }, 0); }
   function call(fn, args, ok, bad, uo) {
     var body;
@@ -30,7 +39,7 @@
         var j = null;
         try { j = JSON.parse(x.t); } catch (e) { j = null; }
         if (!j || typeof j !== 'object') {
-          if (/doPost/.test(x.t)) throw new Error(PAGE === 'target' ? 'The Target ERP is not updated for the website yet (it needs v1.15.1)' : 'The ERP Apps Script is not updated for the website yet (it needs v9.1)');
+          if (/doPost/.test(x.t)) throw new Error('The ERP Apps Script is not updated for the website yet (it needs v9.1)');
           throw new Error('The ERP did not answer properly (' + x.s + ')');
         }
         if (j.ok) later(ok, j.v, uo); else later(bad, new Error(j.e || 'The ERP said no'), uo);
@@ -82,16 +91,17 @@
     },
     host: { origin: location.origin, close: function () {}, setHeight: function () {}, setWidth: function () {}, editor: { focus: function () {} } }
   };
-  if (PAGE === 'target') {
-    /* the ticket from the All Company ERP (works once): read it, then take it out of the address bar */
-    var t = where().parameter.erp || '';
-    window.NGB_ERP_TICKET = String(t).replace(/[^A-Za-z0-9_\-.]/g, '').slice(0, 2500);
-    if (t) { try { history.replaceState(null, '', location.pathname); } catch (e) { /* keep */ } }
+  /* v10: the page is going away (the app or the tab was closed): one last call that finishes after the page is gone */
+  window.NGB_BEACON = function (fn, args) { if (LEAVE[fn] === 1) call(fn, args || [], null, null); };
+  /* v10: the browser may offer the install before the page code runs: keep it for the Install app button */
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.NGB_BIP = e; });
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () { /* the page works without it */ }); });
   }
 })();
 </script>
 
-<!-- NGB MIS ERP · Index (HTML file) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v10.0 (26-Nov-2026) of the Index (HTML file) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -110,9 +120,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v9.10 · 27-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v10.0 · 27-Nov-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3524 lines, longest 568 (line 2249)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · ui 3970 lines, longest 853 (line 2242)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1168,6 +1178,42 @@ a.v9a-btn.dis{opacity:.55;pointer-events:none}
 .v9a-rule{font-size:12.5px;line-height:1.5;color:#64748B;margin-top:8px}
 .v9a-rule.bad{color:#BE123C}
 .v9a-otp+.v9a-lab{margin-top:20px}
+/* v10.0 one sign-in page (27-Nov night) */
+.v10-chg{margin-left:auto;flex:none;border:0;background:transparent;color:#2563EB;font:600 13px/1 inherit;font-family:inherit;padding:6px 4px;cursor:pointer}
+.v10-chg:hover{text-decoration:underline}
+.v10-who{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.v10-who span{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#475569;background:#F1F5F9;border-radius:999px;padding:5px 9px}
+.v10-hint{display:flex;gap:10px;align-items:flex-start;margin:0 0 16px;padding:12px 13px;border-radius:14px;background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46;font-size:13.5px;line-height:1.45;text-align:left}
+.v10-hint b{display:block;color:#064E3B;font-size:14px;margin-bottom:2px}
+.v10-hint ol{margin:4px 0 0;padding-left:18px}
+.v10-hint .v10-ib{margin-top:8px}
+/* v10.0: the app login (Log in, First time / Forgot password, Create password) and the Install app bar */
+.v10-links{margin-top:14px;display:grid;gap:2px}
+.v10-links div{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px;color:#64748B}
+.v10-top .v9a-msg{margin:0 0 16px}
+.v10-sent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:11px 14px;border-radius:12px;background:#ECFDF5;border:1px solid #A7F3D0;color:#166534;font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
+.v10-sent svg{flex:none;margin-top:1px}
+.v10-sent b{color:#14532D}
+/* v10 (27-Nov): a new person, Approval for new people = Off */
+.v9a-okb.v10-new{margin:12px 0 0;padding:12px 14px}
+.v10-new .v9a-oi{width:36px;height:36px}
+.v10-new b{font-size:15px}
+.v10-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px 4px 8px;border-radius:999px;background:#DCFCE7;color:#15803D;font-size:10.5px;font-weight:800;letter-spacing:.1em;margin-bottom:12px}
+.v10-chip svg{flex:none}
+.v9a-inp .v10-ok{display:grid;place-items:center;flex:none;color:#16A34A}
+.v9a-inp .v10-ok svg{color:#16A34A}
+.v9a-inp.good{border-color:#22C55E}
+.v9a-rule.good{color:#15803D}
+.v9a-btn.v10-go{text-decoration:none}
+.v10-inst{position:relative;z-index:2;display:flex;align-items:center;gap:12px;max-width:440px;margin:-34px auto 20px;padding:9px 9px 9px 12px;border-radius:14px;background:#fff;color:#0F172A;box-shadow:0 14px 30px -14px rgba(0,0,0,.55)}
+.v10-inst>div{flex:1;min-width:0}
+.v10-ii{width:34px;height:34px;border-radius:10px;background:#EEF2FF;color:#4F46E5;display:grid;place-items:center;flex:none}
+.v10-inst b{display:block;font-size:13px;font-weight:800;line-height:1.3}
+.v10-inst small{display:block;font-size:11.5px;color:#64748B;margin-top:2px;line-height:1.35}
+.v10-ib{flex:none;height:36px;padding:0 14px;border:0;border-radius:10px;background:linear-gradient(135deg,#6366F1,#4F46E5);color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.v10-ib:hover{filter:brightness(1.06)}
+@media (min-width:1320px){.v10-inst{position:absolute;top:16px;right:16px;margin:0;max-width:420px}}
+@media (max-width:480px){.v10-inst{margin:-34px 0 20px}}
 /* v9.2: the signed-in admin's header also has Sign out + the countdown: labels give way one by one, so it fits every laptop width */
 @media (max-width:2010px){.top.aw #setBtn .v9bt{display:none}.top.aw #setBtn{padding:0 11px}}
 @media (max-width:1940px){.top.aw .live{display:none}}
@@ -1494,7 +1540,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v9.10 · 27-Nov-2026</p>
+<p class="bver">Index v10.0 · 27-Nov-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1509,7 +1555,7 @@ table.nbt tfoot .nb-tl{letter-spacing:.08em;font-size:11px;font-weight:800;color
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v9.10 · 27-Nov-2026</p>
+<p class="bver">Index v10.0 · 27-Nov-2026</p>
 </div>
 </div>
 </main>
@@ -1822,7 +1868,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v9.10 · 27-Nov-2026';
+const APP_VER = 'v10.0 · 27-Nov-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -2199,7 +2245,7 @@ const isUser = () => ROLE === 'user';
 
 
 const ADM = { t: '', id: '', has: false, mask: '', idleMin: 30, tries: 5, lockMin: 15, lastTouch: 0, sub: null };    
-try { ADM.t = sessionStorage.getItem('ngb_erp_at') || ''; } catch (e) {   }
+try { ADM.t = sessionStorage.getItem('ngb_erp_at') || ''; ADM.w = !!ADM.t && sessionStorage.getItem('ngb_erp_aw') === '1'; } catch (e) {   }   
 try { const s = ADM.t ? JSON.parse(sessionStorage.getItem('ngb_erp_as') || 'null') : null; ADM.sub = s && s.id ? { id: String(s.id), name: String(s.name || s.id) } : null; } catch (e) {   }
 const admOn = () => ROLE === 'admin' && !!ADM.t;
 const idleOn = () => isViewer() || admOn();
@@ -2943,8 +2989,7 @@ function pageTarget() {
     ? `<a class="btn pri rp terp${TLINK.url ? '' : ' dis'}" id="terpBtn"${TLINK.url ? ` href="${esc(TLINK.url)}"` : ''} target="_top" title="Opens the Target dashboard${forCo} (view only). Its ‘All Company ERP’ button brings you back.">${ic('target', 16, 2.2)}Open Target dashboard${ic('chevR', 15,
         2.6)}</a>`
     : isViewer() ? '' : tu
-    ? `<a class="btn pri rp terp" id="terpBtn" href="${esc(tu)}" target="_top" title="Opens the Target ERP management page${forCo} here. Press the browser's Back button to come back to this page.">${ic('target', 16, 2.2)}Open Target ERP${ic('chevR', 15,
-        2.6)}</a><a class="btn ghost rp ico" id="terpNew" href="${esc(tu)}" target="_blank" rel="noopener" title="Open the Target ERP${forCo} in a new tab" aria-label="Open the Target ERP in a new tab">${ic('ext', 16, 2.2)}</a>`
+    ? v10TAdmBtns(tu, forCo)   
     : `<span class="btn ghost dis" title="WEB_APP_URL is empty in NGB_Target_ERP › Settings">${ic('target', 16)}Target ERP link not set</span>`);
   const head = pageHead(`${word} Target vs Achievement`, 'Pick a month card to see its company-wise and product-wise target, achieved and shortfall', right) + context();
   if (!MODEL.targets.length) return head + `<div class="card"><div class="ch"><div><h3>No targets loaded</h3><div class="sub">${TGT_ERR ? 'NGB_Target_ERP could not be read: ' + esc(TGT_ERR) + '. ' :
@@ -4060,6 +4105,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v10.0', '27-Nov-2026', 'The ERP as an app on the phone and the laptop: Install app on the login page (on an iPhone: Share, then Add to Home Screen). Log in with your email ID and your own password. The first time, and after Forgot password?, a 6-digit OTP comes to the email and you make the password. One sign-in page for everyone: the email first, then the password (the admin and the sub admins: user ID and password, and a code by email on a new device). Users › CAN SEE decides which ERP opens: a CRM goes on to the NGB Target ERP with the same login, CAN SEE = all CRMs opens the Target dashboard. Every login is written in the new App Login Log tab: login and logout time, how it ended, time in, location, opened from the app or the mail link, and whether the email is new. Coming back to the app after 15 minutes reads the sheets again.'],
     ['v9.10', '27-Nov-2026', 'Users › CAN SEE: a dropdown beside each email decides which ERP it opens. Target ERP · own targets goes to the NGB Target ERP sign in; Target ERP · all CRMs sees only the Target dashboard (all CRMs, view only). COMPANIES is a dropdown too.'],
     ['v9.9', '27-Nov-2026', 'No approval for new people: with Mail Settings › Approval for new people = Off, a company email that is not on the list opens the ERP straight away after the code (view only, no Excel). The first time, the code page asks for their full name once. No admin or boss approval, no form; User Manage and the Activity Log keep the record (NEW).'],
     ['v9.8.1', '26-Nov-2026', 'Short screens (a laptop zoomed in, a small laptop, a phone turned sideways): the Not billed list and the Remarks list keep their room. The top part of those two boxes takes less space, and the box scrolls when the screen is very short.'],
@@ -4549,6 +4595,7 @@ function v9Boot() {
       const tb = String(AUTH.q.tb).replace(/[^A-Za-z0-9_.-]/g, '').slice(0, 2500); delete AUTH.q.tb;
       try { google.script.history.replace(null, {}, ''); } catch (x) {   }
       if (AUTH.t && tb) { google.script.run.withSuccessHandler(() => go(AUTH.q)).withFailureHandler(() => go(AUTH.q)).touch(AUTH.t, tb); return; }
+      if (tb) { google.script.run.withSuccessHandler(r => { v10TBack(r); go(AUTH.q); }).withFailureHandler(() => go(AUTH.q)).appAdminBack(tb); return; }   
     }
     AUTH.ref = String(AUTH.q.r || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
     if (AUTH.ref) v9Ls.set('ngb_erp_r', AUTH.ref); else AUTH.ref = v9Ls.get('ngb_erp_r');
@@ -4570,6 +4617,63 @@ function v9Gate(d, co) {
  
  
 const TLINK = { url: '', at: 0, busy: false, logged: 0 };
+
+
+const TADM = { url: '', co: '', at: 0, busy: false, none: false, out: '', api: '', both: false };
+try { const j = JSON.parse(sessionStorage.getItem('ngb_erp_ta') || 'null'); if (j && j.out && j.api) { TADM.out = j.out; TADM.api = j.api; } } catch (e) {   }
+function v10TAdmUrl() { return TADM.url && TADM.co === S.co && Date.now() - TADM.at < 60000 ? TADM.url : ''; }
+function v10TAdmBtns(tu, forCo) {
+  const u = TADM.none ? tu : v10TAdmUrl(), h = u ? ` href="${esc(u)}"` : '';
+  const tip = TADM.none ? `Opens the Target ERP management page${forCo} here. Press the browser's Back button to come back to this page.`
+    : ADM.sub ? `Opens the NGB Target ERP${forCo} here, view only, already signed in. Its ‘All Company ERP’ button brings you back.`
+    : `Opens the NGB Target ERP Admin page${forCo} here, already signed in (no e-mail ID or OTP). Its ‘All Company ERP’ button brings you back.`;
+  return `<a class="btn pri rp terp${u ? '' : ' dis'}" id="terpBtn"${h} target="_top" title="${tip}">${ic('target', 16, 2.2)}Open Target ERP${ic('chevR', 15, 2.6)}</a>`
+    + `<a class="btn ghost rp ico${u ? '' : ' dis'}" id="terpNew"${h} target="_blank" rel="noopener" title="Open the Target ERP${forCo} in a new tab" aria-label="Open the Target ERP in a new tab">${ic('ext', 16, 2.2)}</a>`;
+}
+function v10TAdmSet() {
+  const u = TADM.none ? targetErpUrl() : v10TAdmUrl();
+  ['#terpBtn', '#terpNew'].forEach(sel => { const a = $(sel); if (!a) return; if (u) { a.href = u; a.classList.remove('dis'); } else { a.removeAttribute('href'); a.classList.add('dis'); } });
+}
+function v10TAdm(force) {
+  if (ROLE !== 'admin' || !ADM.t || TADM.busy) return;
+  if (!force && v10TAdmUrl()) return;
+  TADM.busy = true;
+  const co = S.co, tok = ADM.t;
+  gsr().withSuccessHandler(r => {
+    TADM.busy = false;
+    if (tok !== ADM.t) return;
+    if (!r || !r.url) { TADM.none = true; TADM.url = ''; v10TAdmSet(); return; }
+    TADM.none = false; TADM.url = r.url; TADM.co = co; TADM.at = Date.now();
+    if (r.out && r.api) { TADM.out = r.out; TADM.api = r.api; try { sessionStorage.setItem('ngb_erp_ta', JSON.stringify({ out: r.out, api: r.api })); } catch (e) {   } }
+    v10TAdmSet();
+  }).withFailureHandler(() => { TADM.busy = false; }).adminTargetLink(co);
+}
+document.addEventListener('click', ev => {   
+  const a = ev.target && ev.target.closest ? ev.target.closest('#terpBtn, #terpNew') : null;
+  if (!a || ROLE !== 'admin' || TADM.none) return;
+  if (!a.getAttribute('href')) { ev.preventDefault(); toast('One moment: the Target ERP link is on its way. Press again in a second.', 'info', 4000); v10TAdm(true); return; }
+  TADM.url = ''; setTimeout(() => v10TAdm(true), 2500);
+}, true);
+setInterval(() => { if (ROLE === 'admin' && $('#terpBtn') && document.visibilityState !== 'hidden') v10TAdm(false); }, 20000);
+ 
+function v10Beacon(api, note) {
+  const body = JSON.stringify({ fn: 'apiErpAdminOut', args: [note] });
+  try { if (navigator.sendBeacon && navigator.sendBeacon(api, body)) return; } catch (e) {   }
+  try { fetch(api, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: body }).catch(() => {}); } catch (e) {   }
+}
+function v10TOut() {
+  if (TADM.out && TADM.api) v10Beacon(TADM.api, TADM.out);
+  TADM.out = ''; TADM.api = ''; TADM.url = ''; TADM.co = '';
+  try { sessionStorage.removeItem('ngb_erp_ta'); } catch (e) {   }
+}
+ 
+function v10TBack(r) {
+  if (!r || !r.out) return;
+  if (r.tout && r.api) v10Beacon(r.api, r.tout);
+  TADM.both = true;
+  if (!ADM.t) setTimeout(() => toast('Signed out on the NGB Target ERP, so the All Company ERP is signed out too.', 'info', 7000), 600);
+}
+function v10EndTxt() { return TADM.both ? 'You signed out on the NGB Target ERP, so the All Company ERP is signed out too.' : 'Your admin sign in has ended. Please sign in again.'; }
  
 document.addEventListener('pointerdown', ev => {
   const a = ev.target && ev.target.closest ? ev.target.closest('#terpBtn') : null;
@@ -4611,12 +4715,14 @@ function v9Live(d) {
 }
 function v9NeedLogin(d) {
   const had = !!AUTH.t;
-  ['logIp', 'notice', 'otpMin', 'otpTries', 'lockMin', 'idleMin'].forEach(k => { if (d[k] !== undefined) AUTH[k] = d[k]; });
+  ['logIp', 'notice', 'otpMin', 'otpTries', 'lockMin', 'idleMin', 'newFree'].forEach(k => { if (d[k] !== undefined) AUTH[k] = d[k]; });   
   LOGQ.q = []; LOGQ.v = null; LOGQ.key = '';
   v9Clear();
   v9Ip(AUTH.logIp);
   if (d.admin) { admGate(d.admin); admForget(); v9Show(ADM.has ? 'alogin' : 'anew'); return; }    
   V9A.email = V9A.email || v9Ls.get('ngb_erp_e');
+  if ('otpMin' in d || 'app' in d) AUTH.app = d.app || null;
+  if (v10Mode() === 'pw') { v10Need(d, had); return; }
   if (d.why === 'idle') { v9Show('signedout'); return; }
   v9Show('email', { flash: d.why === 'removed' ? 'Your access was stopped. Please contact NG Brothers.' : d.why === 'moved' ? 'Your email now opens the NGB Target ERP. Press Send code to go there.' : had ? 'Your sign-in has ended. Please sign in again.' : '', kind: d.why === 'removed' ? 'err' : 'info' });
 }
@@ -4644,6 +4750,7 @@ function v9SignOut(why) {
   const where = { co: S.co, pg: MODEL ? v9Pg() : '' };
   if (tok) google.script.run.withFailureHandler(() => {}).signOut(tok, why, where, evs);
   v9Clear();
+  if (v10Mode() === 'pw') { v10Back(why === 'idle' ? { out: true } : { flash: 'You are signed out.', kind: 'info' }); return; }
   if (why === 'idle') v9Show('signedout');
   else v9Show('email', { flash: 'You are signed out.', kind: 'info' });
 }
@@ -4786,6 +4893,7 @@ function v9Screen(scr, o) {
   const s = V9A;
   const lockNote = `<div class="v9a-note">${ic('lock', 16)}<span>Only emails added by NG Brothers can sign in. The code works once and only for ${AUTH.otpMin} minutes.</span></div>`;
   const rec = AUTH.notice ? `<div class="v9a-rec">${ic('info', 14, 2.2)}<span>Sign-ins, pages opened and exports are recorded.</span></div>` : '';
+  if (scr === 'plogin' || scr === 'pcode' || scr === 'pmake' || scr === 'pemail' || scr === 'wadm' || scr === 'wcode') return v10Screen(scr, o || {});
   if (scr === 'alogin' || scr === 'anew' || scr === 'areset' || scr === 'asub') return admScreen(scr, o || {});    
   if (scr === 'email') return v9Top() + `<div class="v9a-card"><h2>Sign in</h2><p>Enter the email NG Brothers shared with you. A 6-digit code will come to this email.</p>${v9Flash(o)}${v9MailBox(s.email)}<button type="button" class="v9a-btn" data-a="send">Send code ${ic('send',
       18)}</button>${lockNote}${rec}</div>` + v9Foot();
@@ -4797,8 +4905,8 @@ function v9Screen(scr, o) {
       : `<button type="button" class="v9a-back" data-a="change">${ic('chevL', 16, 2.4)}Use a different email</button>`}<h2>Enter the code</h2><p>We sent a 6-digit code to <b>${esc(s.masked)}</b></p>${scr === 'code' && s.isNew ? v9NewBox(s) : ''}${v9Flash(o)}${v9Otp(
           )}<button type="button" class="v9a-btn" data-a="verify">Verify &amp; open ERP ${ic('chevR', 18, 2.6)}</button>`
     + `<div class="v9a-row"><span>Did not get it?</span><button type="button" class="v9a-link" data-a="resend" id="v9aRes">Send a new code</button></div>`
-    + `<div class="v9a-note">${ic('key', 16)}<span>${scr === 'ucode' ? 'Next time just your email and a new code. No form again.' : AUTH.otpTries + ' wrong codes lock this email for ' + AUTH.lockMin + ' minutes. No click for ' + AUTH.idleMin + ' minutes signs you out.'}</span></div></div>`;
-  if (scr === 'notlisted') return v9Top('sm') + `<div class="v9a-card"><h2>Sign in</h2><p>Enter the email NG Brothers shared with you. A 6-digit code will come to this email.</p>${v9MailBox(s.email)}${v9Flash(o)}`
+    + `<div class="v9a-note">${ic('key', 16)}<span>${scr === 'ucode' ? (v10Mode() === 'pw' ? 'Next time on the Log in page press First time? Get OTP and make your own password. No form again.' : 'Next time just your email and a new code. No form again.') : AUTH.otpTries + ' wrong codes lock this email for ' + AUTH.lockMin + ' minutes. No click for ' + AUTH.idleMin + ' minutes signs you out.'}</span></div></div>`;
+  if (scr === 'notlisted') return v9Top('sm') + `<div class="v9a-card">${v10Mode() === 'pw' ? '<h2>Log in</h2><p>Use your company email ID and your own password.</p>' : '<h2>Sign in</h2><p>Enter the email NG Brothers shared with you. A 6-digit code will come to this email.</p>'}${v9MailBox(s.email)}${v9Flash(o)}`
     + `<div class="v9a-ask"><span class="v9a-ai">${ic('userPlus', 20, 2.2)}</span><div><b>This email is not on the list</b><span>${s.can ? 'You can ask the admin for access. If they approve, a short form comes to this email.' :
         'Please ask the person who shared the NG Brothers ERP with you to have it added.'}</span></div></div>`
     + (s.can ? `<button type="button" class="v9a-btn" data-a="ask">${ic('userPlus', 18, 2.2)}Ask the admin for access</button>` : '')
@@ -4858,10 +4966,10 @@ function v9Show(scr, o) {
   try { a.scrollTop = 0; window.scrollTo(0, 0); } catch (e) {   }
   const aid = a.querySelector('#v9aAid');
   const nmIn = scr === 'code' && V9A.isNew && !(V9A.nm || '').trim() ? a.querySelector('#v9aName') : null;   
-  const f = nmIn || a.querySelector('.v9a-otp input') || a.querySelector('#v9fName') || (scr === 'email' || scr === 'signedout' || scr === 'notlisted' ? a.querySelector('#v9aEmail') : null)
+  const f = v10Focus(scr, a) || nmIn || a.querySelector('.v9a-otp input') || a.querySelector('#v9fName') || (scr === 'email' || scr === 'signedout' || scr === 'notlisted' ? a.querySelector('#v9aEmail') : null)
     || (scr === 'alogin' && aid && !aid.value ? aid : scr === 'alogin' || scr === 'anew' ? a.querySelector('#v9aPw') : null);    
   if (f && !(o && o.noFocus)) setTimeout(() => { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } }, 60);
-  if (scr === 'code' || scr === 'ucode' || scr === 'areset' || scr === 'asub') { v9ResTick(); V9A.rt = setInterval(v9ResTick, 1000); }    
+  if (scr === 'code' || scr === 'ucode' || scr === 'areset' || scr === 'asub' || scr === 'pcode') { v9ResTick(); V9A.rt = setInterval(v9ResTick, 1000); }    
 }
 function v9ResTick() {
   const b = $('#v9aRes'); if (!b) { clearInterval(V9A.rt); return; }
@@ -4891,6 +4999,7 @@ function v9Click(e) {
   const b = e.target.closest('[data-a]'); if (!b || V9A.busy) return;
   const a = b.dataset.a, em = $('#v9aEmail');
   if (em) V9A.email = em.value.trim().toLowerCase();
+  if (v10Click(a, b)) return;
   if (a === 'send') { v9Send(b); return; }
   if (a === 'resend') { v9Send(b, true); return; }
   if (a === 'change') { V9A.isNew = false; V9A.nm = ''; v9Show('email'); return; }
@@ -4970,9 +5079,10 @@ function v9Key(e) {
     if (e.key === 'ArrowRight' && i < 5) { all[i + 1].focus(); return; }
   }
   if (e.key !== 'Enter') return;
-  if (t.classList && t.classList.contains('v9a-eye')) return;    
+  if (t.classList && t.classList.contains('v9a-eye')) return;
+  if (v10Key(e, t)) return;    
   if (t.id === 'v9aAid' || t.id === 'v9aPw') { const nx = t.id === 'v9aAid' ? $('#v9aPw') : $('#v9aPw2'); if (nx && !nx.value) { e.preventDefault(); nx.focus(); return; } }
-  const go = $('#v9auth [data-a="send"], #v9auth [data-a="verify"], #v9auth [data-a="form"], #v9auth [data-a="asignin"], #v9auth [data-a="anew"], #v9auth [data-a="areset"], #v9auth [data-a="asub"]');
+  const go = $('#v9auth [data-a="send"], #v9auth [data-a="verify"], #v9auth [data-a="form"], #v9auth [data-a="asignin"], #v9auth [data-a="anew"], #v9auth [data-a="areset"], #v9auth [data-a="asub"], #v9auth [data-a="plogin"], #v9auth [data-a="pmake"], #v9auth [data-a="pnext"], #v9auth [data-a="wsignin"], #v9auth [data-a="wverify"]');
   if (t.id === 'v9aEmail' && V9A.scr === 'notlisted') { e.preventDefault(); V9A.email = t.value.trim().toLowerCase(); v9Send(null); return; }
   if (go) { e.preventDefault(); go.click(); }
 }
@@ -4980,11 +5090,12 @@ function v9Fill(from, digits) {
   const all = document.querySelectorAll('#v9auth .v9a-otp input');
   let k = from;
   digits.split('').forEach(d => { if (k < all.length) { all[k].value = d; k++; } });
-  if (k >= all.length) { all[all.length - 1].focus(); if (v9Code().length === 6) { const v = $('#v9auth [data-a="verify"]'); if (v) v.click(); else { const p = $('#v9aPw'); if (p) p.focus(); } } }
+  if (k >= all.length) { all[all.length - 1].focus(); if (v9Code().length === 6) { const v = $('#v9auth [data-a="verify"], #v9auth [data-a="pverify"], #v9auth [data-a="wverify"]'); if (v) v.click(); else { const p = $('#v9aPw'); if (p) p.focus(); } } }
   else all[k].focus();
 }
 function v9Input(e) {
   const t = e.target;
+  if (V9A.scr === 'pmake' && (t.id === 'v9aPw' || t.id === 'v9aPw2')) setTimeout(v10PwLive, 0);
   if (t.id === 'v9aName') V9A.nm = t.value;   
   if (t.closest && t.closest('.v9a-inp')) { t.closest('.v9a-inp').classList.remove('bad'); return; }    
   if (t.closest && t.closest('.v9a-fi')) { t.closest('.v9a-fi').classList.remove('bad'); return; }
@@ -5001,6 +5112,375 @@ function v9Paste(e) {
 }
 
  
+const V10_LM_DEF = 'pw';
+const V10 = { w: 'first', sent: false, masked: '', pt: '', name: '', isNew: false };
+const V10I = { ev: window.NGB_BIP || null };
+const V10_RULE = 'At least 8 characters, with letters and numbers. Not your email name. Both must be the same.';
+IC.phone = '<rect width="12" height="20" x="6" y="2" rx="2"/><path d="M11 18h2"/>';
+IC.laptop = '<rect width="18" height="12" x="3" y="4" rx="2"/><path d="M2 20h20"/>';
+function v10Mode() {
+  if (String((AUTH.q || {}).login || '') === 'code') return 'code';
+  if (AUTH.app === null) return 'code';
+  return V10_LM_DEF;
+}
+function v10Standalone() {
+  try {
+    if (navigator.standalone === true) return true;
+    return !!window.matchMedia && ['standalone', 'window-controls-overlay', 'minimal-ui', 'fullscreen'].some(m => window.matchMedia('(display-mode: ' + m + ')').matches);
+  } catch (e) { return false; }
+}
+function v10From() {
+  const q = AUTH.q || {};
+  if (v10Standalone() || String(q.src || '') === 'app') return 'App';
+  return q.r ? 'Mail link' : 'Browser';
+}
+function v10Info() { v9Ip(AUTH.logIp); AUTH.info.from = v10From(); return AUTH.info; }
+function v10Phone() { return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '') || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); }
+function v10Ios() {
+  const u = navigator.userAgent || '';
+  return (/iPhone|iPad|iPod/.test(u) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) && /Safari/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(u);
+}
+function v10InstHtml() {
+  if (typeof window.NGB_BEACON !== 'function' || v10Standalone()) return '';
+  const ph = v10Phone();
+  if (V10I.ev) return `<div class="v10-inst"><span class="v10-ii">${ic(ph ? 'phone' : 'laptop', 18, 2.2)}</span><div><b>Install NG Brothers ERP on this ${ph ? 'phone' : 'computer'}</b><small>${ph ? 'Icon on the home screen · opens full screen' : 'Icon on the desktop · opens in its own window'}</small></div><button type="button" class="v10-ib" data-a="pinstall">Install app</button></div>`;
+  if (v10Ios()) return `<div class="v10-inst"><span class="v10-ii">${ic('phone', 18, 2.2)}</span><div><b>Install NG Brothers ERP on this ${/iPad/.test(navigator.userAgent || '') || navigator.platform === 'MacIntel' ? 'iPad' : 'iPhone'}</b><small>In Safari tap Share, then Add to Home Screen</small></div></div>`;
+  return '';
+}
+function v10Top(kind) { return v9Top(kind).replace('<div class="v9a-in">', (v10HintOn() ? '' : v10InstHtml()) + '<div class="v9a-in">'); }
+ 
+function v10HintOn() { return (V9A.scr === 'pemail' || V9A.scr === 'plogin') && !!v10Hint(); }
+function v10InstBar() {
+  const hn = $('#v9auth .v10-hint'); if (hn) { const x = v10Hint(); if (x) hn.outerHTML = x; else hn.remove(); }   
+  const top = $('#v9auth .v9a-top'); if (!top) return;
+  const old = top.querySelector('.v10-inst'); if (old) old.remove();
+  if (['plogin', 'pcode', 'pmake', 'pemail', 'wadm', 'wcode'].indexOf(V9A.scr) < 0 || v10HintOn()) return;
+  const h = v10InstHtml(); if (h) top.insertAdjacentHTML('afterbegin', h);
+}
+function v10Install() {
+  const ev = V10I.ev; if (!ev) return;
+  try { ev.prompt(); } catch (e) { return; }
+  Promise.resolve(ev.userChoice).then(c => { V10I.ev = null; if (c && c.outcome === 'accepted') V10I.done = true; v10InstBar(); }).catch(() => {});
+}
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); V10I.ev = e; v10InstBar(); });
+window.addEventListener('appinstalled', () => { V10I.ev = null; V10I.done = true; v10InstBar(); });
+function v10MailBox(label, ac) {
+  return `<label class="v9a-lab" for="v9aEmail">${label}</label><div class="v9a-inp">${ic('mail', 20)}<input id="v9aEmail" type="email" inputmode="email" autocomplete="${ac}" autocapitalize="off" spellcheck="false" placeholder="name@ngbrothers.in" value="${esc(V9A.email || '')}"></div>`;
+}
+function v10NewBox() {   
+  return `<div class="v9a-okb v10-new"><span class="v9a-oi">${ic('userPlus', 20, 2.2)}</span><div><b>New here?</b><span>No approval is needed. Verify the code, then write your full name once and make your password.</span></div></div>`;
+}
+function v10NameBox() {
+  return `<label class="v9a-lab" for="v9aName">YOUR FULL NAME</label><div class="v9a-inp">${ic('user', 20)}<input id="v9aName" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="60" placeholder="Your full name" value="${esc(V9A.nm || V10.name || '')}"></div>`;
+}
+function v10Screen(scr, o) {
+  const rec = AUTH.notice ? `<div class="v9a-rec">${ic('info', 14, 2.2)}<span>Logins, pages opened and exports are recorded.</span></div>` : '';
+  if (scr === 'pemail' || scr === 'wadm' || scr === 'wcode') return v10OneScreen(scr, o, rec);   
+  if (scr === 'plogin') return v10Top() + '<div class="v9a-card">'
+    + (o.out ? `<div class="v9a-out"><span class="v9a-oi">${ic('timer', 22, 2.2)}</span><div><b>Signed out</b><span>No click for ${AUTH.idleMin} minutes, so the ERP signed you out to keep the data safe.</span></div></div>` : '')
+    + (o.top ? `<div class="v10-top">${v9Flash(o)}</div>` : '')
+    + v10Hint() + `<h2>Log in</h2><p>Your own password for this email.</p><div id="admMsg">${o.top ? '' : v9Flash(o)}</div>`
+    + v10MailRo() + admPwBox('v9aPw', 'PASSWORD', 'current-password', 'Your password')
+    + `<button type="button" class="v9a-btn" data-a="plogin">Log in ${ic('chevR', 18, 2.6)}</button>`
+    + '<div class="v10-links"><div><span>First time on this app?</span><button type="button" class="v9a-link" data-a="pfirst">First time? Get OTP</button></div>'
+    + '<div><span>Forgot the password?</span><button type="button" class="v9a-link" data-a="pforgot">Forgot password?</button></div></div>'
+    + `<div class="v9a-note">${ic('lock', 16)}<span>${AUTH.newFree ? 'Company emails can log in. New here? Press First time? Get OTP: no approval is needed.' : 'Only emails added by NG Brothers can log in.'} The same login works on the phone app and the laptop app.</span></div>${rec}</div>` + v9Foot();
+  const fg = V10.w === 'forgot';
+  if (scr === 'pcode') return v10Top('sm') + `<div class="v9a-card"><button type="button" class="v9a-back" data-a="pback">${ic('chevL', 16, 2.4)}${v10Kind() === 'pw' ? 'Back to Log in' : 'Back to sign in'}</button>`
+    + `<h2>${fg ? 'Forgot password' : 'First time login'}</h2><p>${fg ? 'We send a 6-digit code to your email. Then you make a new password.' : 'We send a 6-digit code to your email.'}</p><div id="admMsg">${v9Flash(o)}</div>`
+    + v10MailBox('EMAIL ID', 'email') + `<button type="button" class="v9a-btn ghost" data-a="psend">Send OTP ${ic('send', 18)}</button>`
+    + (V10.sent ? `<div class="v10-sent">${ic('checkc', 17, 2.2)}<span>OTP sent to <b>${esc(V10.masked)}</b>. Valid for ${AUTH.otpMin} minutes. Check the inbox of this email.</span></div>` + (V10.isNew ? v10NewBox() : '')
+      + `<label class="v9a-lab">OTP VERIFICATION CODE</label>${v9Otp()}<button type="button" class="v9a-btn" data-a="pverify">Verify OTP ${ic('chevR', 18, 2.6)}</button>`
+      + '<div class="v9a-row"><span>Did not get it?</span><button type="button" class="v9a-link" data-a="presend" id="v9aRes">Send a new code</button></div>'
+      + `<div class="v9a-note">${ic('key', 16)}<span>${AUTH.otpTries} wrong codes cancel this code; then press Send OTP again.</span></div>`
+      : `<div class="v9a-note">${ic('lock', 16)}<span>${AUTH.newFree ? 'Only company emails get a code.' : 'Only emails added by NG Brothers get a code.'} It works once and only for ${AUTH.otpMin} minutes.</span></div>`) + '</div>' + v9Foot();
+  return v10Top('sm') + `<div class="v9a-card"><div class="v10-chip">${ic('check', 12, 3)}EMAIL VERIFIED</div>`
+    + `<h2>${fg ? 'Make a new password' : 'Create your password'}</h2><p>${V10.isNew ? 'Write your full name once and make your own password.' : 'Make your own password.'} From now on you log in with your email ID and this password.</p><div id="admMsg">${v9Flash(o)}</div>`
+    + `<label class="v9a-lab" for="v9aMail">EMAIL ID</label><div class="v9a-inp ro">${ic('mail', 20)}<input id="v9aMail" type="email" readonly tabindex="-1" autocomplete="username" value="${esc(V9A.email)}"><span class="v10-ok" title="Verified">${ic('check', 17, 3)}</span></div>` + (V10.isNew ? v10NameBox() : '')
+    + admPwBox('v9aPw', 'CREATE PASSWORD', 'new-password', 'Your new password') + admPwBox('v9aPw2', 'CONFIRM PASSWORD', 'new-password', 'The same password')
+    + `<div class="v9a-rule" id="admRule">${V10_RULE}</div>`
+    + `<button type="button" class="v9a-btn ok" data-a="pmake">${fg ? 'Save new password' : 'Create password'} ${ic('chevR', 18, 2.6)}</button>`
+    + `<div class="v9a-note">${ic('lock', 16)}<span>${V10.isNew ? 'No approval is needed: you see the data of your companies (view only, no Excel). ' : ''}Nobody can see your password, not even NG Brothers: only a secret code of it is kept.${fg ? ' Your other logins end when it changes.' : ''}</span></div></div>` + v9Foot();
+}
+function v10Focus(scr, a) {
+  if (scr === 'plogin') { const em = a.querySelector('#v9aEmail'); return em && !em.value ? em : a.querySelector('#v9aPw'); }
+  if (scr === 'pemail') return a.querySelector('#v9aEmail');
+  if (scr === 'wadm') { const i = a.querySelector('#v9aAid'); return i && !i.value ? i : a.querySelector('#v9aPw'); }
+  if (scr === 'wcode') return a.querySelector('.v9a-otp input');
+  if (scr === 'pcode') return a.querySelector('.v9a-otp input') || a.querySelector('#v9aEmail');
+  if (scr === 'pmake') { const n = V10.isNew ? a.querySelector('#v9aName') : null; return n && !n.value.trim() ? n : a.querySelector('#v9aPw'); }
+  return null;
+}
+function v10Back(o) {
+  V10.sent = false; V10.pt = ''; V10.isNew = false;
+  if (!V9A.email) V9A.email = v9Ls.get('ngb_erp_e');   
+  const k = v10Kind();
+  v9Show(k === 'pw' ? 'plogin' : k === 'admin' ? 'wadm' : 'pemail', o || {});
+}
+function v10Need(d, had) {
+  if (d.why === 'idle') { v10Back({ out: true }); return; }
+  v10Back(d.why === 'removed' ? { flash: 'Your access was stopped. Please contact NG Brothers.', kind: 'err' } : had ? { flash: 'Your login has ended. Please log in again.', kind: 'info' } : {});
+}
+function v10Click(a, b) {
+  if (a === 'plogin') { v10LogIn(b); return true; }
+  if (a === 'pnext') { v10Next(b); return true; }
+  if (a === 'pchg') { v10Kind(V9A.email, ''); V10.sent = false; V10.pt = ''; V10.isNew = false; v9Show('pemail'); return true; }
+  if (a === 'wsignin') { v10AdmSignIn(b); return true; }
+  if (a === 'wverify') { v10AdmCode(b); return true; }
+  if (a === 'wback') { v9Show('wadm'); return true; }
+  if (a === 'pfirst' || a === 'pforgot') { V10.w = a === 'pfirst' ? 'first' : 'forgot'; V10.sent = false; V10.pt = ''; V10.isNew = false; v9Show('pcode'); return true; }
+  if (a === 'psend' || a === 'presend') { v10Send(b, a === 'presend'); return true; }
+  if (a === 'pverify') { v10Check(b); return true; }
+  if (a === 'pmake') { v10Make(b); return true; }
+  if (a === 'pback') { v10Back(); return true; }
+  if (a === 'pinstall') { v10Install(); return true; }
+  if (a === 'change' && v10Mode() === 'pw') { v10Kind(V9A.email, ''); v10Back(); return true; }
+  return false;
+}
+function v10Key(e, t) {
+  if (V9A.scr === 'pmake' && t.id === 'v9aName') { const p = $('#v9aPw'); if (p && !p.value) { e.preventDefault(); p.focus(); return true; } }   
+  if (V9A.scr === 'plogin' && t.id === 'v9aEmail') { const p = $('#v9aPw'); if (p && !p.value) { e.preventDefault(); p.focus(); return true; } }
+  if (V9A.scr === 'pcode') { e.preventDefault(); const x = $(t.id === 'v9aEmail' || !V10.sent ? '#v9auth [data-a="psend"]' : '#v9auth [data-a="pverify"]'); if (x) x.click(); return true; }
+  if (V9A.scr === 'notlisted' && t.id === 'v9aEmail' && v10Mode() === 'pw') { e.preventDefault(); V9A.email = t.value.trim().toLowerCase(); v9Show('pemail'); return true; }
+  if (V9A.scr === 'pemail' && t.id === 'v9aEmail') { e.preventDefault(); V9A.email = t.value.trim().toLowerCase(); v10Next($('#v9auth [data-a="pnext"]')); return true; }
+  if (V9A.scr === 'wadm' && t.id === 'v9aPw') { e.preventDefault(); v10AdmSignIn($('#v9auth [data-a="wsignin"]')); return true; }
+  return false;
+}
+function v10EmailOk() {
+  const em = V9A.email;
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return em;
+  admBad('v9aEmail', em ? 'Write the full email id, like name@company.com.' : 'Write your email id.');
+  return '';
+}
+function v10Stop(r) {
+  if (r.state === 'notListed') { V9A.can = !!r.canAsk; v9Show('notlisted'); return true; }
+  if (r.state === 'pending') { V9A.step = r.step || 1; v9Show('asked', { again: true, text: r.msg }); return true; }
+  if (r.state === 'rejected') { v9Show('msg', { title: 'Not approved', text: r.msg, icon: 'xc', kind: 'err', back: 'Back to Log in' }); return true; }
+  return false;
+}
+function v10LogIn(btn) {
+  const em = v10EmailOk(); if (!em) return;
+  const pwI = $('#v9aPw'), pw = pwI ? pwI.value : '';
+  if (!pw) { admBad('v9aPw', 'Write your password.'); return; }
+  v10Info();
+  v9Run('appSignIn', [em, pw, AUTH.ref, AUTH.info], r => {
+    if (r.ok && r.route === 'erp' && r.token) { v9Ls.set('ngb_erp_e', em); v9In(r.token); v10Where(r.token, r.loc); return; }
+    if (r.ok && r.route === 'target' && r.url) { v9Ls.set('ngb_erp_e', em); v10ToTarget(r); return; }
+    if (v10Stop(r)) return;
+    const p = $('#v9aPw'); if (p) p.value = '';
+    if (r.needFirst) { admMsg(esc(r.msg), 'info'); const f = $('#v9auth [data-a="pfirst"]'); if (f) f.focus(); return; }
+    if (r.field === 'email') { admBad('v9aEmail', esc(r.msg)); return; }
+    if (r.locked || r.state) { admMsg(esc(r.msg || 'You cannot log in now.'), 'err'); return; }
+    admBad('v9aPw', esc(r.msg || 'Wrong email or password.'));
+  }, btn);
+}
+function v10ToTarget(r) {
+  const framed = window.top !== window.self;
+  v9Show('msg', { xs: 1, title: 'Opening the NGB Target ERP', icon: 'target', kind: 'ok',
+    html: `Hello <b>${esc(r.name || '')}</b>. Your email opens the NGB Target ERP.` + (framed ? `<a class="v9a-btn v10-go" href="${esc(r.url)}" target="_top" rel="noopener">Open NGB Target ERP ${ic('chevR', 18, 2.6)}</a>` : ' One moment…') });
+  if (framed) { v10Where(r.wt, r.loc); return; }
+  v10Where(r.wt, r.loc, () => { location.href = r.url; });
+}
+function v10Where(who, on, then) {
+  let done = false;
+  const fin = () => { if (done) return; done = true; if (then) then(); };
+  if (!on || !who || !navigator.geolocation) { fin(); return; }
+  if (then) setTimeout(fin, 12000);
+  try {
+    navigator.geolocation.getCurrentPosition(p => {
+      const c = p.coords || {};
+      google.script.run.withSuccessHandler(fin).withFailureHandler(fin).appWhere(who, { lat: c.latitude, lon: c.longitude, acc: c.accuracy });
+    }, fin, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
+  } catch (e) { fin(); }
+}
+function v10Send(btn, again) {
+  const em = v10EmailOk(); if (!em) return;
+  v10Info();
+  v9Run('appSendCode', [em, V10.w, AUTH.ref, AUTH.info], r => {
+    if (r.state === 'sent') {
+      const was = V10.sent;
+      V10.isNew = !!r.isNew; if (r.isNew) V10.w = 'first';   
+      V10.sent = true; V10.masked = r.masked || em; if (r.min) AUTH.otpMin = r.min;
+      V9A.resendAt = Date.now() + (r.resendIn || 60) * 1000;
+      v9Ls.set('ngb_erp_e', em);
+      const fl = r.same ? 'The last code is still on its way. Check the inbox and the spam folder.' : was || again ? 'A new code is on its way.'
+        : V10.w === 'first' && r.has ? 'This email already has a password. You can go back and log in with it, or go on to make a new one.' : '';
+      v9Show('pcode', fl ? { flash: fl, kind: r.same || r.has ? 'info' : 'ok' } : null);
+      return;
+    }
+    if (v10Stop(r)) return;
+    if (r.state === 'bad') { admBad('v9aEmail', esc(r.msg)); return; }
+    admMsg(esc(r.msg || 'Not sent.'));
+  }, btn);
+}
+function v10Check(btn) {
+  const c = v9Code();
+  if (!/^\d{6}$/.test(c)) { const f = Array.prototype.find.call(document.querySelectorAll('#v9auth .v9a-otp input'), i => !i.value); if (f) f.focus(); admMsg('Write the 6-digit OTP from the mail.'); return; }
+  v10Info();
+  v9Run('appCheckCode', [V9A.email, c, AUTH.info], r => {
+    if (r.ok && r.pt) { V10.pt = r.pt; V10.name = r.name || ''; if (r.w) V10.w = r.w; V10.isNew = !!r.isNew; v9Show('pmake'); return; }
+    document.querySelectorAll('#v9auth .v9a-otp input').forEach(i => { i.value = ''; });
+    if (r.expired) { V10.sent = false; v9Show('pcode', { flash: esc(r.msg || 'This code has run out. Ask for a new code.'), kind: 'err' }); return; }
+    const f = $('#v9auth .v9a-otp input'); if (f) f.focus();
+    admMsg(esc(r.msg || 'Wrong code.'));
+  }, btn);
+}
+function v10PwLive() {
+  const a = ($('#v9aPw') || {}).value || '', b = ($('#v9aPw2') || {}).value || '', r = $('#admRule'), i2 = $('#v9aPw2');
+  const good = !!a && !admRule(a, V9A.email) && a === b;
+  if (r) { r.classList.toggle('good', !!a && !admRule(a, V9A.email)); if (a && !admRule(a, V9A.email)) r.classList.remove('bad'); }
+  const w = i2 && i2.closest('.v9a-inp'); if (!w) return;
+  w.classList.toggle('good', good);
+  const k = w.querySelector('.v10-ok');
+  if (good && !k) w.insertBefore(Object.assign(document.createElement('span'), { className: 'v10-ok', innerHTML: ic('check', 17, 3) }), w.querySelector('.v9a-eye'));
+  else if (!good && k) k.remove();
+}
+function v10Make(btn) {
+  const ni = V10.isNew ? $('#v9aName') : null, nm = ni ? ni.value.replace(/\s+/g, ' ').trim() : '';   
+  if (ni) V9A.nm = ni.value;
+  if (ni && nm.length < 2) { admBad('v9aName', 'Write your full name.'); return; }
+  const a = ($('#v9aPw') || {}).value || '', b = ($('#v9aPw2') || {}).value || '', why = admRule(a, V9A.email), r = $('#admRule');
+  if (r) r.classList.toggle('bad', !!why);
+  if (why) { admBad('v9aPw', esc(why)); return; }
+  if (a !== b) { admBad('v9aPw2', 'The two passwords are not the same. Type the same password twice.'); return; }
+  v10Info();
+  v9Run('appMakePassword', [V9A.email, V10.pt, a, AUTH.info, nm], x => {
+    if (x.ok) { v10Kind(V9A.email, 'pw'); v10Back({ top: 1, flash: V10.w === 'forgot' ? 'New password saved. Please log in.' : 'Password created. Please log in.', kind: 'ok' }); return; }
+    if (x.field === 'pw') { admBad('v9aPw', esc(x.msg)); return; }
+    if (x.field === 'name') { admBad('v9aName', esc(x.msg)); return; }
+    V10.pt = ''; V10.sent = false;
+    v9Show('pcode', { flash: esc(x.msg || 'This step has run out. Press Send OTP again.'), kind: 'err' });
+  }, btn);
+}
+window.addEventListener('pagehide', ev => {
+  if (ev.persisted || !AUTH.t || ROLE === 'admin' || typeof window.NGB_BEACON !== 'function') return;
+  if (TLINK.logged && Date.now() - TLINK.logged < 15000) return;
+  try { window.NGB_BEACON('appLeave', [AUTH.t]); } catch (e) {   }
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden || !GAS || !MODEL || LOAD[S.co] || MARKING || MARK || document.body.classList.contains('v9auth-on')) return;
+  const c = CACHE[S.co];
+  if (c && c.at && Date.now() - c.at > 15 * 60 * 1000) loadGas(true);
+});
+
+ 
+ 
+function v10Kind(em, k) {
+  if (arguments.length > 1) { v9Ls.set('ngb_erp_k', k && em ? em + '|' + k : ''); return k; }
+  const v = v9Ls.get('ngb_erp_k'), i = v.lastIndexOf('|');
+  return i > 0 && V9A.email && v.slice(0, i) === V9A.email ? v.slice(i + 1) : '';
+}
+function v10MailRo() {
+  return `<label class="v9a-lab" for="v9aMail">EMAIL ID</label><div class="v9a-inp ro">${ic('mail', 20)}<input id="v9aMail" type="email" readonly tabindex="-1" autocomplete="username" value="${esc(V9A.email)}"><button type="button" class="v10-chg" data-a="pchg">Change</button></div>`;
+}
+ 
+function v10Hint() {
+  const q = AUTH.q || {};
+  if (!(q.app || q.install) || V10I.done || typeof window.NGB_BEACON !== 'function' || v10Standalone()) return '';
+  const ph = v10Phone();
+  if (V10I.ev) return `<div class="v10-hint">${ic(ph ? 'phone' : 'laptop', 20, 2.2)}<div><b>Install the NG Brothers ERP app</b>Press Install app, then Install. The app icon comes on your ${ph ? 'home screen' : 'desktop'}.`
+    + `<br><button type="button" class="v10-ib" data-a="pinstall">Install app</button></div></div>`;
+  if (v10Ios()) return `<div class="v10-hint">${ic('phone', 20, 2.2)}<div><b>Install the NG Brothers ERP app</b><ol><li>Tap Share at the bottom of Safari.</li><li>Tap Add to Home Screen, then Add.</li></ol></div></div>`;
+  return `<div class="v10-hint">${ic(ph ? 'phone' : 'laptop', 20, 2.2)}<div><b>Install the NG Brothers ERP app</b>${ph
+    ? 'Open this page in Chrome (Android) or Safari (iPhone), then use Install app / Add to Home Screen from the browser menu.'
+    : 'Open this page in Chrome or Edge, then press the Install icon at the right end of the address bar (or menu › Install NG Brothers ERP).'}</div></div>`;
+}
+function v10OneScreen(scr, o, rec) {
+  const k = t => `<div class="v9a-k adm">${ic('shield', 13, 2.6)}${t}</div>`;
+  if (scr === 'pemail') return v10Top() + '<div class="v9a-card">'
+    + (o.out ? `<div class="v9a-out"><span class="v9a-oi">${ic('timer', 22, 2.2)}</span><div><b>Signed out</b><span>No click for a while, so the ERP signed you out to keep the data safe.</span></div></div>` : '')
+    + (o.top ? `<div class="v10-top">${v9Flash(o)}</div>` : '') + v10Hint()
+    + `<h2>Sign in</h2><p>One sign-in for everyone at NG Brothers. Start with your company email ID.</p><div id="admMsg">${o.top ? '' : v9Flash(o)}</div>`
+    + v10MailBox('EMAIL ID', 'username')
+    + `<button type="button" class="v9a-btn" data-a="pnext">Continue ${ic('chevR', 18, 2.6)}</button>`
+    + '<div class="v10-who"><span>ADMIN</span><span>SUB ADMIN</span><span>USER</span><span>SUB USER</span><span>CRM</span></div>'
+    + `<div class="v9a-note">${ic('lock', 16)}<span>Only emails added by NG Brothers can sign in. The same sign-in works on the phone app and the laptop app.</span></div>${rec}</div>` + v9Foot();
+  if (scr === 'wadm') return v10Top('sm') + '<div class="v9a-card">'
+    + (o.out ? `<div class="v9a-out"><span class="v9a-oi">${ic('timer', 22, 2.2)}</span><div><b>Signed out</b><span>No click for ${ADM.idleMin} minutes, so the ERP signed you out to keep the data safe.</span></div></div>` : '')
+    + (o.top ? `<div class="v10-top">${v9Flash(o)}</div>` : '')
+    + k('ADMIN · SUB ADMIN') + `<h2>Admin sign in</h2><p>Your user ID and password, the same as on your admin link.</p><div id="admMsg">${o.top ? '' : v9Flash(o)}</div>`
+    + v10MailRo() + admIdBox() + admPwBox('v9aPw', 'PASSWORD', 'current-password', 'Your password')
+    + `<button type="button" class="v9a-btn" data-a="wsignin">Sign in ${ic('chevR', 18, 2.6)}</button>`
+    + `<div class="v9a-note">${ic('shield', 16)}<span>Main admin: user ID admin. Sub admin: your user ID from the Sub Admins tab. A new laptop or phone gets a code by email once, then it is trusted for 30 days. ${ADM.tries} wrong tries lock that user ID here for ${ADM.lockMin} minutes.</span></div>`
+    + `<div class="v9a-note">${ic('key', 16)}<span>First time, or forgot the password? Make it on your admin link with Get a code by email.</span></div></div>` + v9Foot();
+  return v10Top('sm') + `<div class="v9a-card"><button type="button" class="v9a-back" data-a="wback">${ic('chevL', 16, 2.4)}Back to sign in</button>` + k('ADMIN · NEW DEVICE')
+    + `<h2>Is it you?</h2><p>This laptop or phone is new for the ERP. We sent a 6-digit code to <b>${esc(V10.masked)}</b>.</p><div id="admMsg">${v9Flash(o)}</div>`
+    + `<label class="v9a-lab">CODE FROM THE MAIL</label>${v9Otp()}<button type="button" class="v9a-btn" data-a="wverify">Verify &amp; open ERP ${ic('chevR', 18, 2.6)}</button>`
+    + `<div class="v9a-note">${ic('lock', 16)}<span>The code works once, for ${AUTH.otpMin} minutes. After it, this device needs no code for 30 days.</span></div></div>` + v9Foot();
+}
+ 
+function v10Next(btn) {
+  const em = v10EmailOk(); if (!em) return;
+  v10Info();
+  v9Run('appWho', [em, AUTH.ref, AUTH.info], r => {
+    const kind = r.kind || '';
+    v9Ls.set('ngb_erp_e', em);
+    if (kind === 'admin') {
+      if (r.web === false) { admMsg('Admin: please sign in on the NG Brothers ERP website or app, or on your admin link.', 'info'); return; }
+      ['tries', 'lockMin', 'idleMin'].forEach(x => { if (r[x]) ADM[x] = r[x]; });
+      v10Kind(em, 'admin'); v9Show('wadm'); return;
+    }
+    if (kind === 'pw') { v10Kind(em, 'pw'); v9Show('plogin'); return; }
+    if (kind === 'first' || kind === 'new') {
+      v10Kind(em, ''); V10.w = 'first'; V10.sent = false; V10.pt = ''; V10.isNew = false;
+      v9Show('pcode', { flash: kind === 'new' ? 'New here? No approval is needed. Press Send OTP: a code comes to this email, then you write your full name and make your password.'
+        : 'This email has no password yet. Press Send OTP: a code comes to this email, then you make your password.', kind: 'info' });
+      return;
+    }
+    v10Kind(em, '');
+    if (kind === 'stop' && v10Stop(r)) return;
+    if (kind === 'bad' || r.state === 'domain') { admBad('v9aEmail', esc(r.msg || 'This email cannot sign in.')); return; }
+    admMsg(esc(r.msg || 'You cannot sign in now.'), 'err');
+  }, btn);
+}
+ 
+function v10Dev() {
+  let d = v9Ls.get('ngb_erp_dv');
+  if (!/^[a-f0-9]{48}$/.test(d)) {
+    try { const a = new Uint8Array(24); crypto.getRandomValues(a); d = Array.prototype.map.call(a, x => (x < 16 ? '0' : '') + x.toString(16)).join(''); } catch (e) { d = ''; }
+    if (d) v9Ls.set('ngb_erp_dv', d);
+    if (v9Ls.get('ngb_erp_dv') !== d) d = '';
+  }
+  return d;
+}
+function v10AdmSignIn(btn) {
+  const idI = $('#v9aAid'), pwI = $('#v9aPw');
+  V9A.aid = idI ? idI.value.trim() : '';
+  const pw = pwI ? pwI.value : '', low = V9A.aid.toLowerCase();
+  if (low !== 'admin' && !/^[a-z0-9][a-z0-9._-]{1,29}$/.test(low)) {
+    admBad('v9aAid', V9A.aid ? 'This is not a user ID. Write admin, or your user ID from the Sub Admins tab.' : 'Write your user ID: admin, or your user ID from the Sub Admins tab.'); return;
+  }
+  if (!pw) { admBad('v9aPw', 'Write your password.'); return; }
+  v10Info();
+  v9Run('appAdminSignIn', [V9A.email, V9A.aid, pw, v10Dev(), AUTH.info], r => {
+    if (r.ok && r.token) { v10AdmIn(r); return; }
+    const p = $('#v9aPw'); if (p) p.value = '';
+    if (r.needCode) { V10.masked = r.masked || ''; if (r.min) AUTH.otpMin = r.min; v9Show('wcode', r.same ? { flash: 'The last code is still on its way. Check the inbox and the spam folder.', kind: 'info' } : null); return; }
+    if (r.field === 'id') { admBad('v9aAid', esc(r.msg)); return; }
+    if (r.field === 'email') { v10Kind(V9A.email, ''); v9Show('pemail', { flash: esc(r.msg), kind: 'err' }); return; }
+    if (r.locked || !('left' in r)) { admMsg(esc(r.msg || 'You cannot sign in now.'), 'err'); return; }
+    admBad('v9aPw', esc(r.msg || 'Wrong user ID or password.'));
+  }, btn);
+}
+function v10AdmCode(btn) {
+  const c = v9Code();
+  if (!/^\d{6}$/.test(c)) { const f = Array.prototype.find.call(document.querySelectorAll('#v9auth .v9a-otp input'), i => !i.value); if (f) f.focus(); admMsg('Write the 6-digit code from the mail.'); return; }
+  v10Info();
+  v9Run('appAdminCode', [V9A.email, V9A.aid, c, v10Dev(), AUTH.info], r => {
+    if (r.ok && r.token) { v10AdmIn(r); return; }
+    document.querySelectorAll('#v9auth .v9a-otp input').forEach(i => { i.value = ''; });
+    if (r.expired) { v9Show('wadm', { flash: esc(r.msg || 'This code has run out. Sign in again.'), kind: 'err' }); return; }
+    const f = $('#v9auth .v9a-otp input'); if (f) f.focus();
+    admMsg(esc(r.msg || 'Wrong code.'));
+  }, btn);
+}
+ 
+function v10AdmIn(r) {
+  ROLE = 'admin'; ADM.w = true;
+  try { sessionStorage.setItem('ngb_erp_aw', '1'); } catch (e) {   }
+  v10Kind(V9A.email, 'admin');
+  admIn(r);
+}
 function admPwBox(id, label, ac, ph) {
   return `<label class="v9a-lab" for="${id}">${label}</label><div class="v9a-inp">${ic('lock', 20)}<input id="${id}" type="password" autocomplete="${ac}" autocapitalize="off" spellcheck="false" maxlength="64" placeholder="${ph}">`
     + `<button type="button" class="v9a-eye" data-a="aeye" aria-label="Show password" aria-pressed="false" title="Show password">${ic('eye', 19)}</button></div>`;
@@ -5043,7 +5523,7 @@ function admScreen(scr, o) {
 function admGate(g) {
   if (g) Object.assign(ADM, { id: g.id || ADM.id, has: !!g.has, mask: g.mask || ADM.mask, idleMin: g.idleMin || ADM.idleMin, tries: g.tries || ADM.tries, lockMin: g.lockMin || ADM.lockMin });
 }
-function admForget() { ADM.t = ''; ADM.lastTouch = 0; admSubSet(null); try { sessionStorage.removeItem('ngb_erp_at'); } catch (e) {   } }
+function admForget() { ADM.t = ''; ADM.w = false; ADM.lastTouch = 0; admSubSet(null); try { sessionStorage.removeItem('ngb_erp_at'); sessionStorage.removeItem('ngb_erp_aw'); } catch (e) {   } }
  
 function admSubSet(s) {
   ADM.sub = s && s.id ? { id: String(s.id), name: String(s.name || s.id) } : null;
@@ -5200,17 +5680,24 @@ function admIn(r) {
 }
  
 function admEnded(x) {
-  const sub = ADM.sub;    
+  const sub = ADM.sub, web = ADM.w;    
+  v10TOut();   
   admForget(); admGate(x.gate);
   v9Clear();
   Object.keys(LOAD).forEach(k => { LOAD[k] = false; });
   MARKING = false;
+  if (web) {   
+    if (sub) V9A.aid = sub.id;
+    v10Back(x.why === 'idle' ? { out: true } : x.why === 'removed' ? { flash: 'Your sub admin sign in was stopped. Ask the main admin.', kind: 'err' }
+      : { flash: x.why === 'changed' ? 'The password was changed. Please sign in with the new password.' : v10EndTxt(), kind: 'info' });
+    return;
+  }
   if (!x.gate) { renderShell(loadingMsg()); loadGas(); return; }
   if (sub) V9A.aid = sub.id;
   v9Show(ADM.has || sub ? 'alogin' : 'anew', x.why === 'idle' ? { out: true }
     : x.why === 'removed' ? { flash: 'Your sub admin sign in was stopped. Ask the main admin.', kind: 'err' }
     : { flash: x.why === 'changed' ? (sub ? 'Your password was changed. Sign in with the new password.' : 'The admin password was changed. Please sign in with the new password.')
-      : 'Your admin sign in has ended. Please sign in again.', kind: 'info' });
+      : v10EndTxt(), kind: 'info' });
 }
 function admSignOut(why) {
   const tok = ADM.t, now = Date.now();
@@ -5219,9 +5706,12 @@ function admSignOut(why) {
     if (LOGQ.v) { LOGQ.q.push({ k: 'd', ref: LOGQ.v.id, ms: now - LOGQ.v.t, t: now }); LOGQ.v = null; }
     evs = v9Take(); clearTimeout(LOGQ.tm);
   }
+  const web = ADM.w;
+  v10TOut();   
   admForget();
   if (tok) google.script.run.withFailureHandler(() => {}).adminSignOut(tok, why, evs);
   v9Clear();
+  if (web) { v10Back(why === 'idle' ? { out: true } : { top: 1, flash: 'You are signed out.', kind: 'info' }); return; }   
   v9Show('alogin', why === 'idle' ? { out: true } : { flash: 'You are signed out.', kind: 'info' });
 }
 
@@ -5276,6 +5766,8 @@ function v9Boss(bt, ans) {
 }
 const _v9render = render;
 render = function (quiet) { _v9render(quiet); v9Track(); if ($('#terpBtn') && !TLINK.url) v9TLink(true); };
+const _v10render = render;   
+render = function (quiet) { _v10render(quiet); if (ROLE === 'admin' && $('#terpBtn') && !TADM.none && !v10TAdmUrl()) v10TAdm(true); };
 const _v9rdb = renderDbBody;
 renderDbBody = function () { _v9rdb(); v9Track(); };
 
