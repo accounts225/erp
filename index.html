@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.2 (11-Dec-2026) of the Index (HTML file) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.3 (11-Dec-2026) of the Index (HTML file) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.2 · 11-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.3 · 11-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · tv 1297 lines, longest 12127 (line 247) · os 703 lines, longest 4920 (line 11) · ui 4319 lines, longest 854 (line 2264)';    
+  var BUILT = 'engine 301 lines, longest 208 (line 230) · tv 1297 lines, longest 12127 (line 247) · os 839 lines, longest 4920 (line 15) · ui 4323 lines, longest 854 (line 2265)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1647,8 +1647,8 @@ html.tv-open,html.tv-open body{overflow:hidden}
 .osv .reg td.pr{white-space:nowrap}
 .osv .reg th,.osv .reg td{padding-left:8px;padding-right:8px}
 .osv .reg th.two{white-space:normal;line-height:1.35}
-.osv .reg tr[data-osp],.osv .reg tr[data-oscomp],.osv .reg tr[data-osm],.osv .reg tr[data-osco]{cursor:pointer}
-.osv .reg tr[data-osp]:hover td,.osv .reg tr[data-oscomp]:hover td,.osv .reg tr[data-osm]:hover td,.osv .reg tr[data-osco]:hover td{background:#FDF4FF}
+.osv .reg tr[data-osp],.osv .reg tr[data-oscomp],.osv .reg tr[data-ospop],.osv .reg tr[data-osm],.osv .reg tr[data-osco]{cursor:pointer}
+.osv .reg tr[data-osp]:hover td,.osv .reg tr[data-oscomp]:hover td,.osv .reg tr[data-ospop]:hover td,.osv .reg tr[data-osm]:hover td,.osv .reg tr[data-osco]:hover td{background:#FDF4FF}
 .osv .reg tr[tabindex]:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
 .osv .osno{font-variant-numeric:tabular-nums}
 .osv .ostrend .lab{font-size:12px;font-weight:700;fill:#0F172A}
@@ -1666,8 +1666,8 @@ html.tv-open,html.tv-open body{overflow:hidden}
 .osv .oscl{margin-top:6px}
 .osv .coline{display:grid;grid-template-columns:170px minmax(0,1fr) 96px 52px;gap:12px;align-items:center;padding:9px 2px;border-bottom:1px dashed var(--line2);font-size:12.5px}
 .osv .coline:last-child{border-bottom:0}
-.osv .coline[data-osco],.osv .coline[data-oscomp]{cursor:pointer;border-radius:8px}
-.osv .coline[data-osco]:hover,.osv .coline[data-oscomp]:hover{background:#FDF4FF}
+.osv .coline[data-osco],.osv .coline[data-oscomp],.osv .coline[data-ospop]{cursor:pointer;border-radius:8px}
+.osv .coline[data-osco]:hover,.osv .coline[data-oscomp]:hover,.osv .coline[data-ospop]:hover{background:#FDF4FF}
 .osv .coline[role="button"]:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
 .osv .coline .cn{display:flex;align-items:center;gap:9px;font-weight:650;min-width:0}
 .osv .coline .cn > span{min-width:0;overflow-wrap:anywhere}
@@ -1714,6 +1714,20 @@ html.tv-open,html.tv-open body{overflow:hidden}
 @media (max-width:1240px){.osv .segs.os5{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:860px){.osv .segs.os3,.osv .segs.os5{grid-template-columns:repeat(2,minmax(0,1fr))}.osv .coline{grid-template-columns:120px minmax(0,1fr) 84px 46px;gap:8px}}
 @media (max-width:520px){.osv .segs.os2,.osv .segs.os3,.osv .segs.os5{grid-template-columns:minmax(0,1fr)}.osv .coline{grid-template-columns:minmax(0,1fr) 84px;row-gap:6px}.osv .coline .osb{grid-column:1 / -1;order:3}.osv .coline .p{display:none}.osv .coline.oscf{grid-template-columns:64px minmax(0,1fr) 84px}.osv .coline.oscf .os2b{grid-column:auto;order:0}}
+
+.ospw{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:30px}
+.ospw[hidden]{display:none}
+html.ospopen{overflow:hidden}
+.ospw.osq .mback,.ospw.osq .mbox,.ospw.osq .mst,.ospw.osq .mchips div,.ospw.osq .tall span{animation:none}
+.osv .mbody h4.osph{margin-top:20px}
+.osv .mbody .osnote{margin-top:6px}
+.osv .mbody .mixl{margin-bottom:4px}
+.osv .mixr.osoff{cursor:default}
+.osv .mixr.osoff:hover{background:none}
+.osv .reg.ospt td.party{min-width:0}
+.osv .reg.ospt td.party small .lk{font-weight:500}
+.ospw .mhint{position:sticky;bottom:0;z-index:3}
+@media (max-width:520px){.ospw{padding:8px}.ospw .hb .hbr.os{grid-template-columns:18px minmax(0,1fr) 74px 42px}.ospw .hb .hbr.os .hbt{display:none}}
 body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 </style>
 </head>
@@ -1728,7 +1742,7 @@ body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.2 · 11-Dec-2026</p>
+<p class="bver">Index v11.3 · 11-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1743,7 +1757,7 @@ body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.2 · 11-Dec-2026</p>
+<p class="bver">Index v11.3 · 11-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -3357,6 +3371,10 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
 
 
 
+
+
+
+
 (function (root) {
   'use strict';
   const IC = {"alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","building":"<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"/><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"/><path d=\"M10 6h4\"/><path d=\"M10 10h4\"/><path d=\"M10 14h4\"/><path d=\"M10 18h4\"/>","calendar":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M16 2v4\"/><path d=\"M8 2v4\"/><path d=\"M3 10h18\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","checkc":"<path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"/><path d=\"m9 11 3 3L22 4\"/>","chevD":"<path d=\"m6 9 6 6 6-6\"/>","chevL":"<path d=\"m15 18-6-6 6-6\"/>","chevR":"<path d=\"m9 18 6-6-6-6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","coins":"<circle cx=\"8\" cy=\"8\" r=\"6\"/><path d=\"M18.09 10.37A6 6 0 1 1 10.34 18\"/><path d=\"M7 6h1v4\"/><path d=\"m16.71 13.88.7.71-2.82 2.82\"/>","download":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/>","eye":"<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","file":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","filter":"<polygon points=\"22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3\"/>","fuel":"<line x1=\"3\" x2=\"15\" y1=\"22\" y2=\"22\"/><line x1=\"4\" x2=\"14\" y1=\"9\" y2=\"9\"/><path d=\"M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18\"/><path d=\"M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","halfc":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3a9 9 0 0 1 0 18z\" fill=\"currentColor\"/>","hourglass":"<path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","layers":"<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>","list":"<path d=\"M3 12h.01\"/><path d=\"M3 18h.01\"/><path d=\"M3 6h.01\"/><path d=\"M8 12h13\"/><path d=\"M8 18h13\"/><path d=\"M8 6h13\"/>","mouse":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","package":"<path d=\"m7.5 4.27 9 5.15\"/><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"/><path d=\"m3.3 7 8.7 5 8.7-5\"/><path d=\"M12 22V12\"/>","pause":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"10\" x2=\"10\" y1=\"15\" y2=\"9\"/><line x1=\"14\" x2=\"14\" y1=\"15\" y2=\"9\"/>","receipt":"<path d=\"M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 17.5v-11\"/>","rupee":"<path d=\"M6 3h12\"/><path d=\"M6 8h12\"/><path d=\"m6 13 8.5 8\"/><path d=\"M6 13h3\"/><path d=\"M9 13c6.667 0 6.667-10 0-10\"/>","search":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","sort":"<path d=\"m21 16-4 4-4-4\"/><path d=\"M17 20V4\"/><path d=\"m3 8 4-4 4 4\"/><path d=\"M7 4v16\"/>","store":"<path d=\"m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7\"/><path d=\"M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8\"/><path d=\"M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4\"/><path d=\"M2 7h20\"/><path d=\"M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7\"/>","trend":"<polyline points=\"22 7 13.5 15.5 8.5 10.5 2 17\"/><polyline points=\"16 7 22 7 22 13\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"/><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>"};
@@ -3672,6 +3690,9 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     return `<span class="ost ${k}">${ic(i, 13, 2.4)}${st}</span>`;
   }
   const segChip = s => SEGC[s] ? `<em><i style="background:${SEGC[s]}"></i>${segName(s)}</em>` : '';
+   
+  const pl = (t, v) => v === '' || v == null ? '<span class="dim">–</span>'
+    : `<span class="lk" data-ospop="${t}" data-osk="${h(v)}" role="button" tabindex="0" title="Click for the ${t === 'comp' ? 'product' : 'company'} split">${h(v)}</span>`;
   const ageBar = (age, max) => `<span class="osb">${age.map((v, i) => v > EPS ? `<i style="flex:0 0 calc(${wpc(v, max)}% - 2px);background:${AG[i]}" title="${AGL[i]} ${fL(v)}"></i>` : '').join('')}</span>`;
    
   function billNo(c, b) {
@@ -3758,10 +3779,10 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     return card(cls, ps.length === 1 ? 'Top party' : `Top ${ps.length || ''} parties`.replace('  ', ' '), 'Still due · split by age · click a party for its bills', body, ageLegend());
   }
   function cardOldest(c, A, cls, n) {
-    const bs = A.oldest.slice(0, n), wide = cls === 'c12', sub = c.host.link ? 'Click a bill no. to open it as Tally prints it' : 'Still due · the oldest bill date first';
+    const bs = A.oldest.slice(0, n), wide = cls === 'c12', sub = c.host.link ? 'Click a bill no. to open it as Tally prints it · a company or product for its breakdown' : 'Still due · the oldest bill date first · click a company or product for its breakdown';
     if (!bs.length) return card(cls, 'Oldest unpaid bills', sub, nothing('No bill is due for these filters.'));
     return card(cls, 'Oldest unpaid bills', sub, `<div class="tw"><table class="reg"><thead><tr><th>BILL NO. · DATE</th><th>PARTY</th>${wide ? '<th>COMPANY</th><th>PRODUCT</th>' : ''}<th class="num">STILL DUE (₹)</th><th class="num">DAYS</th>${wide ? '<th>STATUS</th>' : ''}</tr></thead><tbody>` +
-      bs.map(b => `<tr><td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td><td class="party"><b>${h(b.party)}</b>${wide ? '' : `<small>${dsh(b.comp)} · ${dsh(b.prod)}</small>`}</td>${wide ? `<td class="co">${dsh(b.comp)}</td><td class="pr">${dsh(b.prod)}</td>` : ''}<td class="num due">${fR(b.pend)}${wide ? '' : '<br>' + stChip(b.st)}</td><td class="num">${b.dd}</td>${wide ? `<td>${stChip(b.st)}</td>` : ''}</tr>`).join('') + '</tbody></table></div>');
+      bs.map(b => `<tr><td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td><td class="party"><b>${h(b.party)}</b>${wide ? '' : `<small>${pl('comp', b.comp)} · ${pl('prod', b.prod)}</small>`}</td>${wide ? `<td class="co">${pl('comp', b.comp)}</td><td class="pr">${pl('prod', b.prod)}</td>` : ''}<td class="num due">${fR(b.pend)}${wide ? '' : '<br>' + stChip(b.st)}</td><td class="num">${b.dd}</td>${wide ? `<td>${stChip(b.st)}</td>` : ''}</tr>`).join('') + '</tbody></table></div>');
   }
   const xlBill = b => [b.no, fD(b.d), b.party, b.comp, b.prod, segName(b.seg), b.bill, b.rec, b.pend, b.days != null ? b.days : '', b.st, fD(b.paid), b.note];
   const XL_BILL = ['BILL NO.', 'DATE', 'PARTY', 'COMPANY', 'PRODUCT', 'SEGMENT', 'BILL VALUE (₹)', 'RECEIVED (₹)', 'STILL DUE (₹)', 'DAYS', 'STATUS', 'PAID ON / LAST RECEIPT', 'NOTE'];
@@ -3771,7 +3792,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     const o = dueSet(c), A = agg(o.F, c.opt, o.dueF), all = c.multi && c.seg === 'ALL';
     const sub = `Money still to come from customers · bill value with GST · ${asOnTxt(c.sd)}${all ? ' · ' + c.segs.map(segName).join(' + ') + ' together' : ''}`;
     let x = ph(c, 'dash', sub, chipColl(c, A)) + segCards(c) + fbar(c, 'due') + kpis(c, A);
-    x += `<div class="sect">CHARTS<span class="sect-h">${ic('mouse', 14)}Click any party, age or month for its bills</span></div><div class="grid">`;
+    x += `<div class="sect">CHARTS<span class="sect-h">${ic('mouse', 14)}Click a company or product for its breakdown · a party, age or month for its bills</span></div><div class="grid">`;
     x += cardMonth(A, 'c8') + (all ? cardSegMix(c, o.F, o.dueF) : cardAge(A, 'c4')) + cardTrend(c, 'c12');
     x += all ? cardTop(c, A, 'c8', 10) + cardAge(A, 'c4') + cardOldest(c, A, 'c12', 6) : cardTop(c, A, 'c6', 10) + cardOldest(c, A, 'c6', 8);
     x += '</div>';
@@ -3789,7 +3810,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     const tab = ['all', 'old', 'comp'].indexOf(c.st.tab[pk]) >= 0 ? c.st.tab[pk] : 'all', q = String(c.st.q[pk] || '').trim().toLowerCase();
     const n90 = A.parties.filter(p => p.age[1] + p.age[2] + p.age[3] > EPS).length, old = A.age[1] + A.age[2] + A.age[3];
     let x = ph(c, pk, `Every party with money still due · bill value with GST · ${asOnTxt(c.sd)}`, '') + segCards(c) + fbar(c, 'due');
-    x += '<div class="card">' + rtabs(c, [{ k: 'all', lab: 'All parties', n: A.nParties, c: MODC.c, c2: MODC.c2 }, { k: 'old', lab: 'Dues above 90 days', n: n90, c: AG[1], c2: AG[0] }, { k: 'comp', lab: 'Companies', n: A.comps.length, c: '#475569', c2: '#94A3B8' }], tab, tab === 'comp' ? 'Click a company for its parties' : 'Click a party for its bills');
+    x += '<div class="card">' + rtabs(c, [{ k: 'all', lab: 'All parties', n: A.nParties, c: MODC.c, c2: MODC.c2 }, { k: 'old', lab: 'Dues above 90 days', n: n90, c: AG[1], c2: AG[0] }, { k: 'comp', lab: 'Companies', n: A.comps.length, c: '#475569', c2: '#94A3B8' }], tab, tab === 'comp' ? 'Click a company for its breakdown' : 'Click a party for its bills · a company or product for its breakdown');
     const sorts = tab === 'comp' ? SORT_COMP : SORT_PARTY, so = pickSort(c.st.sort[pk], sorts);
     x += rbar(c, tab === 'comp' ? 'Search company…' : 'Search party, company or product…', sorts, so);
     x += `<div class="rsum">${rs(MODC.t, MODC.c, 'users', 'Parties · ' + A.nParties, fL(A.total))}${rs('#FFF3DD', '#B45309', 'clock', 'Older than 90 days', fL(old))}${rs('#E7F7EE', '#0F7A37', 'rupee', 'Collected this FY', fL(A.collFY))}${rs('#F1F4F8', '#475569', 'calendar', 'Oldest unpaid bill', A.oldest[0] ? fD(A.oldest[0].d) + ' · ' + nD(A.oldest[0].dd) : '–')}</div>`;
@@ -3799,7 +3820,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
       if (so === 'az') cs.sort((a, b) => cmpS(a.comp, b.comp));
       const mx = cs.reduce((m, k) => Math.max(m, k.due), 0) || 1, pg = paged(c, cs), t = [0, 1, 2, 3].map(i => r2(sumBy(cs, k => k.age[i])));
       x += cs.length ? `<div class="tw"><table class="reg"><thead><tr><th>#</th><th>COMPANY</th><th class="num">PARTIES</th><th class="num">BILLS DUE</th><th class="num">STILL DUE (₹)</th><th>BY AGE</th>${AGH.map((l, i) => `<th class="num two"><span class="sw" style="background:${AG[i]}"></span>${l}</th>`).join('')}<th class="two">LAST<br>RECEIPT</th></tr></thead><tbody>` +
-        pg.rows.map((k, i) => `<tr data-oscomp="${h(k.comp)}" tabindex="0"><td class="dim">${(+c.st.pg[pk] || 0) * (+c.st.size || 0) + i + 1}</td><td class="party"><b>${k.comp ? h(k.comp) : '(blank)'}</b></td><td class="num">${k.np}</td><td class="num">${k.n}</td><td class="num due">${fR(k.due)}</td><td class="agecol">${ageBar(k.age, mx)}</td>${k.age.map(v => `<td class="num${v > EPS ? '' : ' dim'}">${v > EPS ? inr(v) : '–'}</td>`).join('')}<td>${k.last ? fD(k.last) : '<span class="dim">–</span>'}</td></tr>`).join('') +
+        pg.rows.map((k, i) => `<tr${k.comp ? ` data-ospop="comp" data-osk="${h(k.comp)}"` : ''} tabindex="0"><td class="dim">${(+c.st.pg[pk] || 0) * (+c.st.size || 0) + i + 1}</td><td class="party"><b>${k.comp ? h(k.comp) : '(blank)'}</b></td><td class="num">${k.np}</td><td class="num">${k.n}</td><td class="num due">${fR(k.due)}</td><td class="agecol">${ageBar(k.age, mx)}</td>${k.age.map(v => `<td class="num${v > EPS ? '' : ' dim'}">${v > EPS ? inr(v) : '–'}</td>`).join('')}<td>${k.last ? fD(k.last) : '<span class="dim">–</span>'}</td></tr>`).join('') +
         `</tbody><tfoot><tr><td></td><td>TOTAL · ${nC(cs.length)}</td><td class="num">${sumBy(cs, k => k.np)}</td><td class="num">${sumBy(cs, k => k.n)}</td><td class="num">${fR(sumBy(cs, k => k.due))}</td><td class="agecol">${ageBar(t, sumBy(t, v => v) || 1)}</td>${t.map(v => `<td class="num">${inr(v)}</td>`).join('')}<td></td></tr></tfoot></table></div>${pg.foot}` : nothing('No company matches.');
       aoa = [['COMPANY', 'PARTIES', 'BILLS DUE', 'STILL DUE (₹)'].concat(AGL, ['LAST RECEIPT'])].concat(cs.map(k => [k.comp, k.np, k.n, k.due].concat(k.age, [fD(k.last)])));
     } else {
@@ -3808,7 +3829,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
       if (so === 'old') ps.sort((a, b) => b.oldest - a.oldest || b.due - a.due); else if (so === 'az') ps.sort((a, b) => cmpS(a.party, b.party));
       const mx = ps.reduce((m, p) => Math.max(m, p.due), 0) || 1, t = [0, 1, 2, 3].map(i => r2(sumBy(ps, p => p.age[i]))), pg = paged(c, ps), base = (+c.st.pg[pk] || 0) * (+c.st.size || 0);
       x += ps.length ? `<div class="tw"><table class="reg"><thead><tr><th>#</th><th>PARTY</th><th>COMPANY</th><th>PRODUCT</th><th class="num">BILLS DUE</th><th class="num">STILL DUE (₹)</th><th>BY AGE</th>${AGH.map((l, i) => `<th class="num two"><span class="sw" style="background:${AG[i]}"></span>${l}</th>`).join('')}<th class="num">OLDEST</th><th class="two">LAST<br>RECEIPT</th></tr></thead><tbody>` +
-        pg.rows.map((p, i) => `<tr data-osp="${h(p.party)}" tabindex="0"><td class="dim">${base + i + 1}</td><td class="party"><b>${h(p.party)}</b></td><td class="co">${dsh(p.comp)}</td><td class="pr">${p.prods.map(dsh).join('<br>')}</td><td class="num">${p.n}</td><td class="num due">${fR(p.due)}</td><td class="agecol">${ageBar(p.age, mx)}</td>${p.age.map(v => `<td class="num${v > EPS ? '' : ' dim'}">${v > EPS ? inr(v) : '–'}</td>`).join('')}<td class="num">${p.oldest} d</td><td>${p.last ? fD(p.last) : '<span class="dim">–</span>'}</td></tr>`).join('') +
+        pg.rows.map((p, i) => `<tr data-osp="${h(p.party)}" tabindex="0"><td class="dim">${base + i + 1}</td><td class="party"><b>${h(p.party)}</b></td><td class="co">${pl('comp', p.comp)}</td><td class="pr">${p.prods.map(x => pl('prod', x)).join('<br>')}</td><td class="num">${p.n}</td><td class="num due">${fR(p.due)}</td><td class="agecol">${ageBar(p.age, mx)}</td>${p.age.map(v => `<td class="num${v > EPS ? '' : ' dim'}">${v > EPS ? inr(v) : '–'}</td>`).join('')}<td class="num">${p.oldest} d</td><td>${p.last ? fD(p.last) : '<span class="dim">–</span>'}</td></tr>`).join('') +
         `</tbody><tfoot><tr><td></td><td>TOTAL · ${nP(ps.length)}</td><td></td><td></td><td class="num">${sumBy(ps, p => p.n)}</td><td class="num">${fR(sumBy(ps, p => p.due))}</td><td class="agecol">${ageBar(t, sumBy(t, v => v) || 1)}</td>${t.map(v => `<td class="num">${inr(v)}</td>`).join('')}<td></td><td></td></tr></tfoot></table></div>${pg.foot}` : nothing('No party matches.');
       aoa = [['PARTY', 'COMPANY', 'PRODUCT', 'BILLS DUE', 'STILL DUE (₹)'].concat(AGL, ['OLDEST (DAYS)', 'LAST RECEIPT'])].concat(ps.map(p => [p.party, p.comp, p.prods.join(', '), p.n, p.due].concat(p.age, [p.oldest, fD(p.last)])));
     }
@@ -3819,10 +3840,10 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     let x = ph(c, pk, `Money still due, by days since the bill date · bill value with GST · ${asOnTxt(c.sd)}`, '') + segCards(c) + fbar(c, 'due');
     x += `<div class="segs osages">${[0, 1, 2, 3].map(i => `<button type="button" class="seg rp" data-osa="${i}" style="--c:${AG[i]}"><div class="seg-h"><span class="seg-ic">${ic('clock', 16)}</span><span class="seg-n">${AGL[i].toUpperCase()}</span></div><div class="seg-v">${big(A.age[i])}</div><div class="seg-s">${nB(A.ageN[i])} · ${nP(A.ageP[i])} · ${pct(A.age[i], A.total)}</div><div class="seg-bar"><i style="width:${wpc(A.age[i], A.total)}%"></i></div><div class="seg-f"><span>${A.ageN[i] ? `Oldest bill <b>${nD(A.ageMax[i])}</b>` : 'No bills'}</span></div></button>`).join('')}</div>`;
     const cs = A.comps.slice(0, 12), mx = cs.length ? cs[0].due : 1;
-    const comp = cs.length ? `<div class="oscl">${cs.map(k => `<div class="coline" data-oscomp="${h(k.comp)}" role="button" tabindex="0"><span class="cn"><span>${k.comp ? h(k.comp) : '(blank)'}<small>${nP(k.np)} · ${nB(k.n)}</small></span></span>${ageBar(k.age, mx)}<span class="v">${fL(k.due)}</span><span class="p">${pct(k.due, A.total)}</span></div>`).join('')}</div>${A.comps.length > 12 ? `<div class="osnote">${ic('info', 13)}${A.comps.length - 12} more companies: see Party-wise Report › Companies</div>` : ''}` : nothing('No money is due for these filters.');
+    const comp = cs.length ? `<div class="oscl">${cs.map(k => `<div class="coline"${k.comp ? ` data-ospop="comp" data-osk="${h(k.comp)}" role="button" tabindex="0"` : ''}><span class="cn"><span>${k.comp ? h(k.comp) : '(blank)'}<small>${nP(k.np)} · ${nB(k.n)}</small></span></span>${ageBar(k.age, mx)}<span class="v">${fL(k.due)}</span><span class="p">${pct(k.due, A.total)}</span></div>`).join('')}</div>${A.comps.length > 12 ? `<div class="osnote">${ic('info', 13)}${A.comps.length - 12} more companies: see Party-wise Report › Companies</div>` : ''}` : nothing('No money is due for these filters.');
     const sp = A.speed, spN = sumBy(sp, s => s.n), spMx = Math.max.apply(null, sp.map(s => s.n).concat([1]));
     const speed = spN ? `<div class="hb">${sp.map((s, i) => `<div class="hbr os osspd" title="${SPL[i]}: ${nB(s.n)} · ${fL(s.v)}"><span class="hbk">${i + 1}</span><span class="hbn"><span class="nm">${SPL[i]}</span></span><span class="hbt" style="background:none"><span class="osb"><i style="flex:0 0 ${wpc(s.n, spMx)}%;background:${C_COLL}"></i></span></span><span class="hbv">${nB(s.n)}</span><span class="hbp">${pct(s.n, spN)}</span></div>`).join('')}</div><div class="osnote">${ic('info', 13)}On average <b>${nD(Math.round(A.paidDays / A.paidFY))}</b> from the bill date to the payment</div>` : nothing('No bill has been fully paid this FY yet.');
-    x += '<div class="grid">' + cardAge(A, 'c4') + card('c8', 'Outstanding by company and age', 'Still due · split by age · click a company for its parties', comp, ageLegend()) +
+    x += '<div class="grid">' + cardAge(A, 'c4') + card('c8', 'Outstanding by company and age', 'Still due · split by age · click a company for its breakdown', comp, ageLegend()) +
       card('c6', 'Paid bills: time taken to pay', `Bills fully paid since ${fD(c.fy0)} · ${nB(spN)}`, speed) + cardOldest(c, A, 'c6', 10) + '</div>';
     const aoa = [['AGE', 'BILLS', 'PARTIES', 'STILL DUE (₹)', 'OLDEST (DAYS)']].concat(AGL.map((l, i) => [l, A.ageN[i], A.ageP[i], A.age[i], A.ageMax[i]]),
       [[], ['COMPANY', 'PARTIES', 'BILLS DUE', 'STILL DUE (₹)'].concat(AGL)], A.comps.map(k => [k.comp, k.np, k.n, k.due].concat(k.age)),
@@ -3866,12 +3887,12 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     if (so === 'old') L.sort((a, b) => cmpS(a.d, b.d) || cmpS(a.no, b.no)); else if (so === 'due') L.sort((a, b) => b.pend - a.pend || cmpS(b.d, a.d)); else L.sort((a, b) => cmpS(b.d, a.d) || cmpS(b.no, a.no));
     const dueB = F0.filter(isDue), oldU = dueB.map(b => ({ b, dd: daysOf(b, c.today) })).sort((a, b) => b.dd - a.dd)[0], segCol = c.multi && c.seg === 'ALL';
     let x = ph(c, pk, `This FY's bills (paid ones too) and older bills still unpaid · bill value with GST · ${asOnTxt(c.sd)}`, '') + segCards(c) + fbar(c, 'bills');
-    x += '<div class="card">' + rtabs(c, [{ k: 'all', lab: 'All bills', n: ct.all, c: MODC.c, c2: MODC.c2 }, { k: 'unpaid', lab: 'Unpaid', n: ct.unpaid, c: '#C2302F', c2: '#EF4444' }, { k: 'part', lab: 'Part paid', n: ct.part, c: '#B45309', c2: '#F59E0B' }, { k: 'paid', lab: 'Paid', n: ct.paid, c: '#0F7A37', c2: '#22C55E' }], tab, c.host.link ? 'Click a bill no. to open it as Tally prints it' : 'Days = since the bill date');
+    x += '<div class="card">' + rtabs(c, [{ k: 'all', lab: 'All bills', n: ct.all, c: MODC.c, c2: MODC.c2 }, { k: 'unpaid', lab: 'Unpaid', n: ct.unpaid, c: '#C2302F', c2: '#EF4444' }, { k: 'part', lab: 'Part paid', n: ct.part, c: '#B45309', c2: '#F59E0B' }, { k: 'paid', lab: 'Paid', n: ct.paid, c: '#0F7A37', c2: '#22C55E' }], tab, c.host.link ? 'Click a bill no. to open it as Tally prints it · a company or product for its breakdown' : 'Click a company or product for its breakdown · days = since the bill date');
     x += rbar(c, 'Search bill no., party, company, product…', SORT_BILLS, so);
     x += `<div class="rsum">${rs(MODC.t, MODC.c, 'receipt', 'Bills · ' + ct.all, fL(sumBy(F0, b => b.bill)))}${rs('#E7F7EE', '#0F7A37', 'checkc', 'Received', fL(sumBy(F0, b => b.rec)))}${rs('#FDECEC', '#C2302F', 'clock', 'Still due · ' + nB(dueB.length), fL(sumBy(dueB, b => b.pend)))}${rs('#F1F4F8', '#475569', 'calendar', 'Oldest unpaid', oldU ? fD(oldU.b.d) + ' · ' + nD(oldU.dd) : '–')}</div>`;
     const pg = paged(c, L);
     x += L.length ? `<div class="tw"><table class="reg"><thead><tr><th>BILL NO. · DATE</th><th>PARTY</th><th>COMPANY</th><th>PRODUCT</th>${segCol ? '<th>SEG.</th>' : ''}<th class="num">BILL VALUE (₹)</th><th class="num">RECEIVED (₹)</th><th class="num">STILL DUE (₹)</th><th class="num" title="Days since the bill date; for a paid bill, the days it took to pay">DAYS</th><th>STATUS</th><th class="two">PAID ON /<br>LAST RECEIPT</th></tr></thead><tbody>` +
-      pg.rows.map(b => `<tr><td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td><td class="party"><b>${h(b.party)}</b>${b.note ? `<small>${h(b.note)}</small>` : ''}</td><td class="co">${dsh(b.comp)}</td><td class="pr">${dsh(b.prod)}</td>${segCol ? `<td>${SEGC[b.seg] ? `<span class="sg"><i style="background:${SEGC[b.seg]}"></i>${segName(b.seg)}</span>` : dsh(segName(b.seg))}</td>` : ''}<td class="num">${inr(b.bill)}</td><td class="num${b.rec > EPS ? '' : ' dim'}">${b.rec > EPS ? inr(b.rec) : '–'}</td><td class="num${b.pend > EPS ? ' due' : ' dim'}">${b.pend > EPS ? inr(b.pend) : '0'}</td><td class="num">${b.days != null ? b.days : daysOf(b, c.today)}</td><td>${stChip(b.st)}</td><td>${b.paid ? fD(b.paid) : '<span class="dim">–</span>'}</td></tr>`).join('') +
+      pg.rows.map(b => `<tr><td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td><td class="party"><b>${h(b.party)}</b>${b.note ? `<small>${h(b.note)}</small>` : ''}</td><td class="co">${pl('comp', b.comp)}</td><td class="pr">${pl('prod', b.prod)}</td>${segCol ? `<td>${SEGC[b.seg] ? `<span class="sg"><i style="background:${SEGC[b.seg]}"></i>${segName(b.seg)}</span>` : dsh(segName(b.seg))}</td>` : ''}<td class="num">${inr(b.bill)}</td><td class="num${b.rec > EPS ? '' : ' dim'}">${b.rec > EPS ? inr(b.rec) : '–'}</td><td class="num${b.pend > EPS ? ' due' : ' dim'}">${b.pend > EPS ? inr(b.pend) : '0'}</td><td class="num">${b.days != null ? b.days : daysOf(b, c.today)}</td><td>${stChip(b.st)}</td><td>${b.paid ? fD(b.paid) : '<span class="dim">–</span>'}</td></tr>`).join('') +
       `</tbody><tfoot><tr><td>TOTAL · ${nB(L.length)}</td><td></td><td></td><td></td>${segCol ? '<td></td>' : ''}<td class="num">${inr(sumBy(L, b => b.bill))}</td><td class="num">${inr(sumBy(L, b => b.rec))}</td><td class="num">${inr(sumBy(L, b => b.pend))}</td><td></td><td></td><td></td></tr></tfoot></table></div>${pg.foot}` : nothing('No bill matches these filters.');
     return { html: x + '</div>', xl: { name: xlName(c, pk), aoa: [XL_BILL].concat(L.map(xlBill)) } };
   }
@@ -3989,6 +4010,130 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
   }
 
   
+  
+  
+  
+  const POPK = {
+    comp: { kind: 'COMPANY · OUTSTANDING BY PRODUCT', ic: 'building', other: 'prod', list: 'Products', hint: 'Click a product to see all its companies' },
+    prod: { kind: 'PRODUCT · OUTSTANDING BY COMPANY', ic: 'package', other: 'comp', list: 'Companies', hint: 'Click a company to see all its products' }
+  };
+  const nmOf = k => (k === '' || k == null ? '(blank)' : k);
+  
+
+  function popData(c, t, k) {
+    const o = POPK[t].other, R = c.all.filter(b => b[t] === k), A = agg(R, c.opt), T = agg(c.all, c.opt).total, m = new Map(), segs = new Set();
+    let last = '';
+    R.forEach(b => {
+      if (b.paid && b.paid > last) last = b.paid;
+      if (!isDue(b)) return;
+      const kk = bucket(daysOf(b, c.today));
+      let x = m.get(b[o]); if (!x) { x = { k: b[o], v: 0, n: 0, age: [0, 0, 0, 0], segs: new Set() }; m.set(b[o], x); }
+      x.v += b.pend; x.n++; x.age[kk] += b.pend; if (b.seg) { x.segs.add(b.seg); segs.add(b.seg); }
+    });
+    const split = Array.from(m.values()).map(x => ({ k: x.k, v: r2(x.v), n: x.n, age: x.age.map(r2), seg: x.segs.size === 1 ? Array.from(x.segs)[0] : '' }))
+      .sort((a, b) => b.v - a.v || cmpS(a.k, b.k));
+    return { t, k, o, A, T, split, last, seg: segs.size === 1 ? Array.from(segs)[0] : '' };
+  }
+  function popHtml(c, t, k, back) {
+    const K = POPK[t], P = popData(c, t, k), A = P.A, nm = nmOf(k), old = A.age[1] + A.age[2] + A.age[3], due = A.total > EPS, two = c.multi && c.seg === 'ALL';
+    const segT = two && P.seg && SEGC[P.seg] ? ` <span class="sg"><i style="background:${SEGC[P.seg]}"></i>${segName(P.seg)}</span>` : '';
+    const top = `<div class="mtop"><div class="mk">${ic(K.ic, 14)}${K.kind}</div><h2 id="osPopT">${h(nm)}${segT}</h2>` +
+      `<p>${due ? 'Money still due on ' + h(nm) + ' bills' : 'Nothing is due on ' + h(nm) + ' bills'} · ${h(coLab(c))} · bill value with GST · ${asOnTxt(c.sd)}</p>` +
+      (back ? `<button type="button" class="mbackb rp" data-ospb="1" aria-label="Back">${ic('chevL', 18, 2.4)}</button>` : '') +
+      `<button type="button" class="mclose rp" data-ospx="1" aria-label="Close">${ic('x', 18, 2.4)}</button></div>`;
+    const st = [['STILL DUE', fL(A.total), due ? 'bad' : ''], ['SHARE OF OUTSTANDING', pct(A.total, P.T)], ['BILLS DUE', String(A.n)], ['PARTIES', String(A.nParties)], ['OLDER THAN 90 DAYS', fL(old)]];
+    const stats = `<div class="mstats">${st.map((x, j) => `<div class="mst" style="--d:${j * 50}ms"><div>${x[0]}</div><b${x[2] ? ` class="${x[2]}"` : ''}>${x[1]}</b></div>`).join('')}</div>`;
+    const row = (attrs, i, name, chip, age, mx, v) => `<div class="hbr rp os" ${attrs} role="button" tabindex="0" style="--d:${i * 45}ms"><span class="hbk">${i + 1}</span><span class="hbn"><span class="nm">${h(name)}</span>${chip}</span><span class="hbt" style="background:none">${ageBar(age, mx)}</span><span class="hbv">${fL(v)}</span><span class="hbp">${pct(v, A.total)}</span></div>`;
+    const L1 = P.split.slice(0, 8), mx1 = L1.length ? L1[0].v : 1;
+    const split = L1.length ? `<div class="hb cl">${L1.map((x, i) => row(`data-ospd="${P.o}" data-osk="${h(x.k)}" title="${h(nmOf(x.k))}: click for all its ${P.o === 'prod' ? 'companies' : 'products'}"`, i, nmOf(x.k), two && !P.seg ? segChip(x.seg) : '', x.age, mx1, x.v)).join('')}</div>` +
+      (P.split.length > 8 ? `<div class="osnote">${ic('info', 13)}${P.split.length - 8} more ${P.o === 'prod' ? 'products' : 'companies'}: Open the Bill Register for every bill</div>` : '')
+      : nothing(`Nothing is due on ${h(nm)} bills now.`);
+    const L2 = A.parties.slice(0, 5), mx2 = L2.length ? L2[0].due : 1;
+    const parties = L2.length ? `<div class="hb cl">${L2.map((p, i) => row(`data-ospp="${h(p.party)}" title="${h(p.party)}: click for its bills"`, i, p.party, '', p.age, mx2, p.due)).join('')}</div>` +
+      (A.parties.length > 5 ? `<div class="osnote">${ic('info', 13)}${A.parties.length - 5} more ${A.parties.length - 5 === 1 ? 'party' : 'parties'}: Open the Bill Register for every bill</div>` : '')
+      : nothing('No party has money due.');
+    const avg = A.paidFY ? Math.round(A.paidDays / A.paidFY) : null;
+    const chips = `<div class="mchips">${[['COLLECTED THIS FY', fL(A.collFY)], ['AVG DAYS TO PAY', avg == null ? '–' : nD(avg)], ['LAST RECEIPT', P.last ? fD(P.last) : '–']]
+      .map((x, j) => `<div style="--d:${300 + j * 60}ms"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>`;
+    const tall = due ? `<div class="tall">${A.age.map((v, i) => v > EPS ? `<span style="width:${wpc(v, A.total)}%;background:${AG[i]}">${v / A.total > 0.09 ? pct(v, A.total) : ''}</span>` : '').join('')}</div>` : '';
+    const ageAt = i => A.ageN[i] ? ` class="mixr rp" data-ospa="${i}" role="button" tabindex="0" title="${AGL[i]}: click for these bills"` : ' class="mixr osoff"';
+    const ages = `<div class="mixl agerows">${A.age.map((v, i) => `<div${ageAt(i)}><i style="background:${AG[i]}"></i><span>${AGL[i]} <span class="osdim">· ${nB(A.ageN[i])}</span></span><span class="mv">${fL(v)}</span><span class="mp">${pct(v, A.total)}</span></div>`).join('')}</div>`;
+    const ob = A.oldest.slice(0, 5);
+    const oldest = ob.length ? `<div class="tw"><table class="reg ospt"><thead><tr><th>BILL NO. · DATE</th><th>PARTY</th><th class="num">STILL DUE (₹)</th><th class="num">DAYS</th></tr></thead><tbody>` +
+      ob.map(b => `<tr><td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td><td class="party"><b>${h(b.party)}</b><small>${b[P.o] === '' ? '<span class="dim">–</span>' : `<span class="lk" data-ospd="${P.o}" data-osk="${h(b[P.o])}" role="button" tabindex="0" title="Click for the ${P.o === 'comp' ? 'product' : 'company'} split">${h(b[P.o])}</span>`}</small></td><td class="num due">${fR(b.pend)}</td><td class="num">${b.dd}</td></tr>`).join('') +
+      '</tbody></table></div>' : nothing('No bill is due.');
+    const body = `<div class="mbody"><div><h4>${K.list} · still due</h4>${split}<h4 class="osph">Parties · still due</h4>${parties}${chips}</div>` +
+      `<div><h4>Ageing · ${h(nm)}</h4>${tall}${ages}<h4 class="osph">Oldest unpaid bills</h4>${oldest}</div></div>`;
+    const f = c.st.f, pf = c.st.page === 'bills' || (f[t] != null && f[t] === k) ? ''
+      : `<button type="button" class="btn ghost rp" data-ospf="1" title="Close this popup and show only ${h(nm)} on the page">${ic('filter', 15)}<span>Filter page to ${h(nm)}</span></button>`;
+    const foot = `<div class="mhint"><span>${ic('mouse', 14)} ${K.hint} · a party or an age for its bills</span><div class="mbtns">${pf}<button type="button" class="btn pri rp" data-ospr="1">${ic('file', 15)}<span>Open ${h(nm)} bills in Bill Register</span></button></div></div>`;
+    return top + stats + body + foot;
+  }
+  let POP = null;                                                      
+  function popDraw(quiet) {
+    if (!POP) return;
+    if (!POP.root.isConnected) { popClose(); return; }                 
+    const cur = POP.stack[POP.stack.length - 1], c = ctx(fix(POP.host.state()), POP.host.data() || {}, POP.host), at = c.co + '|' + c.seg;
+    if (c.st.page === 'allco' || (POP.at && POP.at !== at)) { popClose(); return; }   
+    POP.at = at;
+    const old = POP.el.querySelector('.mbox'), y = quiet && old ? old.scrollTop : 0;
+    POP.el.classList.toggle('osq', !!quiet);
+    POP.el.innerHTML = `<div class="mback" data-ospx="1"></div><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="osPopT">${popHtml(c, cur.t, cur.k, POP.stack.length > 1)}</div>`;
+    const box = POP.el.querySelector('.mbox');
+    if (quiet) box.scrollTop = y;
+    else { const x = POP.el.querySelector('.mclose'); if (x) try { x.focus({ preventScroll: true }); } catch (e) { x.focus(); } }
+  }
+  function popClose() {
+    if (!POP) return;
+    const p = POP; POP = null;
+    clearInterval(p.tm); p.el.hidden = true; p.el.innerHTML = '';
+    document.documentElement.classList.remove('ospopen');
+    if (p.back && p.back.isConnected && p.back.focus) try { p.back.focus({ preventScroll: true }); } catch (e) {   }
+  }
+  function popWire(el) {
+    el.addEventListener('click', e => {
+      const t = POP && e.target && e.target.closest ? e.target.closest('[data-ospx],[data-ospb],[data-ospd],[data-ospp],[data-ospa],[data-ospf],[data-ospr]') : null;
+      if (!t || !el.contains(t)) return;
+      if (e.target.closest('.tv-no')) return;                          
+      const cur = POP.stack[POP.stack.length - 1], a = n => t.getAttribute(n), host = POP.host;
+      if (t.hasAttribute('data-ospx')) return popClose();
+      if (t.hasAttribute('data-ospb')) { if (POP.stack.length > 1) POP.stack.pop(); return popDraw(false); }
+      if (t.hasAttribute('data-ospd')) { if (POPK[a('data-ospd')]) { POP.stack.push({ t: a('data-ospd'), k: a('data-osk') }); popDraw(false); } return; }
+      const s = fix(host.state()), reset = () => { Object.keys(s.pg).forEach(k => { s.pg[k] = 0; }); };
+      if (t.hasAttribute('data-ospf')) {                               
+        s.f[cur.t] = cur.k; delete s.f.party; if (s.page === 'party' && s.tab.party === 'comp') s.tab.party = 'all';
+        reset(); popClose(); return host.onState(s, 'f');
+      }
+      s.f = {}; s.f[cur.t] = cur.k;                                    
+      if (t.hasAttribute('data-ospp')) s.f.party = a('data-ospp');
+      if (t.hasAttribute('data-ospa')) s.f.age = a('data-ospa');
+      s.tab.bills = 'all'; s.q.bills = ''; reset(); s.page = 'bills';
+      popClose(); host.onState(s, 'nav');
+    });
+    el.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const t = e.target;
+      if (!t || !t.matches || t.matches('button,input,select,a') || !t.matches('[role="button"]')) return;
+      e.preventDefault(); t.click();
+    });
+  }
+   
+  function popOpen(root, host, t, k) {
+    if (!POPK[t] || typeof document === 'undefined') return;
+    if (POP) popClose();
+    let el = document.getElementById('osPop');
+    if (!el) { el = document.createElement('div'); el.id = 'osPop'; el.className = 'osv ospw'; el.hidden = true; document.body.appendChild(el); popWire(el); }
+    POP = { root, host, stack: [{ t, k }], el, back: document.activeElement, tm: 0, at: '' };
+    el.hidden = false;
+    document.documentElement.classList.add('ospopen');
+    POP.tm = setInterval(() => { if (POP && (!POP.root.isConnected || !POP.root.firstElementChild || !POP.root.getClientRects().length)) popClose(); }, 700);
+    popDraw(false);
+  }
+  if (typeof document !== 'undefined' && document.addEventListener) {
+    document.addEventListener('keydown', e => { if (POP && e.key === 'Escape') { e.preventDefault(); popClose(); } });   
+  }
+
+  
    
   function wire(root, host) {
     if (!root || root.__osWired) return; root.__osWired = 1;
@@ -3997,11 +4142,12 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     const nav = (s, pk) => { s.page = pk; s.pg[pk] = 0; go(s, 'nav'); };
     const reset = s => { Object.keys(s.pg).forEach(k => { s.pg[k] = 0; }); };
     let qt = 0;
-    const SEL = '[data-osseg],[data-osa],[data-osm],[data-osp],[data-oscomp],[data-osco],[data-ostab],[data-osclr],[data-osclrp],[data-ospg],[data-osxp]';
+    const SEL = '[data-ospop],[data-osseg],[data-osa],[data-osm],[data-osp],[data-oscomp],[data-osco],[data-ostab],[data-osclr],[data-osclrp],[data-ospg],[data-osxp]';
     root.addEventListener('click', e => {
       const t = e.target && e.target.closest ? e.target.closest(SEL) : null;
       if (!t || !root.contains(t) || t.disabled) return;
       if (e.target.closest('.tv-no')) return;                      
+      if (t.hasAttribute('data-ospop')) return popOpen(root, host, t.getAttribute('data-ospop'), t.getAttribute('data-osk'));   
       const s = S(), a = n => t.getAttribute(n);
       if (t.hasAttribute('data-osseg')) { s.seg = a('data-osseg'); reset(s); return go(s, 'seg'); }
       if (t.hasAttribute('data-ostab')) { s.tab[s.page] = a('data-ostab'); s.pg[s.page] = 0; return go(s, 'tab'); }
@@ -4040,13 +4186,17 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
     if (root.classList) root.classList.add('osv');
     root.innerHTML = build(st, data, host).html;
     draw(root); wire(root, host);
+    if (POP && POP.root === root) popDraw(true);                       
   }
 
   const OSV = {
-    VER: '1.0.0', PAGES: PAGES.map(p => Object.assign({}, p)), COLOR: MODC, ICONS: IC, ic, esc: h,
+    VER: '1.1.0', PAGES: PAGES.map(p => Object.assign({}, p)), COLOR: MODC, ICONS: IC, ic, esc: h,
     parse, meta, scope, bucket, agg, options, filter, side, trend, fix,
     page: (st, data, host) => build(st, data, host).html, table: (st, data, host) => build(st, data, host).xl, build,
-    menu, strip, total, draw, wire, render, fL, fD, fDT, lak
+    menu, strip, total, draw, wire, render, fL, fD, fDT, lak,
+    popData: (st, data, host, t, k) => { st = fix(st); host = host || {}; return popData(ctx(st, data || {}, host), t, k); },
+    popup: (st, data, host, t, k, back) => { st = fix(st); host = host || {}; return popHtml(ctx(st, data || {}, host), t, k, !!back); },
+    closePop: () => popClose(), popIsOpen: () => !!POP
   };
   root.OSV = OSV;
   if (typeof module !== 'undefined' && module.exports) module.exports = OSV;
@@ -4056,7 +4206,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v11.2 · 11-Dec-2026';
+const APP_VER = 'v11.3 · 11-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -6310,6 +6460,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.3', '11-Dec-2026', 'Outstanding: click a company or a product name on any Outstanding page (Dashboard, Party-wise Report, Ageing Report, Bill Register) to open its popup, as on the Sale page: how much is still due, its split by product (a company) or by company (a product), the parties, the ages and the oldest unpaid bills. In the popup, a product or a company opens its own popup (Back returns), a party or an age opens those bills in the Bill Register, and Filter page to … shows only that company or product on the page. Escape or × closes it.'],
     ['v11.2', '11-Dec-2026', 'Users › CAN SEE has two choices for the All Company ERP: All Company ERP with Target ERP (the All Company ERP, its monthly target and the Open Target dashboard button, as before) and All Company ERP without Target ERP (the same All Company ERP and monthly target, but no Open Target dashboard button). Every All Company ERP cell becomes All Company ERP with Target ERP by itself the first time the admin opens the ERP, so nobody loses the button. Mail Settings › Users can open Target dashboard = No still turns the button off for everyone.'],
     ['v11.1', '10-Dec-2026', 'Outstanding: a new module in the left menu (on the phone: in the Module row), for the admin and for the people the admin puts in Mail Settings › Who can see Outstanding (emails). For each company: Outstanding Dashboard, Party-wise Report, Ageing Report, Collection Report and Bill Register, and the All Company Summary of all companies. Money still to come from customers (bill value with GST), from the All Company Outstanding sheet, read again every 15 minutes. Click a bill no. to see the invoice as Tally prints it. Export to Excel. Each person sees only their own companies.'],
     ['v11.0', '3-Dec-2026', 'Click a DN no. or an invoice no. (Register, DN-Bill Report, Not billed list, Management View) to see that DN or invoice as Tally prints it: the same page, words and numbers as the Tally print, with its e-Way Bill page below. On top: the amount, date, party and company, and a link to the DN of an invoice (or the invoice a DN is billed in). Print and PDF buttons. Escape or × closes it. The DN and invoice pages are copied from Tally with the hourly Tally Sync; a new one shows a few minutes after it is copied.'],
@@ -6705,6 +6856,7 @@ function osSeeSet(d) {
   const was = osOn();
   OS.see = OS_OK && !!(d && d.osSee);
   if (OS.see) return;
+  if (OS_OK && OSV.closePop) OSV.closePop();   
   OS.data = null; OS.raw = ''; OS.at = 0; OS.err = ''; OS.load = false; OS.seq++;
   if (OS.on) { OS.on = false; osSave(); }
   if (was) toast('Outstanding is not part of your sign-in any more. Please ask the admin if you need it.', 'info', 9000);
@@ -6733,6 +6885,7 @@ function osClose(k) {
   osToErp();
 }
 function osToErp() {
+  if (OS_OK && OSV.closePop) OSV.closePop();   
   document.body.dataset.mod = S.mod;
   try { window.scrollTo(0, 0); } catch (e) {   }
   if (MODEL) { render(); return; }
@@ -7260,6 +7413,7 @@ function v9Clear() {
   Object.keys(CACHE).forEach(k => { delete CACHE[k]; });
   RAW = null; MODEL = null;
   OS.data = null; OS.raw = ''; OS.at = 0; OS.load = false; OS.err = ''; OS.see = false; OS.seq++;   
+  if (OS_OK && OSV.closePop) OSV.closePop();   
   document.body.classList.add('v9wait');
   const m = $('#main'); if (m) m.innerHTML = '';
   if (S.modal) { S.modal = null; S.mstack = []; const md = $('#modal'); if (md) { md.hidden = true; md.innerHTML = ''; } }
