@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.3 (11-Dec-2026) of the Index (HTML file) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.4 (14-Dec-2026) of the Index (HTML file) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.3 · 11-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.4 · 14-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 301 lines, longest 208 (line 230) · tv 1297 lines, longest 12127 (line 247) · os 839 lines, longest 4920 (line 15) · ui 4323 lines, longest 854 (line 2265)';    
+  var BUILT = 'engine 302 lines, longest 208 (line 231) · tv 1297 lines, longest 12127 (line 247) · os 839 lines, longest 4920 (line 15) · ui 4333 lines, longest 854 (line 2274)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -943,6 +943,10 @@ a.btn{text-decoration:none}
 .v9who{display:flex;align-items:center;gap:10px;padding:4px 14px 4px 4px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);flex:none}
 .v9av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;letter-spacing:.02em;color:#0A1631;background:linear-gradient(140deg,#FFD866,#F0B323);box-shadow:0 4px 12px -4px rgba(245,196,67,.7)}
 .v9wt b{display:block;font-size:13px;font-weight:700;color:#fff;white-space:nowrap;line-height:1.2}
+/* v11.4: CAN SEE own projects: the chip beside the name (header) and in the greeting */
+.v9prj{display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px;margin-left:2px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.03em;color:#042F2E;background:linear-gradient(140deg,#99F6E4,#5EEAD4);white-space:nowrap;flex:none}
+.v9hello .v9pj{color:#0F766E;border-color:#99F6E4;background:#F0FDFA}.v9hello .v9pj + .v9at{margin-left:8px}
+@media (max-width:860px){.v9prj{font-size:0;gap:0;padding:0 6px;height:26px}.v9hello .v9pj + .v9at{margin-left:0}}
 .v9wt small{display:block;font-size:11.5px;color:#C7D2FE;font-weight:600;margin-top:2px;white-space:nowrap}
 .v9role{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.12em;flex:none}
 .v9role.adm{background:linear-gradient(140deg,#FFD866,#F0B323);color:#0A1631;box-shadow:0 4px 12px -4px rgba(245,196,67,.7)}
@@ -1742,7 +1746,7 @@ body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.3 · 11-Dec-2026</p>
+<p class="bver">Index v11.4 · 14-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1757,7 +1761,7 @@ body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.3 · 11-Dec-2026</p>
+<p class="bver">Index v11.4 · 14-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -1849,8 +1853,9 @@ function buildModel(raw, localOverride, asOnIso) {
     r.bucket = r.age == null ? '' : bucketOf(r.age);
   }
   const maxOf = a => a.reduce((x, r) => (r.d > x ? r.d : x), '');
-  const lastSale = maxOf(sale), lastDn = maxOf(dn);
-  const ref = lastSale > lastDn ? lastSale : lastDn;
+  const lastSale0 = maxOf(sale), lastDn0 = maxOf(dn);
+  const ref = (lastSale0 > lastDn0 ? lastSale0 : lastDn0) || String(asOnIso || '').slice(0, 10) || new Date().toISOString().slice(0, 10);   
+  const lastSale = lastSale0 || ref, lastDn = lastDn0 || ref;
   const [ry, rm] = ref.split('-').map(Number);
   const fyStartY = rm >= 4 ? ry : ry - 1;
   const fyMonths = [];
@@ -4206,7 +4211,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v11.3 · 11-Dec-2026';
+const APP_VER = 'v11.4 · 14-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -4579,6 +4584,13 @@ const OS = (o => ({ on: !!(o && o.on), see: false, st: o && o.st && typeof o.st 
 const osOn = () => OS_OK && OS.on && OS.see;
 const GAS = !!(window.google && google.script && google.script.run);
 let RAW = null, MODEL = null, CAN_EDIT = false, TGT_ERR = '', KC = {};
+let PRJ = { on: false, none: {} };   
+const prjChip = () => PRJ.on ? `<span class="v9prj" title="You see the All Company ERP only for your own projects (NGB Target ERP › CRM Mapping)">${ic('target', 12, 2.4)}Your projects</span>` : '';
+const tgtName = () => LINKS && LINKS.crm ? 'My CRM Target' : 'Target dashboard';   
+function prjNoneHtml() {   
+  return pageHead(CRUMB[S.page] || 'Dashboard', 'Only your own projects are shown (NGB Target ERP › CRM Mapping)') + `<div class="card v9none"><div class="ch"><div><h3>No project of yours in CRM Mapping for ${esc(coName(S.co))}</h3>`
+    + `<div class="sub">You see the All Company ERP only for your own projects, as the NGB Target ERP › CRM Mapping lists them. ${esc(coNick(S.co))} is in your companies, but no project of yours is there. If one is missing, ask the admin to add it to CRM Mapping.</div></div></div></div>`;
+}
  
 let ROLE = 'admin', USER = null, PERM = { export: true, drive: true };
  
@@ -4677,6 +4689,7 @@ function mergeParts(co, d) {
  
 function emptyTabs(d) {
   if (!d) return 'SALE or DN tab is empty';
+  if (d.prj && d.prj.on) return '';   
   const rp = Array.isArray(d.parts) ? d.parts : PART_ALL;
   const s = rp.indexOf('sale') >= 0 && !(d.sale && d.sale.length), n = rp.indexOf('dn') >= 0 && !(d.dn && d.dn.length);
   return s && n ? 'SALE and DN tabs are empty' : s ? 'SALE tab is empty' : n ? 'DN tab is empty' : '';
@@ -4827,7 +4840,7 @@ function renderTop() {
   <nav class="cotabs" aria-label="Company">${COS.map(c => { const on = S.co === c.key; return `<button type="button" class="cot rp${on ? ' on' : ''}${LOAD[c.key] ? ' busy' : ''}" data-co="${esc(c.key)}" aria-pressed="${on}" title="${esc(c.name || c.key)}"><span class="col">${coLogo(c.key,
       26)}</span><span><span class="ml">${esc(c.short || c.key)}</span><span class="mv">${esc(coNick(c.key))}</span></span></button>`; }).join('')}</nav>
   <div class="hr">${isViewer() ? (USER ? `<div class="v9who${isUser() ? ' usr' : ''}" title="${esc(USER.email)}"><span class="v9av">${esc(initials(USER.name))}</span><span class="v9wt"><b>${esc(USER.name)}</b><small>${isUser() ? 'Sub user · ' : ''}${esc(USER.desig ||
-      USER.email)}</small></span></div>` : '')
+      USER.email)}</small></span>${prjChip()}</div>` : '')
     : `${admSetLink() ? `<a class="v9btn rp" id="setBtn" href="${esc(admSetLink())}" target="_blank" rel="noopener" title="All Company ERP Setting sheet: users, share mails, activity log, user manage">${ic('sliders', 16, 2.2)}<span class="v9bt">Settings</span></a>` :
         ''}${admPill()}`}<div class="live" id="live" data-s="${osOn() ? OS.ls : LIVE.s}"><i></i><span id="liveT">${esc(osOn() ? OS.lt : LIVE.t)}</span></div><button type="button" class="refresh rp${(osOn() ? OS.load : LOAD[S.co]) ? ' busy' : ''}" id="refresh"${GAS ? '' :
         ' disabled'} title="${osOn() ? 'Read Outstanding again from Google Sheets' : 'Read ' + esc(coNick(S.co)) + ' again from Google Sheets'}">${ic('refresh', 16, 2.4)}<span class="rft">Refresh</span></button>${bellHtml()}${isViewer() || admOn() ? `<button type="button" class="v9btn rp" id="signOut" title="Sign out of the ERP">${ic('logout', 16,
@@ -4945,7 +4958,7 @@ const CRUMB = { dash: 'Dashboard', dnbill: 'DN-Bill Report', target: 'Target vs 
 function pageHead(title, sub, right = '') {
   const m = MOD[S.mod];
   const hello = isViewer() && USER && S.page === 'dash' ? `<div class="v9hello"><span class="v9sun">${ic('sun', 22, 2.2)}</span><div class="v9ht"><b>${greetWord()}, ${esc(USER.name)}</b><small>${USER.desig ? esc(USER.desig) + (USER.dept ? ', ' + esc(USER.dept) : '') + ' · ' : ''}${esc(
-      USER.email)}</small></div>${USER.at ? `<span class="v9at">${ic('clock', 13, 2.2)}Signed in ${esc(USER.at)}</span>` : ''}</div>` : '';
+      USER.email)}</small></div>${PRJ.on ? `<span class="v9at v9pj" title="You see the All Company ERP only for your own projects (NGB Target ERP › CRM Mapping)">${ic('target', 13, 2.2)}Your projects</span>` : ''}${USER.at ? `<span class="v9at">${ic('clock', 13, 2.2)}Signed in ${esc(USER.at)}</span>` : ''}</div>` : '';
   return `${hello}<div class="ph"><div><div class="crumb"><span class="cd"></span><span class="cco">${esc(coOf(S.co).short || S.co)}</span><span class="sep">${ic('chevR', 14, 2.4)}</span>${m.name.toUpperCase()}<span class="sep">${ic('chevR', 14, 2.4)}</span><span class="pg">${CRUMB[
       S.page].toUpperCase()}</span></div><h1>${title}</h1><p>${sub}</p></div><div class="ph-r">${right}</div></div>`;
 }
@@ -5334,7 +5347,7 @@ function pageTarget() {
   const m = MOD[S.mod], word = S.mod === 'SALE' ? 'Sale' : 'DN';
   const tu = isViewer() ? '' : targetErpUrl(), tvw = isViewer() && LINKS.targetUser ? 'ticket' : '', forCo = S.co !== 'NGB' ? ' for ' + esc(coNick(S.co)) : '';
   const right = `<span class="chip">${ic('target', 15)}Targets from <b>NGB_Target_ERP</b> · ${esc(coNick(S.co))} only</span>` + (tvw
-    ? `<a class="btn pri rp terp${TLINK.url ? '' : ' dis'}" id="terpBtn"${TLINK.url ? ` href="${esc(TLINK.url)}"` : ''} target="_top" title="Opens the Target dashboard${forCo} (view only). Its ‘All Company ERP’ button brings you back.">${ic('target', 16, 2.2)}Open Target dashboard${ic('chevR', 15,
+    ? `<a class="btn pri rp terp${TLINK.url ? '' : ' dis'}" id="terpBtn"${TLINK.url ? ` href="${esc(TLINK.url)}"` : ''} target="_top" title="${LINKS.crm ? 'Opens your CRM page in the NGB Target ERP (your own targets), already signed in. Its ‘Back to All Company ERP’ button brings you back.' : `Opens the Target dashboard${forCo} (view only). Its ‘All Company ERP’ button brings you back.`}">${ic('target', 16, 2.2)}${LINKS.crm ? 'My CRM Target' : 'Open Target dashboard'}${ic('chevR', 15,
         2.6)}</a>`
     : isViewer() ? '' : tu
     ? v10TAdmBtns(tu, forCo)   
@@ -6460,6 +6473,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.4', '14-Dec-2026', 'Users › CAN SEE has a new choice, All Company ERP (particular Company/Project) with CRM Target ERP: that person sees the All Company ERP for only their own projects (NGB Target ERP › CRM Mapping) in the companies of their row, and My CRM Target opens their CRM page (Back to All Company ERP returns). Sub Admins › SEE ALL = Yes: that sub admin sees every company, the Outstanding pages and the Target dashboard of all companies, as the main admin; what they may change stays as their row says.'],
     ['v11.3', '11-Dec-2026', 'Outstanding: click a company or a product name on any Outstanding page (Dashboard, Party-wise Report, Ageing Report, Bill Register) to open its popup, as on the Sale page: how much is still due, its split by product (a company) or by company (a product), the parties, the ages and the oldest unpaid bills. In the popup, a product or a company opens its own popup (Back returns), a party or an age opens those bills in the Bill Register, and Filter page to … shows only that company or product on the page. Escape or × closes it.'],
     ['v11.2', '11-Dec-2026', 'Users › CAN SEE has two choices for the All Company ERP: All Company ERP with Target ERP (the All Company ERP, its monthly target and the Open Target dashboard button, as before) and All Company ERP without Target ERP (the same All Company ERP and monthly target, but no Open Target dashboard button). Every All Company ERP cell becomes All Company ERP with Target ERP by itself the first time the admin opens the ERP, so nobody loses the button. Mail Settings › Users can open Target dashboard = No still turns the button off for everyone.'],
     ['v11.1', '10-Dec-2026', 'Outstanding: a new module in the left menu (on the phone: in the Module row), for the admin and for the people the admin puts in Mail Settings › Who can see Outstanding (emails). For each company: Outstanding Dashboard, Party-wise Report, Ageing Report, Collection Report and Bill Register, and the All Company Summary of all companies. Money still to come from customers (bill value with GST), from the All Company Outstanding sheet, read again every 15 minutes. Click a bill no. to see the invoice as Tally prints it. Export to Excel. Each person sees only their own companies.'],
@@ -7016,7 +7030,7 @@ function render(quiet) {
   const main = $('#main'), active = document.activeElement && document.activeElement.id;
   PEND.clear();
   main.classList.remove('anim');
-  main.innerHTML = pages[S.page]();
+  main.innerHTML = PRJ.on && PRJ.none[S.co] ? prjNoneHtml() : pages[S.page]();   
   if (!quiet) { void main.offsetWidth; main.classList.add('anim'); }
   bindCharts(main, quiet); if (!quiet) countUp(main);
   if (active && /^f_/.test(active)) { const el = document.getElementById(active); if (el) el.focus({ preventScroll: true }); }
@@ -7064,6 +7078,7 @@ function loadGas(auto, only, pre) {
       }
       if (!err && d.companies && d.companies.length) COS = d.companies;
       if (!err && d.links) LINKS = d.links;
+      if (!err) { if (d.prj && d.prj.on) { PRJ.on = true; PRJ.none[co] = !!d.prj.none; } else PRJ = { on: false, none: {} }; }   
       if (!err) { ROLE = d.role === 'viewer' || d.role === 'user' ? d.role : 'admin'; USER = d.user || null;
         PERM = Object.assign({ export: ROLE === 'admin', drive: ROLE === 'admin' }, d.perm || {}); if (ROLE !== 'admin') { PERM.drive = false; idleStart(); } else { if (d.admIdle) ADM.idleMin = d.admIdle; admSubSet(ADM.t ? d.sub : null); if (ADM.t) idleStart(); } if (ROLE === 'user') PERM.export = false;
         if (Array.isArray(d.notes) && !NOTE.got) { NOTE.got = true; NOTES = d.notes; setTimeout(notePop, 900); } v9Live(d); osSeeSet(d); }
@@ -7198,8 +7213,8 @@ document.addEventListener('click', e => {
   if (t.id === 'driveBtn') { exportDrive(); return; }
   if (t.id === 'signOut') { v9SignOut('user'); return; }
   if (t.id === 'terpBtn' && ROLE !== 'admin') {
-    if (!TLINK.url) { e.preventDefault(); toast('One moment: the Target dashboard link is on its way. Press again in a second.', 'info', 4000); v9TLink(true); return; }
-    if (Date.now() - TLINK.logged > 3000) { v9View('Went to Target dashboard', S.co, 'Target dashboard'); v9LogFlush(); }
+    if (!TLINK.url) { e.preventDefault(); toast('One moment: the ' + tgtName() + ' link is on its way. Press again in a second.', 'info', 4000); v9TLink(true); return; }
+    if (Date.now() - TLINK.logged > 3000) { v9View('Went to ' + tgtName(), S.co, tgtName()); v9LogFlush(); }
     TLINK.url = ''; setTimeout(() => v9TLink(true), 2500);    
   }
   if (t.id === 'sortBtn') { S.sort = S.sort === 'rev' ? 'def' : 'rev'; S.pg = 1; renderRegBody(); return; }
@@ -7352,7 +7367,7 @@ function v10EndTxt() { return TADM.both ? 'You signed out on the NGB Target ERP,
 document.addEventListener('pointerdown', ev => {
   const a = ev.target && ev.target.closest ? ev.target.closest('#terpBtn') : null;
   if (!a || !TLINK.url || ROLE === 'admin' || !AUTH.t) return;
-  TLINK.logged = Date.now(); v9View('Went to Target dashboard', S.co, 'Target dashboard'); v9LogFlush();
+  TLINK.logged = Date.now(); v9View('Went to ' + tgtName(), S.co, tgtName()); v9LogFlush();
 }, true);
 function v9TLink(force) {
   if (!AUTH.t || !LINKS.targetUser || TLINK.busy || ROLE === 'admin') return;
@@ -7411,7 +7426,7 @@ function v9Clear() {
   const p = $('#notePop'); if (p) p.hidden = true;
   NOTES = []; NOTE.got = false; NOTE.seen = {};
   Object.keys(CACHE).forEach(k => { delete CACHE[k]; });
-  RAW = null; MODEL = null;
+  RAW = null; MODEL = null; PRJ = { on: false, none: {} };   
   OS.data = null; OS.raw = ''; OS.at = 0; OS.load = false; OS.err = ''; OS.see = false; OS.seq++;   
   if (OS_OK && OSV.closePop) OSV.closePop();   
   document.body.classList.add('v9wait');
