@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.6 (16-Dec-2026) of the Index (HTML file) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.7 (16-Dec-2026) of the Index (HTML file) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.6 · 16-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.7 · 16-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 302 lines, longest 208 (line 231) · tv 1297 lines, longest 12127 (line 247) · os 1128 lines, longest 5077 (line 19) · adv 393 lines, longest 2941 (line 14) · ui 4605 lines, longest 854 (line 2287)';    
+  var BUILT = 'engine 352 lines, longest 208 (line 281) · tv 1297 lines, longest 12127 (line 247) · os 1128 lines, longest 5077 (line 19) · adv 393 lines, longest 2941 (line 14) · ui 4628 lines, longest 854 (line 2310)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -673,6 +673,7 @@ tr.cur td{background:var(--act)}
 .reg{width:100%}
 .reg td.two b{display:block;font-weight:600;color:#1E293B;white-space:nowrap}
 .reg td.two small{display:block;font-size:11.5px;color:#7A889C;margin-top:2px;white-space:nowrap}
+.reg td.two small.dbcx{display:flex;align-items:center;gap:3px;color:#B45309}
 .reg td.party{max-width:0;width:34%;overflow:hidden}
 .reg td.ref{max-width:0;width:20%;overflow:hidden;color:#64748B}
 .reg td.party > *,.reg td.ref > span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -1833,7 +1834,7 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.6 · 16-Dec-2026</p>
+<p class="bver">Index v11.7 · 16-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1848,7 +1849,7 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.6 · 16-Dec-2026</p>
+<p class="bver">Index v11.7 · 16-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -1903,7 +1904,7 @@ function buildModel(raw, localOverride, asOnIso) {
     return {
       d: r[0], m: r[0].slice(0, 7), dn: dayNum(r[0]), party: r[1] || '', no: String(r[2] || ''), grp,
       seg: segOf(grp), internal: /internal/i.test(grp), prod: normProd(r[4]), comp: normName(r[5]), unit: titleCase(r[6]),
-      v: +r[7] || 0, inv: String(r[8] || 'INVOICE').toUpperCase().indexOf('CREDIT') < 0, state: r[9] || '', ref: String(r[10] || '')
+      v: +r[7] || 0, inv: String(r[8] || 'INVOICE').toUpperCase().indexOf('CREDIT') < 0, state: r[9] || '', ref: String(r[10] || ''), aref: String(r[11] == null ? '' : r[11])
     };
   });
   const dn = raw.dn.filter(r => r[0]).map(r => ({
@@ -1911,8 +1912,8 @@ function buildModel(raw, localOverride, asOnIso) {
     seg: segOf(grpOf(r[3])), prod: normProd(r[4]), comp: normName(r[5]), unit: titleCase(r[6]), v: +r[7] || 0, ro: r[8] || ''
   }));
   
-  const idx = new Map();
-  const invs = sale.filter(s => s.inv && !s.internal).sort((a, b) => a.dn - b.dn);
+  const idx = new Map(), cancelled = cnCancel(sale, dn.map(r => r.no.toUpperCase()), other);   
+  const invs = sale.filter(s => s.inv && !s.internal && !cancelled.has(cnK(s.no))).sort((a, b) => a.dn - b.dn);
   if (!other) {
     const re = /([A-Z0-9]+\/[A-Z0-9]+\/DN\/\d+\/\d+)\s+dt/gi;
     for (const s of invs) {
@@ -1948,7 +1949,7 @@ function buildModel(raw, localOverride, asOnIso) {
   const fyMonths = [];
   for (let i = 0; i < 12; i++) { const mo = 4 + i, y = fyStartY + (mo > 12 ? 1 : 0); fyMonths.push(y + '-' + String(((mo - 1) % 12) + 1).padStart(2, '0')); }
   const months = fyMonths.filter(m => m <= ref.slice(0, 7));
-  const model = { co, sale, dn, asOnIso, asOn, lastSale, lastDn, fyStart: fyStartY + '-04-01', months, invoiceRefShare: refShare(sale), targets, tgIdx: {}, dnBill: raw.dnBill || null };
+  const model = { co, sale, dn, asOnIso, asOn, lastSale, lastDn, fyStart: fyStartY + '-04-01', months, invoiceRefShare: refShare(sale), targets, tgIdx: {}, dnBill: raw.dnBill || null, cancelled };
   return model;
 }
  
@@ -1958,6 +1959,56 @@ function refHas(t, k) {
     if (!/[A-Z0-9\/]/.test(a) && !/[A-Z0-9]/.test(b)) return true;
   }
   return false;
+}
+
+
+
+
+
+
+
+const cnK = s => String(s == null ? '' : s).toUpperCase().replace(/\s+/g, '');
+function cnCancel(sale, dnNos, other) {
+  const pk = s => String(s == null ? '' : s).toUpperCase().replace(/\s+/g, ' ').trim(), near = (a, b) => Math.abs(a - b) <= 1;
+  const re = /([A-Z0-9]+\/[A-Z0-9]+\/DN\/\d+\/\d+)\s+dt/gi, keys = (dnNos || []).map(k => String(k).toUpperCase()).filter(Boolean), dsC = new Map();
+  const dnSet = s => {
+    if (dsC.has(s)) return dsC.get(s);
+    let ks = [];
+    if (!other) { let mm; re.lastIndex = 0; while ((mm = re.exec(String(s.ref || '')))) ks.push(mm[1].toUpperCase()); }
+    else { const t = String(s.ref || '').toUpperCase(); if (t) ks = keys.filter(k => refHas(t, k)); }
+    const v = [...new Set(ks)].sort().join('|'); dsC.set(s, v); return v;
+  };
+  const byD = (a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : cnK(a.no) < cnK(b.no) ? -1 : cnK(a.no) > cnK(b.no) ? 1 : 0);
+  const invs = sale.filter(s => s.inv && s.v > 0), cns = sale.filter(s => !s.inv && s.v < 0).sort(byD), byNo = new Map();
+  invs.forEach(s => { const k = cnK(s.no); if (!k) return; if (!byNo.has(k)) byNo.set(k, []); byNo.get(k).push(s); });
+  const out = new Map(), agt = new Map(), free = [];
+  cns.forEach(c => {
+    const t = String(c.aref || '').toUpperCase().replace(/\s+/g, ' ').trim();
+    if (!t) { free.push(c); return; }
+    let list = byNo.get(cnK(t));
+    if (!list) for (const [k, l] of byNo) if (refHas(t, k)) { list = l; break; }
+    if (!list) return;                                                   
+    const same = list.filter(s => pk(s.party) === pk(c.party)), b = (same.length ? same : list)[0];
+    if (-c.v > b.v + 1) { free.push(c); return; }                        
+    const k = cnK(b.no), e = agt.get(k) || { b, by: [], sum: 0 };
+    e.by.push(c.no); e.sum += -c.v; agt.set(k, e);
+  });
+  agt.forEach((e, k) => { if (e.sum >= e.b.v - 1) out.set(k, { no: e.b.no, by: e.by, how: 'ref' }); });
+  const tent = [];
+  free.sort(byD).forEach(c => {
+    const ds = dnSet(c); if (!ds) return;
+    const cand = invs.filter(s => !out.has(cnK(s.no)) && pk(s.party) === pk(c.party) && s.d <= c.d && near(s.v, -c.v) && dnSet(s) === ds).sort(byD);
+    const early = cand.find(s => s.d < c.d), b = early || cand[0];
+    if (!b) return;
+    out.set(cnK(b.no), { no: b.no, by: [c.no], how: 'dn' });
+    if (!early) tent.push({ k: cnK(b.no), ds, d: c.d });
+  });
+  const g = new Map(); tent.forEach(x => { if (!g.has(x.ds)) g.set(x.ds, []); g.get(x.ds).push(x); });
+  g.forEach((xs, ds) => {
+    const d0 = xs.reduce((a, x) => (x.d < a ? x.d : a), xs[0].d);
+    if (!invs.some(s => !out.has(cnK(s.no)) && s.d >= d0 && dnSet(s) === ds)) xs.forEach(x => out.delete(x.k));
+  });
+  return out;
 }
 
 
@@ -2156,7 +2207,7 @@ function kpiUnb(rows, refShareVal) {
 function statusOf(ach) { if (ach == null) return 'Info'; return ach >= 1 ? 'On Track' : ach >= 0.8 ? 'Watch' : 'Off Track'; }
 function ratingOf(s) { return s >= 1 ? 'Excellent' : s >= 0.9 ? 'Good' : s >= 0.75 ? 'Average' : 'Needs Attention'; }
 
-if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTargets, targetRows, monthTarget, buildModel, kpiFlow, kpiUnb, sum, sumBy, SEGS, BUCKETS };
+if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel, cnK, buildTargets, targetRows, monthTarget, buildModel, kpiFlow, kpiUnb, sum, sumBy, SEGS, BUCKETS };
 </script>
 <script>'NGB-ERP part tv';
 
@@ -4980,7 +5031,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
  
 (function () {
 'use strict';
-const APP_VER = 'v11.6 · 16-Dec-2026';
+const APP_VER = 'v11.7 · 16-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -6381,11 +6432,14 @@ function dnBills() {
   if (DNB && DNB.model === MODEL) return DNB.list;
   const other = MODEL.co !== 'NGB', map = new Map(), keys = MODEL.dn.map(r => r.no.toUpperCase()), known = new Set(keys);
   const re = /([A-Z0-9]+\/[A-Z0-9]+\/DN\/\d+\/\d+)\s+dt/gi;
+  const cxl = MODEL.cancelled || new Map(), cxm = new Map();   
+  const cxAdd = (k, no, d) => { const c = cxl.get(dbKey(no)) || {}, a = cxm.get(k) || []; if (!a.some(x => dbKey(x.no) === dbKey(no))) a.push({ no, d: d || '', by: c.by || [], how: c.how || '' }); cxm.set(k, a); };
   MODEL.sale.filter(s => s.inv && !s.internal).forEach(s => {
     let ks = [];
     if (!other) { let mm; re.lastIndex = 0; while ((mm = re.exec(s.ref))) ks.push(mm[1].toUpperCase()); }
     else { const t = String(s.ref || '').toUpperCase(); if (t) ks = keys.filter(k => k && refHas(t, k)); }
     ks = [...new Set(ks)].filter(k => known.has(k));
+    if (cxl.has(dbKey(s.no))) { ks.forEach(k => cxAdd(k, s.no, s.d)); return; }   
     ks.forEach(k => { let a = map.get(k); if (!a) map.set(k, a = []); a.push({ no: s.no, d: s.d, dn: s.dn, v: s.v / ks.length }); });
   });
    
@@ -6398,6 +6452,7 @@ function dnBills() {
     if (x[3]) e.st = x[3];
     (x[4] || []).forEach(b => {
       const bk = dbKey(b[0]) || '@' + k + '@' + b[1];
+      if (b[0] && cxl.has(bk)) { const c = cxl.get(bk); if (!(e.cx || (e.cx = [])).some(y => dbKey(y.no) === bk)) e.cx.push({ no: String(b[0]), d: b[1] || (saleBy.get(bk) || {}).d || '', by: c.by || [], how: c.how || '' }); return; }   
       if (e.bills.some(y => y.k === bk)) return;
       e.bills.push({ k: bk, no: String(b[0] || ''), d: b[1] || '', v: b[2] == null || b[2] === '' ? null : +b[2] });
       let p = per.get(bk);
@@ -6436,7 +6491,8 @@ function dnBills() {
     const billed = st !== 'PENDING' && st !== 'NOBILL', fb = billed ? bills.find(b => b.d) : null;
     let bm = fb ? fb.d.slice(0, 7) : '';
     if (bm && bm < r.m) bm = r.m;                                     
-    return Object.assign({}, r, { bills: billed ? bills : [], bv: billed ? bv : null, diff: billed && bv != null ? bv - r.v : null, st,
+    const cx = ((e && e.cx) || []).concat(cxm.get(r.no.toUpperCase()) || []).filter((x, i, a) => a.findIndex(y => dbKey(y.no) === dbKey(x.no)) === i);   
+    return Object.assign({}, r, { bills: billed ? bills : [], cx, bv: billed ? bv : null, diff: billed && bv != null ? bv - r.v : null, st,
       tat: fb ? Math.max(0, fb.dn - r.dn) : null, age: st === 'PENDING' ? (r.age != null ? r.age : Math.max(0, MODEL.asOn - r.dn)) : null, bm, from: billed ? from : '' });
   });
   const dnKeys = new Set(MODEL.dn.map(r => dbKey(r.no)));
@@ -6488,12 +6544,19 @@ function dbRows() {
   let rs = dnBills().filter(r => pass(r) && dbIn(r, DBS.st));
   rs.sort((a, b) => a.dn - b.dn || (a.no < b.no ? -1 : 1));
   if (DBS.sort === 'new') rs.reverse();
-  if (q) rs = rs.filter(r => [r.no, r.party, r.comp, r.prod, r.ro, r.d, fD(r.d)].concat(r.bills.map(b => b.no)).join(' ').toLowerCase().includes(q));
+  if (q) rs = rs.filter(r => [r.no, r.party, r.comp, r.prod, r.ro, r.d, fD(r.d)].concat(r.bills.map(b => b.no), (r.cx || []).map(x => x.no)).join(' ').toLowerCase().includes(q));
   return rs;
 }
 function dbPill(r) {
   const [c, i, t] = DB_ST[r.st];
   return `<span class="pill ${c}">${ic(i, 12, 2.4)}${t}${r.st === 'PENDING' ? ' · ' + r.age + ' d' : ''}</span>`;
+}
+ 
+function dbCx(r) {
+  const a = r.cx || [];
+  if (!a.length) return '';
+  const t = a.map(x => x.no + ' cancelled by credit note ' + ((x.by || []).join(', ') || '(not known)')).join(' · ');
+  return `<small class="dbcx" title="${esc(t)}">${ic('info', 11, 2.4)}${a.length} cancelled bill${a.length > 1 ? 's' : ''} left out</small>`;
 }
 function dbBody() {
   const rs = dbRows(), N = rs.length, pages = Math.max(1, Math.ceil(N / DBS.size));
@@ -6503,8 +6566,8 @@ function dbBody() {
   const head = '<th>DN NO. · DATE</th><th>PARTY · SITE / RO</th><th>COMPANY</th><th>PRODUCT</th><th class="r">DN VALUE (₹)</th><th>BILL NO. · DATE</th><th class="r">BILL VALUE (₹)</th><th class="r">DIFFERENCE (₹)</th><th class="r">DAYS</th><th>STATUS</th>';
   const line = (r, k) => {
     const b = r.bills[0], more = r.bills.length - 1, df = r.diff;
-    const bcell = b ? `<b${b.no ? '' : ' class="mut"'}>${b.no ? tvAs('SALE', b.no) : 'no bill no.'}</b><small>${b.d ? fD(b.d) : 'date not known'}${more > 0 ? ` · +${more} more bill${more > 1 ? 's' : ''}` : ''}</small>`
-      : `<b class="mut">—</b><small>${r.st === 'MARKED' ? 'marked billed' : r.st === 'NOBILL' ? 'not billable' : 'no bill yet'}</small>`;
+    const bcell = (b ? `<b${b.no ? '' : ' class="mut"'}>${b.no ? tvAs('SALE', b.no) : 'no bill no.'}</b><small>${b.d ? fD(b.d) : 'date not known'}${more > 0 ? ` · +${more} more bill${more > 1 ? 's' : ''}` : ''}</small>`
+      : `<b class="mut">—</b><small>${r.st === 'MARKED' ? 'marked billed' : r.st === 'NOBILL' ? 'not billable' : 'no bill yet'}</small>`) + dbCx(r);
     return `<tr style="--d:${k * 18}ms"><td class="two vno"><b>${tvA('DN', r.no, { billed: b && b.no ? tvFirst(b.no) : '' })}</b><small>${fD(r.d)}</small></td>${partyCell(r)}<td>${esc(r.comp)}</td><td>${esc(r.prod)}</td><td class="r"><b>${Ru(r.v)}</b></td>
       <td class="two vno">${bcell}</td>
       <td class="r">${r.bv != null ? `<b>${Ru(r.bv)}</b>` : mut}</td><td class="r ${df == null || Math.abs(df) < 1 || r.st === 'MATCH' ? '' : df > 0 ? 'pos' : 'bad'}">${df == null ? mut : Math.abs(df) < 1 ? '0' : (df > 0 ? '+' : '') + Ru(df)}</td>
@@ -6683,6 +6746,16 @@ function dbExport() {
     XLSX.utils.book_append_sheet(wb, w3, sheet);
   });
   const tag = [S.seg !== 'ALL' ? S.seg : '', S.month !== 'ALL' ? monthLabel(S.month) : '', S.comp !== 'ALL' ? S.comp : '', S.prod !== 'ALL' ? S.prod : '', S.unit !== 'ALL' ? S.unit : ''].filter(Boolean).join('_').replace(/[^A-Za-z0-9_-]+/g, '-');
+  const cxr = rs.filter(r => r.cx && r.cx.length);   
+  if (cxr.length) {
+    const a4 = top('BILLS CANCELLED BY CREDIT NOTES (LEFT OUT OF THE BILL VALUE)').concat([['DN Date', 'DN No', 'Party Name', 'Cancelled Bill No', 'Bill Date', 'Credit Note No', 'Found by']]);
+    cxr.forEach(r => r.cx.forEach(x => a4.push([xDate(r.d), r.no, r.party, x.no, x.d ? xDate(x.d) : '', (x.by || []).join(', '),
+      x.how === 'ref' ? 'Against invoice no. of the credit note' : x.how === 'dn' ? 'Same party, DN and amount' : ''])));
+    const w4 = XLSX.utils.aoa_to_sheet(a4);
+    fmt(w4, a4, { 0: 'dd-mmm-yyyy', 4: 'dd-mmm-yyyy' });
+    w4['!cols'] = [12, 20, 36, 22, 12, 24, 34].map(w => ({ wch: w }));
+    XLSX.utils.book_append_sheet(wb, w4, 'Cancelled bills');
+  }
   return { wb, filename: S.co + '_DN_Bill' + (tag ? '_' + tag : '') + '_' + todayIso() + '.xlsx', n: rs.length };
 }
 
@@ -7253,6 +7326,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.7', '16-Dec-2026', 'DN-Bill Report: a bill that credit notes cancelled in full is left out, so a DN shows only its real bill, and the bill value, the difference and the status follow that bill. Such a bill is found by the Against Invoice (Voucher Ref. No.) of the credit note or, when that is blank, by the same party, DN and amount. The bill cell says how many cancelled bills were left out (hover for each bill and its credit note), the search finds a DN by a cancelled bill no., and Export adds a Cancelled bills sheet. A DN whose only bill was cancelled is Not billed, also on the DN Dashboard and in the Register. A smaller credit note (a discount) changes nothing.'],
     ['v11.6', '16-Dec-2026', 'Outstanding: the All Company Summary is out of the Outstanding menu; in its place the Bill to Payment Report: every bill and the payment received against it. Bill month → payment month shows which month’s bills were paid in which month, then how fast each month’s bills were paid, the days from bill to payment company-wise and product-wise, and every bill with its payment. NOT PAID counts this FY’s bills and the older bills still due, so it is the same as the Outstanding total. Click a NOT PAID amount to see its bills (search, Excel), a company or a product for its breakdown, a bill no. to open it as Tally prints it.'],
     ['v11.5', '14-Dec-2026', 'Advance: a new module ADVANCE after Outstanding, with Advance Dashboard and Customer List: the money customers paid before the bill, as per Tally (the advance sheet the NGB Target ERP reads). Click a company for its popup: each customer with the advance, the oldest date and the age. The admin and SEE ALL sub admins see every customer, PSU and Retail; others only when they are in Mail Settings › Who can see Advance (emails), their own companies.'],
     ['v11.4', '14-Dec-2026', 'Users › CAN SEE has a new choice, All Company ERP (particular Company/Project) with CRM Target ERP: that person sees the All Company ERP for only their own projects (NGB Target ERP › CRM Mapping) in the companies of their row, and My CRM Target opens their CRM page (Back to All Company ERP returns). Sub Admins › SEE ALL = Yes: that sub admin sees every company, the Outstanding pages and the Target dashboard of all companies, as the main admin; what they may change stays as their row says.'],
