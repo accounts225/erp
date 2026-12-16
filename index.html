@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.4 (14-Dec-2026) of the Index (HTML file) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.5 (14-Dec-2026) of the Index (HTML file) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.4 · 14-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.5 · 14-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 302 lines, longest 208 (line 231) · tv 1297 lines, longest 12127 (line 247) · os 839 lines, longest 4920 (line 15) · ui 4333 lines, longest 854 (line 2274)';    
+  var BUILT = 'engine 302 lines, longest 208 (line 231) · tv 1297 lines, longest 12127 (line 247) · os 839 lines, longest 4920 (line 15) · adv 393 lines, longest 2941 (line 14) · ui 4604 lines, longest 854 (line 2286)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1277,6 +1277,10 @@ a.v9a-btn.dis{opacity:.55;pointer-events:none}
 .rl-sec.menu:not(.open) .rl-items{display:none}
 #side.wide .rl-sec.menu .rl-items{display:flex}
 #side.wide .rl-sec.menu:not(.open) .rl-items{background:transparent}
+.rl-sec.mlist:not(.open) .rl-items{display:none}
+#side.wide .rl-sec.mlist .rl-items{display:flex}
+#side.wide .rl-sec.mlist:not(.open) .rl-items{background:transparent}
+#side.wide{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.28) transparent}
 .rl-it{position:relative;display:flex;align-items:center;gap:12px;width:100%;height:46px;padding:0 8px;border-radius:12px;color:#C9D4EA;white-space:nowrap;
   transition:background .2s,box-shadow .25s;flex:none;overflow:hidden}
 button.rl-it:hover{background:rgba(255,255,255,.07)}
@@ -1734,6 +1738,20 @@ html.ospopen{overflow:hidden}
 @media (max-width:520px){.ospw{padding:8px}.ospw .hb .hbr.os{grid-template-columns:18px minmax(0,1fr) 74px 42px}.ospw .hb .hbr.os .hbt{display:none}}
 body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 </style>
+<style id="adv-css">
+/* ADV (Advance pages, 14-Dec-2026): the rules of the module itself. The page markup also uses the All Company ERP's own classes
+   (ph, segs, fbar, kpis, card, rtabs, reg …) and OSV's os* rules (os.css); the Target ERP gets the ERP classes from osbase.css. */
+.advm{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
+.osv.advm .advage{display:inline-block;border-radius:999px;padding:2px 9px;font-weight:700;font-size:12px;line-height:18px;white-space:nowrap}
+.osv.advm .osnote .advage{margin-left:2px}
+.osv.advm .advbad{border-color:#F3C2C2;background:#FFF7F7}
+.osv.advm .advbad svg{color:#C2302F}
+.osv.advm .reg tr.advr td.party small{display:block;font-size:11.5px;color:var(--ink3);font-weight:500;margin-top:1px}
+.osv.advm .reg td.party small{display:block;font-size:11.5px;color:var(--ink3);font-weight:500;margin-top:1px}
+.ospw.advm .mtop p.advtally{margin-top:4px;font-size:12px;opacity:.85}
+.ospw.advm .hbr.os:not(.rp){cursor:default}
+body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
+</style>
 </head>
 <body data-mod="SALE">
 <header class="top" id="top"></header>
@@ -1746,7 +1764,7 @@ body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.4 · 14-Dec-2026</p>
+<p class="bver">Index v11.5 · 14-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1761,7 +1779,7 @@ body[data-mod=OS]{--ac:#C026D3;--ac2:#D946EF;--act:#FBEAFE}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.4 · 14-Dec-2026</p>
+<p class="bver">Index v11.5 · 14-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -4207,11 +4225,404 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, buildTar
   if (typeof module !== 'undefined' && module.exports) module.exports = OSV;
 })(typeof window !== 'undefined' ? window : this);
 </script>
+<script>'NGB-ERP part adv';
+
+
+
+
+
+
+
+
+
+
+(function (root) {
+  'use strict';
+  const IC = {"alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","building":"<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"/><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"/><path d=\"M10 6h4\"/><path d=\"M10 10h4\"/><path d=\"M10 14h4\"/><path d=\"M10 18h4\"/>","calendar":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M16 2v4\"/><path d=\"M8 2v4\"/><path d=\"M3 10h18\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","chevL":"<path d=\"m15 18-6-6 6-6\"/>","chevR":"<path d=\"m9 18 6-6-6-6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","coins":"<circle cx=\"8\" cy=\"8\" r=\"6\"/><path d=\"M18.09 10.37A6 6 0 1 1 10.34 18\"/><path d=\"M7 6h1v4\"/><path d=\"m16.71 13.88.7.71-2.82 2.82\"/>","download":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/>","filter":"<polygon points=\"22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3\"/>","fuel":"<line x1=\"3\" x2=\"15\" y1=\"22\" y2=\"22\"/><line x1=\"4\" x2=\"14\" y1=\"9\" y2=\"9\"/><path d=\"M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18\"/><path d=\"M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","list":"<path d=\"M3 12h.01\"/><path d=\"M3 18h.01\"/><path d=\"M3 6h.01\"/><path d=\"M8 12h13\"/><path d=\"M8 18h13\"/><path d=\"M8 6h13\"/>","mouse":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","search":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","sort":"<path d=\"m21 16-4 4-4-4\"/><path d=\"M17 20V4\"/><path d=\"m3 8 4-4 4 4\"/><path d=\"M7 4v16\"/>","store":"<path d=\"m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7\"/><path d=\"M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8\"/><path d=\"M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4\"/><path d=\"M2 7h20\"/><path d=\"M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>"};
+  const MODC = { c: '#16A34A', c2: '#22C55E', cl: '#86EFAC', t: '#DCFCE7' };      
+  const AG = ['#EFAA2F', '#D06C1C', '#6F2C0C'];                                    
+  const AGL = ['Up to 30 days', '31-90 days', 'Over 90 days'];
+  const AGS = ['≤ 30 d', '31-90 d', '> 90 d'];
+  const AGT = [['#FDF1D9', '#7A4B00'], ['#FBE2D0', '#7C2D06'], ['#EEDDD5', '#5A230A']];   
+  const SEGC = { PSU: '#2A78D6', RETAIL: '#EB6834' }, SEGI = { PSU: 'fuel', RETAIL: 'store' }, SEGO = ['PSU', 'RETAIL'];
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const EPS = 0.004;
+  const PAGES = [
+    { k: 'dash', name: 'Advance Dashboard', crumb: 'DASHBOARD', ic: 'coins', icc: MODC.cl },
+    { k: 'list', name: 'Customer List', crumb: 'CUSTOMER LIST', ic: 'users', icc: '#38BDF8' }
+  ];
+  const SORTS = [['big', 'Biggest first'], ['old', 'Oldest first'], ['name', 'Name A–Z']];
+  const SIZES = [30, 60, 0];
+
+  
+  const h = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ic = (n, s, sw) => `<svg viewBox="0 0 24 24" width="${s || 18}" height="${s || 18}" fill="none" stroke="currentColor" stroke-width="${sw || 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n] || ''}</svg>`;
+  const num = v => { if (typeof v === 'number') return isFinite(v) ? v : 0; const x = parseFloat(String(v == null ? '' : v).replace(/[₹,\s]/g, '')); return isFinite(x) ? x : 0; };
+  const r2 = v => Math.round(v * 100) / 100;
+  const cmpS = (a, b) => String(a).localeCompare(String(b), 'en', { sensitivity: 'base', numeric: true });
+  const lak = v => { const x = Math.round(v / 1e3) / 100; return (x === 0 ? 0 : x).toFixed(2); };
+  const fL = v => '₹ ' + lak(v) + ' L';
+  const big = v => `<span class="cu">₹ ${lak(v)}</span><small>L</small>`;
+  const inr = n => { const r = Math.round(Math.abs(n)), s = String(r), l3 = s.slice(-3), rest = s.slice(0, -3); return (n < 0 && r ? '−' : '') + (rest ? rest.replace(/\B(?=(\d{2})+(?!\d))/g, ',') + ',' + l3 : l3); };
+  const fR = n => '₹ ' + inr(n);
+  const fD = s => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ''); return m ? m[3] + '-' + MON[+m[2] - 1] + '-' + m[1].slice(2) : ''; };
+   
+  const fAs = s => { const m = /^(\d{1,2})-([A-Za-z]{3})-(\d{4})(.*)$/.exec(String(s || '').trim()); return m ? (m[1].length < 2 ? '0' : '') + m[1] + '-' + m[2] + '-' + m[3].slice(2) + m[4].replace(/\s+/g, ' ') : String(s || ''); };
+  const pct = (a, b) => b > EPS ? (a / b * 100).toFixed(1) + '%' : '0%';
+  const wpc = (a, b) => b > EPS ? Math.max(0, Math.min(100, a / b * 100)).toFixed(2) : '0';
+  const nW = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+  const nCu = n => nW(n, 'customer', 'customers'), nCo = n => nW(n, 'company', 'companies');
+  const segName = s => s === 'PSU' ? 'PSU' : s === 'RETAIL' ? 'Retail' : s ? s.charAt(0) + s.slice(1).toLowerCase() : 'All';
+  const sum = a => a.reduce((s, r) => s + r.v, 0);
+  const dsh = v => v === '' || v == null ? '<span class="dim">–</span>' : h(v);
+  function bucket(age) { if (age == null || age === '' || !isFinite(age)) return -1; return age <= 30 ? 0 : age <= 90 ? 1 : 2; }
+
+  
+   
+  function parse(cols, rows) {
+    const ix = {}; (cols || []).forEach((c, i) => { ix[String(c).toLowerCase()] = i; });
+    const g = (r, k) => (k in ix ? r[ix[k]] : '');
+    const out = [];
+    (rows || []).forEach(r => {
+      if (!Array.isArray(r)) return;
+      const v = r2(num(g(r, 'amount'))); if (!(Math.abs(v) > EPS)) return;
+      const a = g(r, 'age'), age = a === '' || a == null || !isFinite(+a) ? null : Math.round(+a);
+      const d = String(g(r, 'oldest') || '').slice(0, 10);
+      out.push({ co: String(g(r, 'co') || '').toUpperCase(), seg: String(g(r, 'seg') || '').toUpperCase(), comp: String(g(r, 'company') || '').trim() || '(no company)',
+        group: String(g(r, 'group') || '').trim(), party: String(g(r, 'party') || '').trim(), site: String(g(r, 'site') || '').trim(),
+        v, d: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '', age, b: bucket(age) });
+    });
+    return out;
+  }
+   
+  function fix(st) {
+    st = st && typeof st === 'object' ? st : {};
+    const f = st.f && typeof st.f === 'object' ? st.f : {}, o = {};
+    ['comp', 'party'].forEach(k => { if (typeof f[k] === 'string' && f[k] !== '') o[k] = f[k]; });
+    if (['0', '1', '2'].indexOf(String(f.age)) >= 0) o.age = String(f.age);
+    return {
+      page: PAGES.some(p => p.k === st.page) ? st.page : 'dash',
+      seg: st.seg === 'PSU' || st.seg === 'RETAIL' ? st.seg : 'ALL',
+      f: o, q: typeof st.q === 'string' ? st.q : '',
+      sort: SORTS.some(s => s[0] === st.sort) ? st.sort : 'big',
+      size: SIZES.indexOf(st.size) >= 0 ? st.size : 30,
+      pg: Math.max(0, Math.floor(+st.pg || 0)), co: st.co
+    };
+  }
+  const coRows = (data, co) => ((data && data.rows) || []).filter(r => r.co === co);
+  const segsOf = rows => SEGO.filter(s => rows.some(r => r.seg === s));
+   
+  function scope(st, data, co) {
+    st = fix(st); co = co || (data && data.co) || 'NGB';
+    const R = coRows(data, co);
+    return st.seg === 'ALL' ? R : R.filter(r => r.seg === st.seg);
+  }
+   
+  function filter(st, rows) {
+    const f = st.f, q = String(st.q || '').trim().toUpperCase();
+    return rows.filter(r => (f.comp == null || r.comp === f.comp) && (f.party == null || r.party === f.party) && (f.age == null || String(r.b) === f.age)
+      && (!q || (r.party + ' ' + r.comp + ' ' + r.group + ' ' + r.site).toUpperCase().indexOf(q) >= 0));
+  }
+  function ages(R) { const a = [0, 0, 0], n = [0, 0, 0]; R.forEach(r => { if (r.b >= 0) { a[r.b] += r.v; n[r.b]++; } }); return { a: a.map(r2), n }; }
+  function oldestOf(R) { let o = null; R.forEach(r => { if (r.age != null && (!o || r.age > o.age || (r.age === o.age && r.v > o.v))) o = r; }); return o; }
+   
+  function byComp(R) {
+    const m = new Map();
+    R.forEach(r => {
+      let x = m.get(r.comp);
+      if (!x) { x = { k: r.comp, segs: new Set(), v: 0, n: 0, age: [0, 0, 0], old: null, groups: [] }; m.set(r.comp, x); }
+      x.v += r.v; x.n++; if (r.b >= 0) x.age[r.b] += r.v; x.segs.add(r.seg);
+      if (r.age != null && (x.old == null || r.age > x.old)) x.old = r.age;
+      if (r.group && x.groups.indexOf(r.group) < 0) x.groups.push(r.group);
+    });
+    return Array.from(m.values()).map(x => ({ k: x.k, seg: x.segs.size === 1 ? Array.from(x.segs)[0] : '', v: r2(x.v), n: x.n, age: x.age.map(r2), old: x.old, groups: x.groups }))
+      .sort((a, b) => b.v - a.v || cmpS(a.k, b.k));
+  }
+  const total = (data, co) => { const R = coRows(data, co || (data && data.co)); return { total: r2(sum(R)), n: R.length }; };
+  const info = (data, co) => ((data && data.cos) || {})[co] || {};
+  const coName = (host, co) => (host && host.coName ? host.coName(co) : co) || co;
+  const coShort = (host, co) => (host && host.coShort ? host.coShort(co) : co) || co;
+  function sortRows(R, how) {
+    const a = R.slice();
+    if (how === 'old') a.sort((x, y) => (y.age == null ? -1 : y.age) - (x.age == null ? -1 : x.age) || y.v - x.v);
+    else if (how === 'name') a.sort((x, y) => cmpS(x.party, y.party) || y.v - x.v);
+    else a.sort((x, y) => y.v - x.v || cmpS(x.party, y.party));
+    return a;
+  }
+  function ctx(st, data, host) {
+    st = fix(st); data = data || {}; host = host || {};
+    const co = st.co || data.co || 'NGB', all = coRows(data, co), S = st.seg === 'ALL' ? all : all.filter(r => r.seg === st.seg);
+    return { st, data, host, co, all, S, F: filter(st, S), inf: info(data, co), segs: segsOf(all) };
+  }
+
+  
+  const segChip = s => SEGC[s] ? `<span class="sg"><i style="background:${SEGC[s]}"></i>${segName(s)}</span>` : '';
+  const ageChip = r => r.b < 0 ? '<span class="dim">–</span>' : `<span class="advage" style="background:${AGT[r.b][0]};color:${AGT[r.b][1]}">${r.age} d</span>`;
+  const ageBar = (a, mx) => `<span class="osb">${a.map((v, i) => v > EPS ? `<i style="flex:0 0 calc(${wpc(v, mx)}% - 2px);background:${AG[i]}" title="${AGL[i]} ${fL(v)}"></i>` : '').join('')}</span>`;
+  const lk = c => `<span class="lk" data-advc="${h(c)}" role="button" tabindex="0" title="${h(c)}: click for its customers and details">${h(c)}</span>`;
+  const nothing = t => `<div class="osempty">${ic('info', 16)}<span>${t}</span></div>`;
+  const legend = `<div class="legend">${AGL.map((l, i) => `<span><i style="background:${AG[i]}"></i>${l}</span>`).join('')}</div>`;
+  const kp = (lab, icn, val, sub, extra) => `<div class="kp"><div class="kp-h"><span class="kp-l">${lab}</span><span class="kp-i">${ic(icn, 16)}</span></div><div class="kp-v">${val}</div><div class="kp-s">${sub}</div>${extra || ''}</div>`;
+  const card = (cls, title, sub, body, lg) => `<div class="card ${cls}"><div class="ch"><div><h3>${title}</h3><div class="sub">${sub}</div></div>${lg || ''}</div>${body}</div>`;
+  const tallBar = (a, tot) => `<div class="tall">${a.map((v, i) => v > EPS ? `<span style="width:${wpc(v, tot)}%;background:${AG[i]}">${v / tot > 0.09 ? pct(v, tot) : ''}</span>` : '').join('')}</div>`;
+  const asOfTxt = c => c.inf.asOf ? 'updated ' + h(fAs(c.inf.asOf)) : 'update time not in the sheet';
+  const segWords = c => c.segs.length > 1 ? 'PSU + Retail' : c.segs.length ? segName(c.segs[0]) : '';
+
+  function ph(c, P, sub, chip) {
+    const xp = c.host.canExport && c.host.exportRows ? `<button type="button" class="btn ghost rp" data-advxp="1" title="Download this page as an Excel file">${ic('download', 16)}Export</button>` : '';
+    return `<div class="ph"><div><div class="crumb"><span class="cd"></span><span class="cco">${h(coShort(c.host, c.co))}</span><span class="sep">${ic('chevR', 14, 2.4)}</span>ADVANCE<span class="sep">${ic('chevR', 14, 2.4)}</span><span class="pg">${P.crumb}</span></div>` +
+      `<h1>${P.name}</h1><p>${sub}</p></div><div class="ph-r">${chip || ''}${xp}</div></div>`;
+  }
+  function segCards(c) {
+    const T = sum(c.all);
+    const L = c.segs.length > 1 ? [['ALL', 'ALL ' + h(coShort(c.host, c.co)) + ' · ' + c.segs.join(' + '), '#334155', 'globe', c.all]].concat(c.segs.map(s => [s, s, SEGC[s], SEGI[s], c.all.filter(r => r.seg === s)]))
+      : [['ALL', 'ALL ' + h(coShort(c.host, c.co)) + (c.segs.length ? ' · ' + c.segs[0] : ''), '#334155', 'globe', c.all]];
+    return `<div class="segs os${L.length}">` + L.map(([k, lab, col, icn, R]) => {
+      const v = sum(R), on = k === c.st.seg || (L.length === 1), n = new Set(R.map(r => r.comp)).size, old = ages(R).a[2];
+      return `<button type="button" class="seg rp${on ? ' on' : ''}" data-advseg="${k}" aria-pressed="${on}" style="--c:${col}"><div class="seg-h"><span class="seg-ic">${ic(icn, 16)}</span><span class="seg-n">${lab}</span>${on ? `<span class="seg-ck">${ic('check', 13, 3)}</span>` : ''}</div>` +
+        `<div class="seg-v">${big(v)}</div><div class="seg-s">${nCu(R.length)} · ${nCo(n)} · ${pct(v, T)}</div><div class="seg-bar"><i style="width:${wpc(v, T)}%"></i></div><div class="seg-f"><span>Older than 90 days <b>${fL(old)}</b></span></div></button>`;
+    }).join('') + '</div>';
+  }
+  function fbar(c) {
+    const f = c.st.f, comps = byComp(c.S), parties = Array.from(new Set(c.S.map(r => r.party))).sort(cmpS);
+    const sel = (k, icn, lab, all, opts) => `<div class="fl"><label><span class="fi">${ic(icn, 14)}</span>${lab}</label><select class="sel" data-advf="${k}" aria-label="${lab}"><option value="*">${all}</option>` +
+      opts.map(o => `<option value="${h(o[0])}"${f[k] === o[0] ? ' selected' : ''}>${h(o[1])}</option>`).join('') + '</select></div>';
+    const any = f.comp != null || f.party != null || f.age != null;
+    return `<div class="fbar">${sel('comp', 'building', 'COMPANY', 'All companies (' + comps.length + ')', comps.map(x => [x.k, x.k + ' · ' + fL(x.v)]))}` +
+      sel('party', 'users', 'CUSTOMER', 'All customers (' + parties.length + ')', parties.map(p => [p, p])) +
+      sel('age', 'clock', 'AGE', 'All ages', AGL.map((l, i) => [String(i), l])) +
+      `<button type="button" class="fbtn rp" data-advclr="1"${any ? '' : ' disabled'}>${ic('x', 15)}<span>Clear filters</span></button></div>`;
+  }
+  function stopMsg(c) {
+    if (c.inf.off) return nothing(`No advance data for ${h(coName(c.host, c.co))} yet: the advance sheet has no tab for it (NGB Target ERP › Settings › ADVANCE_…_TAB).`);
+    if (c.inf.err && !c.all.length) return `<div class="osempty advbad">${ic('alert', 16)}<span>The advance sheet could not be read: ${h(c.inf.err)}. Press Refresh; if it happens again, tell the admin.</span></div>`;
+    return '';
+  }
+
+  
+  function pgDash(c) {
+    const R = c.F, T = sum(R), A = ages(R), C = byComp(R), o = oldestOf(R);
+    let x = ph(c, PAGES[0], `Money customers paid before the bill · as per Tally · ${asOfTxt(c)} · ${segWords(c) || '–'}`);
+    const stop = stopMsg(c); if (stop) return x + stop;
+    if (!c.all.length) return x + nothing('No customer has an advance with us now.');
+    x += segCards(c) + fbar(c);
+    const mini = T > EPS ? `<div class="osmini">${A.a.map((v, i) => v > EPS ? `<span style="flex:0 0 calc(${wpc(v, T)}% - 2px);background:${AG[i]}"></span>` : '').join('')}</div><div class="osminil">${AGS.map((l, i) => `<span><i style="background:${AG[i]}"></i>${l}</span>`).join('')}</div>` : '';
+    x += `<div class="kpis">${kp('ADVANCE WITH US', 'coins', big(T), `${nCu(R.length)} · ${nCo(C.length)} · not in the outstanding`)}` +
+      kp('OLDER THAN 90 DAYS', 'clock', big(A.a[2]), `${pct(A.a[2], T)} of advance · ${nCu(A.n[2])}`, mini) +
+      kp('OLDEST ADVANCE', 'calendar', o ? `<span class="cu">${o.age}</span><small>days</small>` : '<span class="cu">–</span>', o ? `${h(o.party)}${o.d ? ' · since ' + fD(o.d) : ''}` : 'No age in the sheet') + '</div>';
+    if (!R.length) return x + nothing('No customer matches these filters. Clear filters to see all.');
+    x += `<div class="sect">CHARTS<span class="sect-h">${ic('mouse', 14)}Click a company for its customers and details</span></div>`;
+    const mx = C.length ? C[0].v : 1;
+    const rows = C.map((k, i) => `<div class="hbr rp os" data-advc="${h(k.k)}" role="button" tabindex="0" title="${h(k.k)}: click for its customers and details"><span class="hbk">${i + 1}</span><span class="hbn"><span class="nm">${h(k.k)} <span class="osdim">· ${nCu(k.n)}</span></span>${k.seg && c.segs.length > 1 ? `<em><i style="background:${SEGC[k.seg]}"></i>${segName(k.seg)}</em>` : ''}</span><span class="hbt" style="background:none">${ageBar(k.age, mx)}</span><span class="hbv">${fL(k.v)}</span><span class="hbp">${pct(k.v, T)}</span></div>`).join('');
+    const ageRows = `<div class="mixl agerows">${A.a.map((v, i) => `<div class="mixr${A.n[i] ? ' rp' : ' osoff'}"${A.n[i] ? ` data-advage="${i}" role="button" tabindex="0" title="${AGL[i]}: show these customers"` : ''}><i style="background:${AG[i]}"></i><span>${AGL[i]} <span class="osdim">· ${nCu(A.n[i])}</span></span><span class="mv">${fL(v)}</span><span class="mp">${pct(v, T)}</span></div>`).join('')}</div>`;
+    const old5 = sortRows(R, 'old').filter(r => r.age != null).slice(0, 5);
+    const tbl = old5.length ? `<div class="tw"><table class="reg"><thead><tr><th>CUSTOMER (TALLY NAME)</th><th>COMPANY</th><th>SEG.</th><th class="num">ADVANCE (₹)</th><th class="num">OLDEST DATE</th><th class="num">AGE</th></tr></thead><tbody>` +
+      old5.map(r => `<tr><td class="party"><b>${h(r.party)}</b>${r.site ? `<small>${h(r.site)}</small>` : ''}</td><td class="co">${lk(r.comp)}</td><td>${segChip(r.seg)}</td><td class="num">${inr(r.v)}</td><td class="num">${fD(r.d) || '–'}</td><td class="num">${ageChip(r)}</td></tr>`).join('') + '</tbody></table></div>'
+      : nothing('The sheet gives no age for these customers.');
+    x += '<div class="grid">' + card('c8', 'Company-wise advance', 'Advance with us · split by age · click a company for its customers and details', `<div class="hb cl">${rows}</div>`, legend) +
+      card('c4', 'Advance by age', "Days since each customer's oldest advance that is not billed yet", (T > EPS ? tallBar(A.a, T) : '') + ageRows + `<div class="osnote">${ic('info', 13)}Older than 90 days: <b>${fL(A.a[2])}</b></div>`) +
+      card('c12', 'Oldest advances', 'Customers whose money is waiting longest for a bill · click a company for its details', tbl) + '</div>';
+    return x;
+  }
+  function pgList(c) {
+    const st = c.st, R = sortRows(c.F, st.sort), T = sum(R), A = ages(R), o = oldestOf(c.F);
+    const chip = o ? `<span class="chip"><span class="cdot"></span>Oldest advance · <b>${o.age} days</b></span>` : '';
+    let x = ph(c, PAGES[1], `Every customer who paid before the bill · as per Tally · ${asOfTxt(c)}${c.segs.length > 1 ? ' · PSU + Retail together' : ''}`, chip);
+    const stop = stopMsg(c); if (stop) return x + stop;
+    if (!c.all.length) return x + nothing('No customer has an advance with us now.');
+    x += segCards(c) + fbar(c);
+    const tabs = [['ALL', 'All customers', c.all.length, MODC.c, MODC.c2]].concat(c.segs.length > 1 ? c.segs.map(s => [s, segName(s), c.all.filter(r => r.seg === s).length, SEGC[s], s === 'PSU' ? '#5B9BE6' : '#F29466']) : []);
+    x += '<div class="card"><div class="rtop"><div class="rtabs" role="group" aria-label="Show">' + tabs.map(t => { const on = st.seg === t[0]; return `<button type="button" class="rtab rp${on ? ' on' : ''}" data-advseg="${t[0]}" aria-pressed="${on}" style="--c:${t[3]};--c2:${t[4]}"><i></i>${t[1]}<em>${t[2]}</em></button>`; }).join('') +
+      `</div>${c.host.scopeText ? `<span class="rnote">${h(c.host.scopeText)}</span>` : ''}</div>`;
+    x += `<div class="rbar"><label class="search">${ic('search', 16)}<input type="search" data-advq="1" value="${h(st.q)}" placeholder="Search customer, company…" aria-label="Search" autocomplete="off"></label><div class="rctl">` +
+      `<label class="btn ghost rsz">${ic('sort', 15)}<select data-advsort="1" aria-label="Sort">${SORTS.map(s => `<option value="${s[0]}"${st.sort === s[0] ? ' selected' : ''}>${s[1]}</option>`).join('')}</select></label>` +
+      `<label class="btn ghost rsz">Rows <select data-advsize="1" aria-label="Rows">${SIZES.map(n => `<option value="${n}"${st.size === n ? ' selected' : ''}>${n || 'All'}</option>`).join('')}</select></label></div></div>`;
+    const rs = (bg, col, icn, lab, val) => `<div class="rs"><span style="background:${bg};color:${col}">${ic(icn, 16)}</span><div>${lab}<b>${val}</b></div></div>`;
+    x += `<div class="rsum">${rs(MODC.t, MODC.c, 'coins', 'Advance · ' + nCu(R.length), fL(T))}${rs('#FBE2D0', '#7C2D06', 'clock', 'Over 90 days · ' + nCu(A.n[2]), fL(A.a[2]))}${rs('#F1F4F8', '#475569', 'calendar', 'Oldest advance', o ? (o.d ? fD(o.d) + ' · ' : '') + o.age + ' days' : '–')}</div>`;
+    if (!R.length) return x + nothing('No customer matches. Clear the search or the filters.') + '</div>';
+    const size = st.size || R.length, pages = Math.max(1, Math.ceil(R.length / size)), pg = Math.min(st.pg, pages - 1), from = pg * size, show = R.slice(from, from + size);
+    const site = R.some(r => r.site);
+    x += `<div class="tw"><table class="reg"><thead><tr><th class="num">#</th><th>CUSTOMER (TALLY NAME)</th><th>COMPANY</th><th>SEG.</th><th class="num">ADVANCE (₹)</th><th class="num">OLDEST DATE</th><th class="num">AGE</th></tr></thead><tbody>` +
+      show.map((r, i) => `<tr class="advr" data-advn="${h(r.party)}"><td class="num">${from + i + 1}</td><td class="party"><b>${h(r.party)}</b>${site && r.site ? `<small>${h(r.site)}</small>` : ''}</td><td class="co">${lk(r.comp)}</td><td>${segChip(r.seg)}</td><td class="num">${inr(r.v)}</td><td class="num">${fD(r.d) || '<span class="dim">–</span>'}</td><td class="num">${ageChip(r)}</td></tr>`).join('') +
+      `</tbody><tfoot><tr><td></td><td>TOTAL · ${nCu(R.length)}</td><td></td><td></td><td class="num">${inr(T)}</td><td></td><td></td></tr></tfoot></table></div>`;
+    x += `<div class="ospgr"><span>${pages > 1 ? `Showing ${from + 1}–${from + show.length} of ${R.length}` : `Showing all ${R.length}`}</span>${pages > 1 ? `<span class="ospgb"><button type="button" class="btn ghost rp" data-advpg="-1"${pg ? '' : ' disabled'}>${ic('chevL', 15)}Prev</button><button type="button" class="btn ghost rp" data-advpg="1"${pg < pages - 1 ? '' : ' disabled'}>Next${ic('chevR', 15)}</button></span>` : ''}</div></div>`;
+    x += `<div class="osnote">${ic('info', 13)}Age = days since the customer's oldest advance that is not billed yet · ${AGS.map((l, i) => `<span class="advage" style="background:${AGT[i][0]};color:${AGT[i][1]}">${l}</span>`).join(' ')}</div>`;
+    return x;
+  }
+  
+  function xlOf(c) {
+    const day = fD(c.host.today || '') || '', nm = coShort(c.host, c.co), st = c.st;
+    const ttl = (p) => [[(coName(c.host, c.co)) + ' · ' + p + ' · advance as per Tally'], [(c.inf.asOf ? 'Updated ' + fAs(c.inf.asOf) : '') + (st.seg !== 'ALL' ? ' · ' + segName(st.seg) : '') + (st.f.comp ? ' · ' + st.f.comp : '') + (st.f.age ? ' · ' + AGL[+st.f.age] : '') + (st.q ? ' · search: ' + st.q : '')], []];
+    if (st.page === 'dash') {
+      const C = byComp(c.F);
+      return { name: nm + ' Advance - Company-wise' + (day ? ' - ' + day : ''), aoa: ttl('Advance Dashboard').concat([['#', 'Company', 'Segment', 'Customers', 'Advance (₹)', 'Older than 90 days (₹)', 'Oldest advance (days)']],
+        C.map((k, i) => [i + 1, k.k, k.seg ? segName(k.seg) : 'PSU + Retail', k.n, k.v, k.age[2], k.old == null ? '' : k.old]), [[], ['', 'TOTAL', '', c.F.length, r2(sum(c.F)), r2(ages(c.F).a[2]), '']]) };
+    }
+    const R = sortRows(c.F, st.sort), site = R.some(r => r.site);
+    const head = ['#', 'Customer (Tally name)', 'Company', 'Segment', 'Advance (₹)', 'Oldest date', 'Age (days)'].concat(site ? ['Site'] : []);
+    return { name: nm + ' Advance - Customer List' + (day ? ' - ' + day : ''), aoa: ttl('Customer List').concat([head],
+      R.map((r, i) => [i + 1, r.party, r.comp, segName(r.seg), r.v, fD(r.d), r.age == null ? '' : r.age].concat(site ? [r.site] : [])), [[], ['', 'TOTAL · ' + nCu(R.length), '', '', r2(sum(R)), '', '']]) };
+  }
+  function build(st, data, host) {
+    const c = ctx(st, data, host);
+    return { html: c.st.page === 'list' ? pgList(c) : pgDash(c), xl: (c.inf.off || (!c.all.length)) ? null : xlOf(c) };
+  }
+  function menu(st, data, host) {
+    const c = ctx(st, data, host), T = sum(c.all);
+    const sub = { dash: c.inf.off ? 'No advance data yet' : `${fL(T)} · ${nCu(c.all.length)}`, list: c.inf.off ? '–' : `${segWords(c) || 'Every customer'} · every customer` };
+    return PAGES.map(p => ({ k: p.k, name: p.name, ic: p.ic, icc: p.icc, sub: sub[p.k], n: p.k === 'list' && !c.inf.off ? c.all.length : null, on: c.st.page === p.k }));
+  }
+  function strip(st, data, host) {
+    const c = ctx(st, data, host), t = String((host && host.today) || ''), y = +t.slice(0, 4) - (+t.slice(5, 7) < 4 ? 1 : 0) || 2026;
+    return `<span>ALL VALUES IN ₹ LACS (L) · AS PER TALLY</span><span class="dates"><span>Advance as per Tally · updated <b>${c.inf.asOf ? h(fAs(c.inf.asOf)) : '–'}</b></span><span>Updates every <b>15 min</b></span></span><span>FY ${y}-${String(y + 1).slice(2)} · APR–MAR</span>`;
+  }
+  const side = (data, co) => ({ asOf: info(data, co).asOf || '' });
+
+  
+  
+  function popHtml(c, comp) {
+    const R = sortRows(c.S.filter(r => r.comp === comp), 'big'), v = sum(R), T = sum(c.S), A = ages(R), o = oldestOf(R), C = byComp(R)[0];
+    const seg = C ? C.seg : '', groups = C ? C.groups.filter(g => g.toUpperCase() !== String(comp).toUpperCase()) : [];
+    const top = `<div class="mtop"><div class="mk">${ic('building', 14)}COMPANY · ADVANCE BY CUSTOMER</div><h2 id="advPopT">${h(comp)} ${segChip(seg)}</h2>` +
+      `<p>Money ${h(comp)} customers paid before the bill · ${h(coShort(c.host, c.co))} · as per Tally · ${asOfTxt(c)}</p>` +
+      (groups.length ? `<p class="advtally">Tally: ${h(groups.join(', '))}</p>` : '') +
+      `<button type="button" class="mclose rp" data-advpx="1" aria-label="Close">${ic('x', 18, 2.4)}</button></div>`;
+    if (!R.length) return top + `<div class="mbody">${nothing(`No advance for ${h(comp)} now.`)}</div>`;
+    const st = [['ADVANCE WITH US', fL(v)], ['SHARE OF ADVANCE', pct(v, T)], ['CUSTOMERS', String(R.length)], ['OLDER THAN 90 DAYS', fL(A.a[2])], ['OLDEST ADVANCE', o ? nW(o.age, 'day', 'days') : '–']];
+    const stats = `<div class="mstats">${st.map((x, j) => `<div class="mst" style="--d:${j * 50}ms"><div>${x[0]}</div><b>${x[1]}</b></div>`).join('')}</div>`;
+    const go = !!c.host.onState, L1 = R.slice(0, 8), mx = L1.length ? L1[0].v : 1;
+    const split = `<div class="hb cl">${L1.map((r, i) => { const a = [0, 0, 0]; if (r.b >= 0) a[r.b] = r.v; return `<div class="hbr${go ? ' rp' : ''} os"${go ? ` data-advpc="${h(r.party)}" role="button" tabindex="0" title="${h(r.party)}: see it in the Customer List"` : ''} style="--d:${i * 45}ms"><span class="hbk">${i + 1}</span><span class="hbn"><span class="nm">${h(r.party)}</span></span><span class="hbt" style="background:none">${ageBar(a, mx)}</span><span class="hbv">${fL(r.v)}</span><span class="hbp">${pct(r.v, v)}</span></div>`; }).join('')}</div>` +
+      (R.length > 8 ? `<div class="osnote">${ic('info', 13)}${nCu(R.length - 8)} more: every customer is in the table below</div>` : '');
+    const site = R.some(r => r.site);
+    const tbl = `<div class="tw"><table class="reg ospt"><thead><tr><th>CUSTOMER (TALLY NAME)</th><th class="num">ADVANCE (₹)</th><th class="num">OLDEST DATE</th><th class="num">AGE</th></tr></thead><tbody>` +
+      R.map(r => `<tr><td class="party"><b>${h(r.party)}</b>${site && r.site ? `<small>${h(r.site)}</small>` : ''}</td><td class="num">${inr(r.v)}</td><td class="num">${fD(r.d) || '<span class="dim">–</span>'}</td><td class="num">${ageChip(r)}</td></tr>`).join('') +
+      `</tbody><tfoot><tr><td>TOTAL · ${nCu(R.length)}</td><td class="num">${inr(v)}</td><td></td><td></td></tr></tfoot></table></div>`;
+    const known = R.filter(r => r.age != null), avg = known.length ? Math.round(known.reduce((s, r) => s + r.age, 0) / known.length) : null;
+    const chips = `<div class="mchips">${[['SEGMENT', seg ? segName(seg) : 'PSU + Retail'], ['OLDEST ADVANCE DATE', o && o.d ? fD(o.d) : '–'], ['AVERAGE AGE', avg == null ? '–' : nW(avg, 'day', 'days')]].map((x, j) => `<div style="--d:${300 + j * 60}ms"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>`;
+    const ageRows = `<div class="mixl agerows">${A.a.map((x, i) => `<div class="mixr osoff"><i style="background:${AG[i]}"></i><span>${AGL[i]} <span class="osdim">· ${nCu(A.n[i])}</span></span><span class="mv">${fL(x)}</span><span class="mp">${pct(x, v)}</span></div>`).join('')}</div>`;
+    const body = `<div class="mbody"><div><h4>Customers · advance</h4>${split}<h4 class="osph">Customer details</h4>${tbl}</div><div><h4>Ageing · ${h(comp)}</h4>${v > EPS ? tallBar(A.a, v) : ''}${ageRows}${chips}</div></div>`;
+    const f = c.st.f, pf = c.st.page === 'dash' && f.comp === comp ? '' : `<button type="button" class="btn ghost rp" data-advpf="1" title="Close this popup and show only ${h(comp)} on the page">${ic('filter', 15)}<span>Filter page to ${h(comp)}</span></button>`;
+    const foot = go ? `<div class="mhint"><span>${ic('mouse', 14)} Click a customer to see it in the Customer List</span><div class="mbtns">${pf}<button type="button" class="btn pri rp" data-advpl="1">${ic('users', 15)}<span>Open in Customer List</span></button></div></div>` : '';
+    return top + stats + body + foot;
+  }
+  let POP = null;                                                      
+  function popDraw(quiet) {
+    if (!POP) return;
+    if (!POP.root.isConnected) { popClose(); return; }
+    const c = ctx(POP.host.state(), POP.host.data() || {}, POP.host), at = c.co + '|' + c.st.seg;
+    if (POP.at && POP.at !== at) { popClose(); return; }                
+    POP.at = at;
+    const old = POP.el.querySelector('.mbox'), y = quiet && old ? old.scrollTop : 0;
+    POP.el.classList.toggle('osq', !!quiet);
+    POP.el.innerHTML = `<div class="mback" data-advpx="1"></div><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="advPopT">${popHtml(c, POP.comp)}</div>`;
+    const box = POP.el.querySelector('.mbox');
+    if (quiet) box.scrollTop = y;
+    else { const x = POP.el.querySelector('.mclose'); if (x) try { x.focus({ preventScroll: true }); } catch (e) { x.focus(); } }
+  }
+  function popClose() {
+    if (!POP) return;
+    const p = POP; POP = null;
+    clearInterval(p.tm); p.el.hidden = true; p.el.innerHTML = '';
+    document.documentElement.classList.remove('ospopen');
+    if (p.back && p.back.isConnected && p.back.focus) try { p.back.focus({ preventScroll: true }); } catch (e) {   }
+  }
+  function popWire(el) {
+    el.addEventListener('click', e => {
+      const t = POP && e.target && e.target.closest ? e.target.closest('[data-advpx],[data-advpf],[data-advpl],[data-advpc]') : null;
+      if (!t || !el.contains(t)) return;
+      if (t.hasAttribute('data-advpx')) return popClose();
+      const host = POP.host, comp = POP.comp; if (!host.onState) return;
+      const s = fix(host.state());
+      if (t.hasAttribute('data-advpf')) { s.f = { comp }; s.pg = 0; popClose(); return host.onState(s, 'f'); }
+      s.f = { comp }; s.q = t.hasAttribute('data-advpc') ? t.getAttribute('data-advpc') : ''; s.pg = 0; s.page = 'list';
+      popClose(); host.onState(s, 'nav');
+    });
+    el.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const t = e.target;
+      if (!t || !t.matches || t.matches('button,input,select,a') || !t.matches('[role="button"]')) return;
+      e.preventDefault(); t.click();
+    });
+  }
+   
+  function popOpen(root, host, comp) {
+    if (typeof document === 'undefined') return;
+    if (POP) popClose();
+    let el = document.getElementById('advPop');
+    if (!el) { el = document.createElement('div'); el.id = 'advPop'; el.className = 'osv ospw advm'; el.hidden = true; document.body.appendChild(el); popWire(el); }
+    POP = { root, host, comp: String(comp), el, back: document.activeElement, tm: 0, at: '' };
+    el.hidden = false;
+    document.documentElement.classList.add('ospopen');
+    POP.tm = setInterval(() => { if (POP && (!POP.root.isConnected || !POP.root.firstElementChild || !POP.root.getClientRects().length)) popClose(); }, 700);
+    popDraw(false);
+  }
+  if (typeof document !== 'undefined' && document.addEventListener) {
+    document.addEventListener('keydown', e => { if (POP && e.key === 'Escape') { e.preventDefault(); popClose(); } });
+  }
+
+  
+  let FOCUS = null;
+  function wire(root, host) {
+    if (!root || root.__advWired) return; root.__advWired = 1;
+    const S = () => fix(host.state()), go = (s, why) => host.onState(s, why);
+    let qt = 0;
+    const SEL = '[data-advc],[data-advseg],[data-advage],[data-advclr],[data-advpg],[data-advxp]';
+    root.addEventListener('click', e => {
+      const t = e.target && e.target.closest ? e.target.closest(SEL) : null;
+      if (!t || !root.contains(t) || t.disabled) return;
+      if (t.hasAttribute('data-advc')) return popOpen(root, host, t.getAttribute('data-advc'));
+      const s = S(), a = n => t.getAttribute(n);
+      if (t.hasAttribute('data-advseg')) { s.seg = a('data-advseg'); s.pg = 0; if (s.f.comp != null || s.f.party != null) { delete s.f.comp; delete s.f.party; } return go(s, 'seg'); }
+      if (t.hasAttribute('data-advage')) { s.f.age = a('data-advage'); s.pg = 0; s.page = 'list'; return go(s, 'nav'); }
+      if (t.hasAttribute('data-advclr')) { s.f = {}; s.pg = 0; return go(s, 'f'); }
+      if (t.hasAttribute('data-advpg')) { s.pg = Math.max(0, s.pg + (+a('data-advpg') || 0)); return go(s, 'pg'); }
+      if (t.hasAttribute('data-advxp')) { const r = build(s, host.data(), host).xl; if (r && host.exportRows) host.exportRows(r.name, r.aoa); }
+    });
+    root.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const t = e.target;
+      if (!t || !t.matches || t.matches('button,input,select,a') || !t.matches(SEL)) return;
+      e.preventDefault(); t.click();
+    });
+    root.addEventListener('change', e => {
+      const t = e.target; if (!t || !t.matches) return;
+      const s = S();
+      if (t.matches('select[data-advf]')) { const k = t.getAttribute('data-advf'); if (t.value === '*') delete s.f[k]; else s.f[k] = t.value; s.pg = 0; return go(s, 'f'); }
+      if (t.matches('select[data-advsort]')) { s.sort = t.value; s.pg = 0; return go(s, 'sort'); }
+      if (t.matches('select[data-advsize]')) { s.size = +t.value || 0; s.pg = 0; return go(s, 'size'); }
+    });
+    root.addEventListener('input', e => {
+      const t = e.target; if (!t || !t.matches || !t.matches('input[data-advq]')) return;
+      clearTimeout(qt);
+      qt = setTimeout(() => { const s = S(); s.q = t.value; s.pg = 0; FOCUS = t.selectionStart == null ? t.value.length : t.selectionStart; go(s, 'q'); }, 250);
+    });
+  }
+   
+  function render(root, st, data, host) {
+    if (!root) return;
+    if (root.classList) { root.classList.add('osv'); root.classList.add('advm'); }
+    root.innerHTML = build(st, data, host).html;
+    wire(root, host);
+    if (FOCUS != null) { const i = root.querySelector('input[data-advq]'); if (i) { i.focus(); try { i.setSelectionRange(FOCUS, FOCUS); } catch (e) {   } } FOCUS = null; }
+    if (POP && POP.root === root) popDraw(true);
+  }
+
+  const ADV = {
+    VER: '1.0.0', PAGES: PAGES.map(p => Object.assign({}, p)), COLOR: MODC, ICONS: IC, ic, esc: h,
+    parse, fix, scope, filter, total, menu, strip, side, build, render, wire, bucket, byComp,
+    page: (st, data, host) => build(st, data, host).html, table: (st, data, host) => build(st, data, host).xl,
+    popup: (st, data, host, comp) => popHtml(ctx(st, data || {}, host || {}), comp),
+    popOpen, closePop: () => popClose(), popIsOpen: () => !!POP, fL, fD, fAs, inr
+  };
+  root.ADV = ADV;
+  if (typeof module !== 'undefined' && module.exports) module.exports = ADV;
+})(typeof window !== 'undefined' ? window : this);
+</script>
 <script>'NGB-ERP part ui';
  
 (function () {
 'use strict';
-const APP_VER = 'v11.4 · 14-Dec-2026';
+const APP_VER = 'v11.5 · 14-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -4582,6 +4993,14 @@ const OS_OK = typeof OSV !== 'undefined' && !!OSV.render;
 const OS = (o => ({ on: !!(o && o.on), see: false, st: o && o.st && typeof o.st === 'object' ? { page: String(o.st.page || 'dash'), seg: String(o.st.seg || 'ALL'),
   size: [15, 30, 60, 0].indexOf(o.st.size) >= 0 ? o.st.size : 15 } : {}, data: null, raw: '', at: 0, load: false, err: '', seq: 0, ls: 'load', lt: 'Reading Outstanding from Google Sheets…' }))(store.get('ngb_erp_os'));
 const osOn = () => OS_OK && OS.on && OS.see;
+
+
+
+const AD_OK = typeof ADV !== 'undefined' && !!ADV.render;
+const AD = (o => ({ on: !!(o && o.on) && !OS.on, see: false, st: o && o.st && typeof o.st === 'object' ? { page: String(o.st.page || 'dash'), seg: String(o.st.seg || 'ALL'),
+  sort: String(o.st.sort || 'big'), size: [30, 60, 0].indexOf(o.st.size) >= 0 ? o.st.size : 30 } : {}, data: null, raw: '', at: 0, load: false, err: '', seq: 0, ls: 'load',
+  lt: 'Reading Advance from Google Sheets…' }))(store.get('ngb_erp_adv'));
+const adOn = () => AD_OK && AD.on && AD.see && !osOn();
 const GAS = !!(window.google && google.script && google.script.run);
 let RAW = null, MODEL = null, CAN_EDIT = false, TGT_ERR = '', KC = {};
 let PRJ = { on: false, none: {} };   
@@ -4842,8 +5261,8 @@ function renderTop() {
   <div class="hr">${isViewer() ? (USER ? `<div class="v9who${isUser() ? ' usr' : ''}" title="${esc(USER.email)}"><span class="v9av">${esc(initials(USER.name))}</span><span class="v9wt"><b>${esc(USER.name)}</b><small>${isUser() ? 'Sub user · ' : ''}${esc(USER.desig ||
       USER.email)}</small></span>${prjChip()}</div>` : '')
     : `${admSetLink() ? `<a class="v9btn rp" id="setBtn" href="${esc(admSetLink())}" target="_blank" rel="noopener" title="All Company ERP Setting sheet: users, share mails, activity log, user manage">${ic('sliders', 16, 2.2)}<span class="v9bt">Settings</span></a>` :
-        ''}${admPill()}`}<div class="live" id="live" data-s="${osOn() ? OS.ls : LIVE.s}"><i></i><span id="liveT">${esc(osOn() ? OS.lt : LIVE.t)}</span></div><button type="button" class="refresh rp${(osOn() ? OS.load : LOAD[S.co]) ? ' busy' : ''}" id="refresh"${GAS ? '' :
-        ' disabled'} title="${osOn() ? 'Read Outstanding again from Google Sheets' : 'Read ' + esc(coNick(S.co)) + ' again from Google Sheets'}">${ic('refresh', 16, 2.4)}<span class="rft">Refresh</span></button>${bellHtml()}${isViewer() || admOn() ? `<button type="button" class="v9btn rp" id="signOut" title="Sign out of the ERP">${ic('logout', 16,
+        ''}${admPill()}`}<div class="live" id="live" data-s="${osOn() ? OS.ls : adOn() ? AD.ls : LIVE.s}"><i></i><span id="liveT">${esc(osOn() ? OS.lt : adOn() ? AD.lt : LIVE.t)}</span></div><button type="button" class="refresh rp${(osOn() ? OS.load : adOn() ? AD.load : LOAD[S.co]) ? ' busy' : ''}" id="refresh"${GAS ? '' :
+        ' disabled'} title="${osOn() ? 'Read Outstanding again from Google Sheets' : adOn() ? 'Read Advance again from Google Sheets' : 'Read ' + esc(coNick(S.co)) + ' again from Google Sheets'}">${ic('refresh', 16, 2.4)}<span class="rft">Refresh</span></button>${bellHtml()}${isViewer() || admOn() ? `<button type="button" class="v9btn rp" id="signOut" title="Sign out of the ERP">${ic('logout', 16,
         2.2)}<span class="v9bt">Sign out</span></button>${idleHtml()}` : ''}</div>`;
   $('#top').classList.toggle('vw', isViewer());
   $('#top').classList.toggle('aw', admOn());    
@@ -4852,6 +5271,7 @@ function renderTop() {
 function setLive(s, t) {
   LIVE.s = s; LIVE.t = t;
   if (osOn()) { osLive(); return; }   
+  if (adOn()) { adLive(); return; }   
   const el = $('#live'); if (el) { el.dataset.s = s; $('#liveT').textContent = t; admPillFit(); }    
   const b = $('#refresh'); if (b) b.classList.toggle('busy', !!LOAD[S.co]);
   document.querySelectorAll('#top .cot').forEach(c => c.classList.toggle('busy', !!LOAD[c.dataset.co]));
@@ -4859,6 +5279,7 @@ function setLive(s, t) {
 }
 function renderStrip() {    
   if (osOn()) { $('#strip').innerHTML = OSV.strip(osSt(), osData(), OSH); return; }   
+  if (adOn()) { $('#strip').innerHTML = ADV.strip(adSt(), adData(), ADH); return; }   
   if (!MODEL) { $('#strip').innerHTML = `<span>ALL VALUES IN ₹ LACS (L) · EXCLUDING GST</span><span class="dates">${stripDates()}</span><span></span>`; return; }
   const y = +MODEL.fyStart.slice(0, 4);
   $('#strip').innerHTML = `<span>ALL VALUES IN ₹ LACS (L) · EXCLUDING GST</span><span class="dates">${stripDates()}</span><span>FY ${y}-${String(y + 1).slice(2)} · APR–MAR</span>`;
@@ -4910,14 +5331,14 @@ function renderSide() {
   if (RAIL_MQ.matches) { el.className = 'side-in rl' + (el.classList.contains('wide') ? ' wide' : ''); el.innerHTML = railHtml(info); return; }
   el.className = 'side-in';
   const { sub, badge, val } = info;
-  const st = osOn() ? osPhoneStat() : MODEL ? `<div class="sstat" id="sstat" data-s="${LIVE.s}"><div class="sst-h"><i></i>${LIVE.s === 'bad' ? 'Sheets not read' : 'Live from Google Sheets'}</div>
+  const st = osOn() ? osPhoneStat() : adOn() ? adPhoneStat() : MODEL ? `<div class="sstat" id="sstat" data-s="${LIVE.s}"><div class="sst-h"><i></i>${LIVE.s === 'bad' ? 'Sheets not read' : 'Live from Google Sheets'}</div>
     <div class="sst-r"><span>Sale</span><b>${fD(MODEL.lastSale)}</b></div><div class="sst-r"><span>DN</span><b>${fD(MODEL.lastDn)}</b></div><div class="sst-r"><span>Unbilled</span><b>${fD(MODEL.asOnIso)}</b></div>
     <div class="sst-f">${LIVE.at ? 'Read at ' + fTime(LIVE.at) + ' · ' : ''}auto-refresh every 15 min</div>${TGT_ERR ? `<div class="sst-w">Targets not loaded: ${esc(TGT_ERR)}</div>` : ''}</div>` : '';
-  const modSw = `<div class="side-sec"><span class="sdot"></span>MODULE</div><div class="modsw" role="group" aria-label="Module">${['SALE', 'DN', 'UNB'].map(k => { const mm = MOD[k]; return `<button type="button" class="smod rp${S.mod === k && !osOn() ? ' on' :
-      ''}" data-mod="${k}" aria-pressed="${S.mod === k && !osOn()}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}"><span class="mi">${ic(mm.ic, 18)}</span><span class="mt"><span class="ml">${mm.name.toUpperCase()}</span><span class="mv">${val[k] || '…'}</span></span></button>`; }).join(
-      '')}${osModSw()}</div><span class="msep" aria-hidden="true"></span><div class="side-div" style="margin:14px 8px 16px"></div>`;
-  el.innerHTML = `${modSw}<div class="side-sec"><span class="sdot"></span>${osOn() ? 'OUTSTANDING' : m.name.toUpperCase()} MENU</div>
-  <nav class="nav" aria-label="Pages">${osOn() ? osNavItems() : PAGES.filter(p => !p.mods || p.mods.indexOf(S.mod) >= 0).map(p => {
+  const modSw = `<div class="side-sec"><span class="sdot"></span>MODULE</div><div class="modsw" role="group" aria-label="Module">${['SALE', 'DN', 'UNB'].map(k => { const mm = MOD[k]; return `<button type="button" class="smod rp${S.mod === k && !osOn() && !adOn() ? ' on' :
+      ''}" data-mod="${k}" aria-pressed="${S.mod === k && !osOn() && !adOn()}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}"><span class="mi">${ic(mm.ic, 18)}</span><span class="mt"><span class="ml">${mm.name.toUpperCase()}</span><span class="mv">${val[k] || '…'}</span></span></button>`; }).join(
+      '')}${osModSw()}${adModSw()}</div><span class="msep" aria-hidden="true"></span><div class="side-div" style="margin:14px 8px 16px"></div>`;
+  el.innerHTML = `${modSw}<div class="side-sec"><span class="sdot"></span>${osOn() ? 'OUTSTANDING' : adOn() ? 'ADVANCE' : m.name.toUpperCase()} MENU</div>
+  <nav class="nav" aria-label="Pages">${osOn() ? osNavItems() : adOn() ? adNavItems() : PAGES.filter(p => !p.mods || p.mods.indexOf(S.mod) >= 0).map(p => {
     const dash = p.k === 'dash', dis = p.k === 'target' && S.mod === 'UNB';
     return `<button type="button" class="nv rp${S.page === p.k ? ' on' : ''}${dash ? ' main-item' : ''}${dis ? ' dis' : ''}" data-page="${p.k}"${dis ? ' aria-disabled="true" title="Targets are for Sale and DN"' : ''}${S.page === p.k ? ' aria-current="page"' : ''} style="--ic:${dash ? m.cl : p.icc}">
       <span class="nic">${ic(dash ? m.ic : p.ic, 18)}</span><span class="nt"><b>${dash ? m.name + ' Dashboard' : p.name}</b><span class="nrow"><small>${esc(sub[p.k])}</small>${badge[p.k] || ''}</span></span></button>${dash ? '<div class="side-div" style="margin:4px 8px 8px"></div>' : ''}`; }).join(
@@ -4937,18 +5358,19 @@ function railHtml(info) {
       coNick(c.key))}</small></span></button>`; }).join('');
    
   const mods = ['SALE', 'DN', 'UNB'];
-  const modChips = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn(); return `<button type="button" class="rl-chip${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="mi">${ic(mm.ic, 13, 2.4)}</span>${mm.name}</button>`; }).join('');
-  const modRows = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn(); return `<button type="button" class="rl-it rmod${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="rl-ii">${ic(mm.ic, 18)}</span><span class="rl-tx"><b class="cap">${mm.name.toUpperCase()}</b><small>${vOf(k)}</small></span></button>`; }).join('');
+  const modChips = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn() && !adOn(); return `<button type="button" class="rl-chip${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="mi">${ic(mm.ic, 13, 2.4)}</span>${mm.name}</button>`; }).join('');
+  const modRows = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn() && !adOn(); return `<button type="button" class="rl-it rmod${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="rl-ii">${ic(mm.ic, 18)}</span><span class="rl-tx"><b class="cap">${mm.name.toUpperCase()}</b><small>${vOf(k)}</small></span></button>`; }).join('');
    
   const pages = PAGES.filter(p => !p.mods || p.mods.indexOf(S.mod) >= 0).map(p => {
     const dash = p.k === 'dash', dis = p.k === 'target' && S.mod === 'UNB', name = dash ? m.name + ' Dashboard' : p.name, on = S.page === p.k;
     return `<button type="button" class="rl-it${on ? ' on' : ''}${dis ? ' dis' : ''}" data-page="${p.k}" title="${esc(dis ? 'Targets are for Sale and DN' : name)}"${dis ? ' aria-disabled="true"' : ''}${on ? ' aria-current="page"' : ''} style="--ic:${dash ? m.cl : p.icc}"><span class="rl-ii">${ic(dash ? m.ic : p.ic, 18)}</span><span class="rl-tx"><b>${esc(name)}</b><span class="rl-row"><small>${esc(info.sub[p.k])}</small>${info.badge[p.k] || ''}</span></span></button>`;
   }).join('');
-  const live = osOn() ? osRailLive() : `<div class="rl-it rl-live" id="sstat" data-s="${LIVE.s}"${TGT_ERR ? ` title="Targets not loaded: ${esc(TGT_ERR)}"` : ''}><span class="rl-ii"><i></i></span><span class="rl-tx"><b><span class="lv-ok">Live from Google Sheets</span><span class="lv-load">Reading Google Sheets…</span><span class="lv-bad">Sheets not read</span></b><small${TGT_ERR ? ' class="warn"' : ''}>${TGT_ERR ? 'Targets not loaded: ' + esc(TGT_ERR)
+  const live = osOn() ? osRailLive() : adOn() ? adRailLive() : `<div class="rl-it rl-live" id="sstat" data-s="${LIVE.s}"${TGT_ERR ? ` title="Targets not loaded: ${esc(TGT_ERR)}"` : ''}><span class="rl-ii"><i></i></span><span class="rl-tx"><b><span class="lv-ok">Live from Google Sheets</span><span class="lv-load">Reading Google Sheets…</span><span class="lv-bad">Sheets not read</span></b><small${TGT_ERR ? ' class="warn"' : ''}>${TGT_ERR ? 'Targets not loaded: ' + esc(TGT_ERR)
       : LIVE.at ? 'Read at ' + fTime(LIVE.at) + ' · every 15 min' : 'auto-refresh every 15 min'}</small></span></div>`;
   return sec('co', ic('building', 20), 'Company', 'COMPANY', `${esc(co.short || S.co)} · ${esc(coNick(S.co))}`, coChips, coRows, '')
-    + sec('mod', ic('layers', 20), 'Module', 'MODULE', osOn() ? osModSmall() : `${m.name} · ${vOf(S.mod)}`, modChips + osModChip(), modRows + osModRow(), '')
+    + sec('mod', ic('layers', 20), 'Module', 'MODULE', osOn() ? osModSmall() : adOn() ? adModSmall() : `${m.name} · ${vOf(S.mod)}`, '', modRows + osModRow() + adModRow(), 'mlist')   
     + (osOn() ? sec('menu', ic('list', 20), 'Menu', 'OUTSTANDING MENU', esc(osPage().name), '', osRailItems(), 'menu')   
+      : adOn() ? sec('menu', ic('list', 20), 'Menu', 'ADVANCE MENU', esc(adPage().name), '', adRailItems(), 'menu')   
       : sec('menu', ic('list', 20), 'Menu', m.name.toUpperCase() + ' MENU', esc(pageOf(S.mod, S.page) === 'dash' ? m.name + ' Dashboard' : CRUMB[pageOf(S.mod, S.page)]), '', pages, 'menu'))
     + `<div class="rl-sp"></div><div class="rl-foot">${live}<button type="button" class="rl-it" id="verBtn" title="Version history"><span class="rl-ii">${ic('history', 17)}</span><span class="rl-tx"><b>Version history</b><small>${esc(APP_VER)}</small></span></button></div>`;
 }
@@ -6473,6 +6895,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.5', '14-Dec-2026', 'Advance: a new module ADVANCE after Outstanding, with Advance Dashboard and Customer List: the money customers paid before the bill, as per Tally (the advance sheet the NGB Target ERP reads). Click a company for its popup: each customer with the advance, the oldest date and the age. The admin and SEE ALL sub admins see every customer, PSU and Retail; others only when they are in Mail Settings › Who can see Advance (emails), their own companies.'],
     ['v11.4', '14-Dec-2026', 'Users › CAN SEE has a new choice, All Company ERP (particular Company/Project) with CRM Target ERP: that person sees the All Company ERP for only their own projects (NGB Target ERP › CRM Mapping) in the companies of their row, and My CRM Target opens their CRM page (Back to All Company ERP returns). Sub Admins › SEE ALL = Yes: that sub admin sees every company, the Outstanding pages and the Target dashboard of all companies, as the main admin; what they may change stays as their row says.'],
     ['v11.3', '11-Dec-2026', 'Outstanding: click a company or a product name on any Outstanding page (Dashboard, Party-wise Report, Ageing Report, Bill Register) to open its popup, as on the Sale page: how much is still due, its split by product (a company) or by company (a product), the parties, the ages and the oldest unpaid bills. In the popup, a product or a company opens its own popup (Back returns), a party or an age opens those bills in the Bill Register, and Filter page to … shows only that company or product on the page. Escape or × closes it.'],
     ['v11.2', '11-Dec-2026', 'Users › CAN SEE has two choices for the All Company ERP: All Company ERP with Target ERP (the All Company ERP, its monthly target and the Open Target dashboard button, as before) and All Company ERP without Target ERP (the same All Company ERP and monthly target, but no Open Target dashboard button). Every All Company ERP cell becomes All Company ERP with Target ERP by itself the first time the admin opens the ERP, so nobody loses the button. Mail Settings › Users can open Target dashboard = No still turns the button off for everyone.'],
@@ -6877,6 +7300,7 @@ function osSeeSet(d) {
 }
 function osOpen() {
   if (!OS_OK || !OS.see) return;
+  if (AD.on) { AD.on = false; adSave(); if (AD_OK) ADV.closePop(); }   
   if (!OS.on) { OS.on = true; osSt().page = 'dash'; }
   osSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
   try { window.scrollTo(0, 0); } catch (e) {   }
@@ -7012,12 +7436,264 @@ function osFilters() {
   return o.join(', ');
 }
 
+
+
+
+
+
+
+
+
+const AD_AGE = ['Up to 30 days', '31-90 days', 'Over 90 days'];
+function adSave() { store.set('ngb_erp_adv', { on: !!AD.on, st: { page: AD.st.page, seg: AD.st.seg, sort: AD.st.sort, size: AD.st.size } }); }
+ 
+function adSt() { const st = ADV.fix(AD.st); st.co = S.co; AD.st = st; return st; }
+function adData() { const d = AD.data || { rows: [], cos: {} }; return { rows: d.rows, cos: d.cos, co: S.co }; }
+const ADH = {
+  get today() { return todayIso(); },
+  get canExport() { return !!PERM.export; },
+  get scopeText() { return AD.data && AD.data.prj ? 'Only the customers of your own projects (NGB Target ERP › CRM Mapping)' : ''; },
+  coName: k => coName(k),
+  coShort: k => coOf(k).short || k,
+  state: () => adSt(),
+  data: () => adData(),
+  onState: (st, why) => {
+    AD.st = st; adSave();
+    if (why === 'nav') { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); } }
+    render(why !== 'nav');
+  },
+  exportRows: (name, aoa) => adExport(name, aoa)
+};
+function adRender(quiet) {
+  document.body.dataset.mod = 'ADV';
+  PEND.clear(); clearHover();
+  adLive();
+  renderTop(); renderStrip(); renderSide();
+  if (!RAIL_MQ.matches) {   
+    const sd = $('#side'), on = sd && sd.querySelector('.modsw .on');
+    if (on && !sd.scrollLeft) { const r = on.getBoundingClientRect(), s = sd.getBoundingClientRect(); if (r.right > s.right) sd.scrollLeft = r.left - s.left - 10; }
+  }
+  const main = $('#main');
+  main.classList.remove('anim');
+  if (!AD.data) {
+    if (AD.err && !AD.load) main.innerHTML = bootMsg('Could not load Advance', AD.err, false, `<button type="button" class="btn pri rp" id="adRetry">${ic('refresh', 16, 2.4)}Try again</button><button type="button" class="btn ghost rp" data-mod="${S.mod}" style="margin-left:8px">${ic('chevL', 16,
+      2.4)}Back to ${esc(MOD[S.mod].name)}</button>`);
+    else { main.innerHTML = adSkel(); if (!AD.load) adLoad(); }
+    return;
+  }
+  let root = $('#advRoot');
+  if (!root || !main.contains(root)) { main.innerHTML = '<div id="advRoot" class="osv advm"></div>'; root = $('#advRoot'); }
+  ADV.render(root, adSt(), adData(), ADH);
+  if (!quiet) { void main.offsetWidth; main.classList.add('anim'); }
+}
+
+
+function adLoad(quiet) {
+  if (!GAS || !AD_OK || AD.load) return;
+  const seq = ++AD.seq, who = AUTH.t + '|' + ADM.t, gone = () => AD.seq !== seq;
+  AD.load = true; AD.err = '';
+  adLive();
+  const dog = setTimeout(() => {
+    if (gone() || !AD.load) return;
+    AD.load = false; AD.seq++;
+    adFail('Google did not answer in ' + LOAD_LIMIT / 1000 + ' seconds: the internet is slow or stopped, or Google is busy. Press Try again.', quiet);
+  }, LOAD_LIMIT);
+  gsr()
+    .withSuccessHandler(json => {
+      clearTimeout(dog); if (gone()) return;
+      AD.load = false;
+      if (who !== AUTH.t + '|' + ADM.t) return;
+      let d = null;
+      try { d = typeof json === 'string' ? JSON.parse(json) : json; } catch (e) { d = null; }
+      if (!d) { adFail('The Advance data came back damaged. Press Refresh to try again.', quiet); return; }
+      if (d.needLogin) { adLive(); if (!LOAD[S.co]) loadGas(); return; }   
+      if (d.err === 'see') { const was = adOn(); adSeeSet({ advSee: false }); if (was) adToErp(); return; }
+      if (d.err || !d.ok) { adFail('Advance could not be read (' + esc(d.err || 'no data') + ').', quiet); return; }
+      const raw = JSON.stringify([d.cols, d.rows, d.cos, !!d.prj]), same = !!AD.data && AD.raw === raw;
+      if (!same) AD.data = { rows: ADV.parse(d.cols || [], d.rows || []), cos: d.cos && typeof d.cos === 'object' ? d.cos : {}, prj: !!d.prj };
+      AD.raw = raw; AD.at = Date.now(); AD.err = '';
+      if (!adOn()) return;
+      if (same && quiet) { adLive(); renderStrip(); renderSide(); return; }
+      render(!!quiet);
+    })
+    .withFailureHandler(err => {
+      clearTimeout(dog); if (gone()) return;
+      AD.load = false;
+      if (who !== AUTH.t + '|' + ADM.t) return;
+      adFail('Google could not read the advance sheet: ' + esc(err && err.message ? err.message : err) + '. Press Try again.', quiet);
+    })
+    .getAdvance(AUTH.t);
+}
+function adFail(msg, quiet) {
+  AD.err = msg;
+  if (!adOn()) return;
+  if (!AD.data) { render(); return; }
+  adLive(); renderSide();
+  if (!quiet) toast(msg, 'err', 0);
+}
+ 
+function adLive() {
+  const L = AD.load ? ['load', 'Reading Advance from Google Sheets…'] : AD.err && !AD.data ? ['bad', 'Could not read Advance']
+    : AD.err ? ['warn', 'Last read ' + fTime(AD.at) + ' · refresh failed'] : AD.at ? ['ok', 'Live · Google Sheets · ' + fTime(AD.at)] : ['load', 'Reading Advance from Google Sheets…'];
+  AD.ls = L[0]; AD.lt = L[1];
+  if (!adOn()) return;
+  const el = $('#live'); if (el) { el.dataset.s = AD.ls; $('#liveT').textContent = AD.lt; admPillFit(); }
+  const b = $('#refresh'); if (b) b.classList.toggle('busy', !!AD.load);
+  const ss = $('#sstat'); if (ss) ss.dataset.s = AD.ls;
+}
+ 
+function adSeeSet(d) {
+  const was = adOn();
+  AD.see = AD_OK && !!(d && d.advSee);
+  if (AD.see) return;
+  if (AD_OK) ADV.closePop();
+  AD.data = null; AD.raw = ''; AD.at = 0; AD.err = ''; AD.load = false; AD.seq++;
+  if (AD.on) { AD.on = false; adSave(); }
+  if (was) toast('Advance is not part of your sign-in any more. Please ask the admin if you need it.', 'info', 9000);
+}
+function adOpen() {
+  if (!AD_OK || !AD.see) return;
+  if (OS.on) { OS.on = false; osSave(); if (OS_OK && OSV.closePop) OSV.closePop(); }   
+  if (!AD.on) AD.on = true;
+  adSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
+  try { window.scrollTo(0, 0); } catch (e) {   }
+  render();
+  if (AD.data && !AD.load && Date.now() - AD.at > 15 * 60 * 1000) adLoad(true);
+}
+function adNav(k) {
+  if (!adOn()) return;
+  const st = adSt(); st.page = k; st.pg = 0; adSave();
+  try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+  render();
+}
+ 
+function adClose(k) {
+  AD.on = false; adSave();
+  if (k && MOD[k] && S.mod !== k) { S.mod = k; S.comp = 'ALL'; S.prod = 'ALL'; S.q = ''; S.pg = 1; S.sort = 'def'; MARK = null; }
+  if (S.mod === 'UNB' && S.page === 'target') S.page = 'dash';
+  if (S.mod !== 'DN' && S.page === 'dnbill') S.page = 'dash';
+  S.modal = null; S.mstack = [];
+  adToErp();
+}
+function adToErp() {
+  if (AD_OK) ADV.closePop();
+  document.body.dataset.mod = S.mod;
+  try { window.scrollTo(0, 0); } catch (e) {   }
+  if (MODEL) { render(); return; }
+  if (CACHE[S.co]) { useCo(S.co); return; }
+  renderShell(loadingMsg());
+  if (!LOAD[S.co]) loadGas();
+}
+
+
+function adCo(k) {
+  const st = adSt(); st.seg = 'ALL'; st.f = {}; st.q = ''; st.pg = 0;
+  adSave();
+  if (CACHE[k]) useCoData(k);
+  else { RAW = null; MODEL = null; CAN_EDIT = false; TGT_ERR = ''; LIVE.at = 0; KC = {}; }
+  try { window.scrollTo(0, 0); } catch (e) {   }
+  render();
+}
+ 
+function adClick(t) {
+  const d = t.dataset;
+  if (d.mod === 'ADV') { adOpen(); return true; }
+  if (d.adnav) { adNav(d.adnav); return true; }
+  if (t.id === 'adRetry') { adLoad(); render(); return true; }
+  if (!adOn()) return false;
+  if (t.id === 'refresh' || t.id === 'retryBtn') { if (GAS) adLoad(); return true; }
+  if (d.mod === 'OS') { AD.on = false; adSave(); ADV.closePop(); return false; }   
+  if (d.mod) { adClose(d.mod); return true; }
+  return false;
+}
+function adExport(name, aoa) {
+  if (!PERM.export) return;
+  if (typeof XLSX === 'undefined') { toast('The Excel tool did not load. Check the internet connection and reload the page.', 'err', 0); return; }
+  const rows = Array.isArray(aoa) ? aoa : [], filename = (String(name || 'Advance').replace(/[\\/:*?"<>|]+/g, '-').trim().slice(0, 120) || 'Advance') + '.xlsx';
+  const n = Math.max(0, rows.filter(r => r && r.length > 1).length - 1);
+  try {
+    const wb = XLSX.utils.book_new(), ws = XLSX.utils.aoa_to_sheet(rows), w = [];
+    rows.forEach(r => { if (r && r.length > 1) r.forEach((v, i) => { const x = Math.min(48, String(v == null ? '' : v).length + 2); if (!(w[i] >= x)) w[i] = x; }); });
+    ws['!cols'] = w.map(x => ({ wch: Math.max(9, x || 9) }));
+    XLSX.utils.book_append_sheet(wb, ws, 'Advance');
+    XLSX.writeFile(wb, filename);
+    v9Exp(wb, filename, n);
+    toast('Downloaded <b>' + esc(filename) + '</b> (' + fN(n) + ' rows).', 'ok', 9000);
+  } catch (e) { toast('Download failed: ' + esc(e.message), 'err', 0); }
+}
+
+const adVal = () => (AD.data ? ADV.fL(ADV.total(adData(), S.co).total) : '<span class="rl-skv" title="Not read yet"></span>');
+const adModSmall = () => 'Advance · ' + adVal();
+function adModChip() {
+  if (!AD_OK || !AD.see) return '';
+  const c = ADV.COLOR, on = adOn() && !osOn();
+  return `<button type="button" class="rl-chip${on ? ' on' : ''}" data-mod="ADV" aria-pressed="${on}" style="--c:${c.c};--c2:${c.c2};--cl:${c.cl}" title="Advance"><span class="mi">${ADV.ic('coins', 13, 2.4)}</span>Advance</button>`;
+}
+function adModRow() {
+  if (!AD_OK || !AD.see) return '';
+  const c = ADV.COLOR, on = adOn() && !osOn();
+  return `<button type="button" class="rl-it rmod${on ? ' on' : ''}" data-mod="ADV" aria-pressed="${on}" style="--c:${c.c};--c2:${c.c2};--cl:${c.cl}" title="Advance"><span class="rl-ii">${ADV.ic('coins', 18)}</span><span class="rl-tx"><b class="cap">ADVANCE</b><small>${adVal()}</small></span></button>`;
+}
+function adModSw() {
+  if (!AD_OK || !AD.see) return '';
+  const c = ADV.COLOR, on = adOn() && !osOn();
+  return `<button type="button" class="smod rp${on ? ' on' : ''}" data-mod="ADV" aria-pressed="${on}" style="--c:${c.c};--c2:${c.c2};--cl:${c.cl}"><span class="mi">${ADV.ic('coins', 18)}</span><span class="mt"><span class="ml">ADVANCE</span><span class="mv">${AD.data ? ADV.fL(ADV.total(adData(), S.co).total) : '…'}</span></span></button>`;
+}
+function adItems() {
+  const got = !!AD.data;
+  return ADV.menu(adSt(), adData(), ADH).map(p => Object.assign(p, { sub: got ? p.sub : 'Loading…', badge: got && p.n != null ? `<span class="nb">${fN(p.n)}</span>` : '' }));
+}
+function adRailItems() {
+  return adItems().map(p => `<button type="button" class="rl-it${p.on ? ' on' : ''}" data-adnav="${p.k}" title="${esc(p.name)}"${p.on ? ' aria-current="page"' : ''} style="--ic:${p.icc}"><span class="rl-ii">${ADV.ic(p.ic, 18)}</span><span class="rl-tx"><b>${esc(p.name)}</b><span class="rl-row"><small>${esc(p.sub)}</small>${p.badge}</span></span></button>`).join('');
+}
+function adNavItems() {
+  return adItems().map(p => {
+    const dash = p.k === 'dash';
+    return `<button type="button" class="nv rp${p.on ? ' on' : ''}${dash ? ' main-item' : ''}" data-adnav="${p.k}"${p.on ? ' aria-current="page"' : ''} style="--ic:${p.icc}">
+      <span class="nic">${ADV.ic(p.ic, 18)}</span><span class="nt"><b>${esc(p.name)}</b><span class="nrow"><small>${esc(p.sub)}</small>${p.badge}</span></span></button>${dash ? '<div class="side-div" style="margin:4px 8px 8px"></div>' : ''}`;
+  }).join('');
+}
+const adPage = () => ADV.PAGES.find(p => p.k === adSt().page) || ADV.PAGES[0];
+const adRailLive = () => `<div class="rl-it rl-live" id="sstat" data-s="${AD.ls}"><span class="rl-ii"><i></i></span><span class="rl-tx"><b><span class="lv-ok">Live from Google Sheets</span><span class="lv-load">Reading Google Sheets…</span><span class="lv-bad">Sheet not read</span></b><small>${AD.at ? 'Read at ' + fTime(AD.at) + ' · every 15 min' : 'auto-refresh every 15 min'}</small></span></div>`;
+function adPhoneStat() {
+  const sd = AD.data ? ADV.side(adData(), S.co) : null;
+  return `<div class="sstat" id="sstat" data-s="${AD.ls}"><div class="sst-h"><i></i>${AD.ls === 'bad' ? 'Sheet not read' : 'Live from Google Sheets'}</div>
+    <div class="sst-r"><span>Advance updated</span><b>${sd && sd.asOf ? esc(ADV.fAs(sd.asOf)) : '–'}</b></div>
+    <div class="sst-f">${AD.at ? 'Read at ' + fTime(AD.at) + ' · ' : ''}auto-refresh every 15 min</div></div>`;
+}
+function adSkel() {
+  const P = adPage(), b = (w, h, x) => `<span class="sk" style="width:${w};height:${h}px${x ? ';' + x : ''}"></span>`;
+  const crumb = `<div class="crumb"><span class="cd"></span><span class="cco">${esc(coOf(S.co).short || S.co)}</span><span class="sep">${ic('chevR', 14, 2.4)}</span>ADVANCE<span class="sep">${ic('chevR', 14,
+      2.4)}</span><span class="pg">${esc(P.crumb)}</span></div>`;
+  const head = `<div class="skh"><div>${crumb}<h1>${esc(P.name)}</h1>${b('380px', 12, 'margin-top:10px')}</div><div class="ph-r">${b('96px', 38, 'border-radius:10px')}</div></div>`;
+  const seg = () => `<div class="seg"><div class="skr">${b('30px', 30, 'border-radius:9px;flex:none')}${b('42%', 11)}</div>${b('62%', 26, 'margin-top:16px')}${b('48%', 11, 'margin-top:10px')}${b('100%', 6,
+      'margin-top:16px;border-radius:6px')}</div>`;
+  const kp = i => `<div class="kp"><div class="skr" style="justify-content:space-between">${b('38%', 10)}${b('30px', 30, 'border-radius:9px;flex:none')}</div>${b(i % 2 ? '44%' : '52%', 22, 'margin-top:8px')}${b('40%', 10,
+      'margin-top:9px')}</div>`;
+  const hs = [46, 58, 52, 70, 64, 82, 76, 60];
+  return `<div class="skp" aria-busy="true" aria-label="Loading ${esc(P.name)}">${head}<div class="segs">${seg()}${seg()}${seg()}</div><div class="kpis">${[0, 1, 2].map(kp).join('')}</div>
+<div class="grid"><div class="card c8">${b('190px', 14)}${b('120px', 10, 'margin-top:8px')}<div class="sk-bars">${hs.map(h => `<span class="sk" style="height:${h}%"></span>`).join('')}</div></div>
+<div class="card c4">${b('150px', 14)}${b('100px', 10, 'margin-top:8px')}<span class="sk sk-ring"></span>${b('80%', 10, 'margin:0 auto')}</div></div></div>`;
+}
+
+const adPg = () => 'Advance › ' + (adPage().k === 'dash' ? 'Dashboard' : adPage().name);
+function adFk() { const st = adSt(), f = st.f; return [st.seg, f.comp, f.party, f.age].map(v => (v == null ? '*' : v)).join('|'); }
+function adFilters() {
+  const st = adSt(), f = st.f, o = [];
+  if (st.seg && st.seg !== 'ALL') o.push('Segment = ' + (st.seg === 'RETAIL' ? 'Retail' : st.seg));
+  if (f.comp != null) o.push('Company = ' + f.comp);
+  if (f.party != null) o.push('Customer = ' + f.party);
+  if (f.age != null && f.age !== '') o.push('Age = ' + (AD_AGE[+f.age] || f.age));
+  return o.join(', ');
+}
+
 function renderShell(msg) {
   renderTop(); renderStrip(); renderSide();
   if (msg) $('#main').innerHTML = msg;
 }
 function render(quiet) {
   if (osOn()) { osRender(quiet); return; }   
+  if (adOn()) { adRender(quiet); return; }   
   if (!MODEL) { document.body.dataset.mod = S.mod; renderShell(LOAD[S.co] ? loadingMsg() : ''); return; }    
   document.body.dataset.mod = S.mod;
   if (S.mod === 'UNB' && S.page === 'target') S.page = 'dash';
@@ -7081,7 +7757,7 @@ function loadGas(auto, only, pre) {
       if (!err) { if (d.prj && d.prj.on) { PRJ.on = true; PRJ.none[co] = !!d.prj.none; } else PRJ = { on: false, none: {} }; }   
       if (!err) { ROLE = d.role === 'viewer' || d.role === 'user' ? d.role : 'admin'; USER = d.user || null;
         PERM = Object.assign({ export: ROLE === 'admin', drive: ROLE === 'admin' }, d.perm || {}); if (ROLE !== 'admin') { PERM.drive = false; idleStart(); } else { if (d.admIdle) ADM.idleMin = d.admIdle; admSubSet(ADM.t ? d.sub : null); if (ADM.t) idleStart(); } if (ROLE === 'user') PERM.export = false;
-        if (Array.isArray(d.notes) && !NOTE.got) { NOTE.got = true; NOTES = d.notes; setTimeout(notePop, 900); } v9Live(d); osSeeSet(d); }
+        if (Array.isArray(d.notes) && !NOTE.got) { NOTE.got = true; NOTES = d.notes; setTimeout(notePop, 900); } v9Live(d); osSeeSet(d); adSeeSet(d); }
       if (!err && ask.indexOf('rmk') >= 0 && (!Array.isArray(d.parts) || d.parts.indexOf('rmk') < 0)) {    
         d.rmkOld = true; d.remarks = {}; if (Array.isArray(d.parts)) d.parts = d.parts.concat('rmk');
       }
@@ -7150,6 +7826,7 @@ function setCo(k) {
   Object.assign(S, { co: k, seg: 'ALL', month: 'ALL', comp: 'ALL', prod: 'ALL', unit: 'ALL', q: '', pg: 1, sort: 'def', tm: null, modal: null, mstack: [] });
   MARK = null; saveUi(); rmkClose();
   if (osOn()) { osCo(k); return; }   
+  if (adOn()) { adCo(k); return; }   
   if (CACHE[k]) { useCo(k); if (Date.now() - CACHE[k].at > 15 * 60 * 1000) loadGas(true); return; }
   RAW = null; MODEL = null; CAN_EDIT = false; TGT_ERR = ''; LIVE.at = 0; KC = {};
   document.body.dataset.mod = S.mod;
@@ -7158,7 +7835,7 @@ function setCo(k) {
   loadGas();
 }
 function fail(msg) {
-  if (osOn()) { LIVE.s = 'bad'; LIVE.t = MODEL ? 'Last read ' + fTime(LIVE.at) + ' · refresh failed' : 'Could not read the sheets'; return; }   
+  if (osOn() || adOn()) { LIVE.s = 'bad'; LIVE.t = MODEL ? 'Last read ' + fTime(LIVE.at) + ' · refresh failed' : 'Could not read the sheets'; return; }   
   setLive('bad', MODEL ? 'Last read ' + fTime(LIVE.at) + ' · refresh failed' : 'Could not read the sheets');
   if (!MODEL || hardMissing().length) renderShell(bootMsg('Could not load the ' + esc(coNick(S.co)) + ' data', msg, true,
     S.co !== 'NGB' ? `<button type="button" class="btn ghost rp" data-co="NGB" style="margin-left:8px">${ic('chevL', 16, 2.4)}Back to N.G. Brothers</button>` : ''));
@@ -7191,6 +7868,7 @@ document.addEventListener('click', e => {
   if (ce && ce._spec && ce._spec.click) { const r = ce.getBoundingClientRect(), i = ce._spec.hit(e.clientX - r.left, e.clientY - r.top); if (i >= 0) { ce._spec.click(i); return; } }
   const t = tg.closest('button,[data-act],[data-seg],[data-tm],[data-pg]');
   if (!t || t.disabled) return;
+  if (adClick(t)) return;   
   if (osClick(t)) return;   
   if (t.classList.contains('tclose')) { $('#toast').hidden = true; return; }
   if (t.id === 'bellBtn') { if (NOTE.open && NOTE.pin) noteClose(); else noteOpen(true); return; }
@@ -7269,6 +7947,7 @@ let rT;
 window.addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(redrawAll, 160); });
 setInterval(() => {
   if (GAS && !document.hidden && osOn() && !document.body.classList.contains('v9auth-on')) { osLoad(true); return; }   
+  if (GAS && !document.hidden && adOn() && !document.body.classList.contains('v9auth-on')) { adLoad(true); return; }   
   if (GAS && !document.hidden && !LOAD[S.co] && !MARKING && !MARK && !document.body.classList.contains('v9auth-on')) loadGas(true);
 }, 15 * 60 * 1000);
 
@@ -7428,6 +8107,7 @@ function v9Clear() {
   Object.keys(CACHE).forEach(k => { delete CACHE[k]; });
   RAW = null; MODEL = null; PRJ = { on: false, none: {} };   
   OS.data = null; OS.raw = ''; OS.at = 0; OS.load = false; OS.err = ''; OS.see = false; OS.seq++;   
+  AD.data = null; AD.raw = ''; AD.at = 0; AD.load = false; AD.err = ''; AD.see = false; AD.seq++; if (AD_OK) ADV.closePop();   
   if (OS_OK && OSV.closePop) OSV.closePop();   
   document.body.classList.add('v9wait');
   const m = $('#main'); if (m) m.innerHTML = '';
@@ -7439,7 +8119,7 @@ function v9SignOut(why) {
   const tok = AUTH.t, now = Date.now();
   if (LOGQ.v) { LOGQ.q.push({ k: 'd', ref: LOGQ.v.id, ms: now - LOGQ.v.t, t: now }); LOGQ.v = null; }
   const evs = v9Take();
-  const where = { co: S.co, pg: MODEL || osOn() ? v9Pg() : '' };
+  const where = { co: S.co, pg: MODEL || osOn() || adOn() ? v9Pg() : '' };
   if (tok) google.script.run.withFailureHandler(() => {}).signOut(tok, why, where, evs);
   v9Clear();
   if (v10Mode() === 'pw') { v10Back(why === 'idle' ? { out: true } : { flash: 'You are signed out.', kind: 'info' }); return; }
@@ -7463,6 +8143,7 @@ function v9In(tok) {
  
 function v9Pg() {
   if (osOn()) return osPg();   
+  if (adOn()) return adPg();   
   const m = (MOD[S.mod] || {}).name || S.mod;
   if (S.page === 'reg') return m + ' › Register › ' + ({ SALE: 'Sale invoices', DN: 'Delivery notes', UNB: 'Unbilled DN' }[S.mod] || '');
   if (S.page === 'dnbill') { const t = DB_TABS.find(x => x[0] === DBS.st); return m + ' › DN-Bill Report' + (t && t[0] !== 'ALL' ? ' › ' + t[1] : ''); }
@@ -7470,6 +8151,7 @@ function v9Pg() {
 }
 function v9Filters() {
   if (osOn()) return osFilters();   
+  if (adOn()) return adFilters();   
   const f = [];
   if (S.seg !== 'ALL') f.push('Segment = ' + segUp(S.seg));
   if (S.month !== 'ALL') f.push('Month = ' + monthLabel(S.month));
@@ -7481,8 +8163,8 @@ function v9Filters() {
  
 const v9LogOn = () => ROLE === 'admin' ? !!(ADM.t && ADM.sub) : !!AUTH.t;
 function v9Track() {
-  if (!v9LogOn() || (!MODEL && !osOn())) return;
-  const pg = v9Pg(), key = S.co + '|' + pg, fk = osOn() ? osFk() : [S.seg, S.month, S.comp, S.prod, S.unit].join('|');
+  if (!v9LogOn() || (!MODEL && !osOn() && !adOn())) return;
+  const pg = v9Pg(), key = S.co + '|' + pg, fk = osOn() ? osFk() : adOn() ? adFk() : [S.seg, S.month, S.comp, S.prod, S.unit].join('|');
   if (key !== LOGQ.key) {
     const was = LOGQ.key ? LOGQ.key.split('|')[0] : '';
     v9View(was && was !== S.co ? 'Changed company ' + was + ' → ' + S.co : 'Opened page', S.co, pg);
