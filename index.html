@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.8 (16-Dec-2026) of the Index (HTML file) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.9 (17-Dec-2026) of the Index (HTML file) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.8 · 16-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.9 · 17-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 352 lines, longest 208 (line 281) · tv 1297 lines, longest 12127 (line 247) · os 1128 lines, longest 5077 (line 19) · adv 419 lines, longest 2941 (line 18) · ui 4629 lines, longest 854 (line 2311)';    
+  var BUILT = 'engine 352 lines, longest 208 (line 281) · tv 1317 lines, longest 12127 (line 247) · os 1128 lines, longest 5077 (line 19) · adv 419 lines, longest 2941 (line 18) · ui 4643 lines, longest 854 (line 2312)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1839,7 +1839,7 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.8 · 16-Dec-2026</p>
+<p class="bver">Index v11.9 · 17-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1854,7 +1854,7 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.8 · 16-Dec-2026</p>
+<p class="bver">Index v11.9 · 17-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -3280,13 +3280,16 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
   const ic = (n, s, sw) => '<svg viewBox="0 0 24 24" width="' + (s || 16) + '" height="' + (s || 16) + '" fill="none" stroke="currentColor" stroke-width="' + (sw || 2) +
     '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICO[n] + '</svg>';
 
-   
+  
+
+
   TV.link = function (co, cat, no, opt) {
     no = String(no == null ? '' : no).trim();
     if (!no) return '';
     opt = opt || {};
+    const dt = /^\d{4}-\d{2}-\d{2}$/.test(String(opt.date || '')) ? String(opt.date) : '';
     return '<button type="button" class="tv-no" data-tv-co="' + esc(co) + '" data-tv-cat="' + esc(cat) + '" data-tv-no="' + esc(no) + '"' +
-      (opt.billed ? ' data-tv-billed="' + esc(opt.billed) + '"' : '') + '>' + esc(opt.label == null ? no : opt.label) + '</button>';
+      (opt.billed ? ' data-tv-billed="' + esc(opt.billed) + '"' : '') + (dt ? ' data-tv-date="' + dt + '"' : '') + '>' + esc(opt.label == null ? no : opt.label) + '</button>';
   };
    
   const NO_RE = /[A-Za-z0-9]+(?:\/[A-Za-z0-9]+)+\/\d{3,}/g;
@@ -3313,6 +3316,22 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
     const h = +m[4], hm = (h % 12 || 12) + ':' + m[5] + ' ' + (h < 12 ? 'am' : 'pm');
     const today = now.getFullYear() === +m[1] && now.getMonth() + 1 === +m[2] && now.getDate() === +m[3];
     return today ? hm : (+m[3]) + '-' + MON[+m[2] - 1] + ' ' + hm;
+  };
+   
+  TV.fy0 = function (now) {
+    now = now || new Date();
+    return (now.getMonth() < 3 ? now.getFullYear() - 1 : now.getFullYear()) + '-04-01';
+  };
+  
+
+  TV.noneMsg = function (o, r, now) {
+    const f0 = TV.fy0(now), dt = String((o && o.date) || '');
+    if (/^\d{4}-\d{2}-\d{2}$/.test(dt) && dt < f0) {
+      return '<b>No Tally copy of this older bill</b>Bill of ' + tdate(dt) + '. The hourly Tally Sync copies this year\'s DNs and invoices (from ' + tdate(f0) + '). ' +
+        'Older bills still due were copied once; this one was not found in Tally.';
+    }
+    return '<b>Not copied from Tally yet</b>This year\'s new and changed DNs and invoices (from ' + tdate(f0) + ') are copied with the hourly Tally Sync.' +
+      (r && r.last ? ' Last copy: ' + esc(TV.when(r.last, now) || r.last) + '.' : '');
   };
   const chip = (co, cat, no, icon, label) => '<button type="button" class="tv-link" data-tv-co="' + esc(co) + '" data-tv-cat="' + cat + '" data-tv-no="' + esc(no) + '">' +
     ic(icon, 13) + esc(label) + '</button>';
@@ -3366,7 +3385,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
       e.preventDefault();
       const cat = l.getAttribute('data-tv-cat');
       TV.open(Object.assign({}, CUR.o, { co: l.getAttribute('data-tv-co') || CUR.o.co, cat: cat, no: l.getAttribute('data-tv-no'),
-        billed: cat === 'DN' && CUR.M ? CUR.M.no : '' }), CUR.fetcher);
+        billed: cat === 'DN' && CUR.M ? CUR.M.no : '', date: l.getAttribute('data-tv-date') || '' }), CUR.fetcher);   
     }
   }
   const msg = h => { q('.tv-pages').innerHTML = '<div class="tv-msg">' + h + '</div>'; };
@@ -3410,7 +3429,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
       focusX();
       return;
     }
-    if (r.none) { msg('<b>Not copied from Tally yet</b>New and changed DNs and invoices are copied with the hourly Tally Sync.' + (r.last ? ' Last copy: ' + esc(TV.when(r.last) || r.last) + '.' : '')); return; }
+    if (r.none) { msg(TV.noneMsg(o, r)); return; }
     if (r.needLogin) { msg('<b>Please sign in again</b>Your session has ended.'); if (typeof o.onLogin === 'function') { try { o.onLogin(r); } catch (e) {   } } return; }
     if (r.err === 'company') { msg('<b>You cannot open this company\'s vouchers</b>Ask the admin if you need them.'); return; }
     if (r.err === 'no') { msg('<b>Not a DN or invoice number</b>' + esc(o.no)); return; }
@@ -3502,7 +3521,8 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
       const b = e.target && e.target.closest ? e.target.closest('.tv-no[data-tv-no]') : null;
       if (!b || (OV && OV.contains(b)) || e.defaultPrevented) return;   
       e.preventDefault(); e.stopPropagation();
-      const o = { co: b.getAttribute('data-tv-co'), cat: b.getAttribute('data-tv-cat'), no: b.getAttribute('data-tv-no'), billed: b.getAttribute('data-tv-billed') || '' };
+      const o = { co: b.getAttribute('data-tv-co'), cat: b.getAttribute('data-tv-cat'), no: b.getAttribute('data-tv-no'), billed: b.getAttribute('data-tv-billed') || '',
+        date: b.getAttribute('data-tv-date') || '' };
       if (TV._ctx) Object.assign(o, TV._ctx(o, b) || {});
       TV.open(o, TV._fetch);
     }, true);
@@ -5062,7 +5082,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
  
 (function () {
 'use strict';
-const APP_VER = 'v11.8 · 16-Dec-2026';
+const APP_VER = 'v11.9 · 17-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -7357,6 +7377,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.9', '17-Dec-2026', 'Outstanding: a bill no. of an older bill (from before 1-Apr of this year) opens its invoice as Tally prints it: the older bills still due were copied from Tally once (the hourly Tally Sync copies this year\u2019s DNs and invoices only). An older bill that Tally did not have now says No Tally copy of this older bill, with its date, in place of Not copied from Tally yet.'],
     ['v11.8', '16-Dec-2026', 'Advance: one Clear all filters button clears the company, the customer, the age, the search and PSU / Retail, so every customer comes back; it is on whenever something narrows the page, also on a page where no customer matches, and it keeps its words on a laptop screen. The search box narrows only the Customer List; the Dashboard is never cut by it. The CUSTOMER list shows only the chosen company\u2019s customers, and choosing a company drops a customer it does not have. A customer opened from the company popup is set in the CUSTOMER filter, where it can be seen and cleared.'],
     ['v11.7', '16-Dec-2026', 'DN-Bill Report: a bill that credit notes cancelled in full is left out, so a DN shows only its real bill, and the bill value, the difference and the status follow that bill. Such a bill is found by the Against Invoice (Voucher Ref. No.) of the credit note or, when that is blank, by the same party, DN and amount. The bill cell says how many cancelled bills were left out (hover for each bill and its credit note), the search finds a DN by a cancelled bill no., and Export adds a Cancelled bills sheet. A DN whose only bill was cancelled is Not billed, also on the DN Dashboard and in the Register. A smaller credit note (a discount) changes nothing.'],
     ['v11.6', '16-Dec-2026', 'Outstanding: the All Company Summary is out of the Outstanding menu; in its place the Bill to Payment Report: every bill and the payment received against it. Bill month → payment month shows which month’s bills were paid in which month, then how fast each month’s bills were paid, the days from bill to payment company-wise and product-wise, and every bill with its payment. NOT PAID counts this FY’s bills and the older bills still due, so it is the same as the Outstanding total. Click a NOT PAID amount to see its bills (search, Excel), a company or a product for its breakdown, a bill no. to open it as Tally prints it.'],
@@ -7660,12 +7681,25 @@ function osData() {
   const d = OS.data || { bills: [], meta: [], log: [] };
   return { bills: d.bills, meta: d.meta, log: d.log, cos: COS.map(c => c.key) };
 }
+
+
+const OSB = { src: null, map: null };
+function osBillDay(co, no) {
+  const bills = OS.data && OS.data.bills, key = (c, n) => String(c || '').toUpperCase() + '|' + String(n || '').toUpperCase().replace(/\s+/g, '');
+  if (!bills) return '';
+  if (OSB.src !== bills) {
+    OSB.map = new Map();
+    bills.forEach(b => { const k = key(b.co, b.no); if (b.no && b.d && !OSB.map.has(k)) OSB.map.set(k, b.d); });
+    OSB.src = bills;
+  }
+  return OSB.map.get(key(co, no)) || '';
+}
 const OSH = {
   get today() { return todayIso(); },
   get canExport() { return !!PERM.export; },
   logo: (k, px) => coLogo(k, px),
   coName: k => coName(k),
-  link: (co, no) => (tvOk() && no ? TV.link(co, 'SALE', no) : ''),
+  link: (co, no) => (tvOk() && no ? TV.link(co, 'SALE', no, { date: osBillDay(co, no) }) : ''),   
   state: () => osSt(),
   data: () => osData(),
   onState: (st, why) => {
