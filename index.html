@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.10, 18-Dec-2026; v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.11, 19-Dec-2026; v11.10, 18-Dec-2026; v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.10 (18-Dec-2026) of the Index (HTML file) · v11.10 · 18-Dec-2026 (Yellow strip: the date and time now; part clk, NOWCLK 1.0.0) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.11 (19-Dec-2026) of the Index (HTML file) · v11.11 · 19-Dec-2026 (BG: the ICICI BANK BG module, BG Dashboard, Expiry & Return, Analysis, BG Register, the BG popup; part bg, BGV 1.0.0) · v11.10 · 18-Dec-2026 (Yellow strip: the date and time now; part clk, NOWCLK 1.0.0) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.10 · 18-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.11 · 19-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 352 lines, longest 208 (line 281) · tv 1317 lines, longest 12127 (line 247) · os 1128 lines, longest 5077 (line 19) · adv 419 lines, longest 2941 (line 18) · clk 44 lines, longest 161 (line 10) · ui 4645 lines, longest 854 (line 2314)';    
+  var BUILT = 'engine 352 lines, longest 208 (line 281) · tv 1317 lines, longest 12127 (line 247) · os 1128 lines, longest 5077 (line 19) · adv 419 lines, longest 2941 (line 18) · clk 44 lines, longest 161 (line 10) · bg 744 lines, longest 4676 (line 16) · ui 4925 lines, longest 854 (line 2327)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1827,6 +1827,151 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 .osv.advm .osempty.advnone{align-items:center;flex-wrap:wrap}
 .osv.advm .osempty.advnone .fbtn{margin-left:auto;height:36px}
 </style>
+<style id="bg-css">
+/* BGV 1.0.0 (19-Dec-2026): the bank's BG pages (BG Dashboard, Expiry & Return, Analysis, BG Register) and the BG popup.
+   On top of the OSV styles (os.css / osbase.css). Module colours #0284C7 / #38BDF8 / #7DD3FC / #E0F2FE. */
+.bgv{--ac:#0284C7;--ac2:#38BDF8;--act:#E0F2FE}
+body[data-mod=BG]{--ac:#0284C7;--ac2:#38BDF8;--act:#E0F2FE}
+.bgv .bst,.bgpw .bpst{display:inline-flex;align-items:center;gap:5px;padding:3px 9px 3px 7px;border-radius:999px;font-size:11.5px;font-weight:650;white-space:nowrap}
+.bgv .bst svg,.bgpw .bpst svg{flex:none}
+.bgv .bst.live{background:#E0F2FE;color:#0369A1}
+.bgv .bst.soon{background:#FEF3D7;color:#9A5A06}
+.bgv .bst.expd{background:#FDECEC;color:#C2302F}
+.bgv .bst.req{background:#F1EAFE;color:#6D28D9}
+.bgv .bst.ret{background:#EEF2F6;color:#475569}
+.bgpw .mtop h2{flex-wrap:wrap;row-gap:6px}
+.bgpw .mtop h2 .bpst{font-size:12.5px;padding:4px 11px 4px 9px;background:rgba(255,255,255,.14);color:#fff}
+.bgpw .mtop h2 .bpst.soon{background:#F59E0B;color:#1F1300}
+.bgpw .mtop h2 .bpst.expd{background:#DC2626}
+.bgpw .mtop h2 .bpst.req{background:#7C3AED}
+.bgv .bdy{display:inline-block;min-width:58px;text-align:center;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bgv .bdy.r{background:#FDECEC;color:#C2302F}
+.bgv .bdy.a{background:#FEF3D7;color:#9A5A06}
+.bgv .bdy.y{background:#FFF8E6;color:#A16207}
+.bgv .bdy.g{background:#F1F4F8;color:#475569}
+.bgv .bok,.bgv .bno{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;white-space:nowrap}
+.bgv .bok{color:#0F7A37}
+.bgv .bno{color:#C2302F}
+.bgv .bpdf{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:7px;background:#F0F9FF;color:#0369A1;font-size:11.5px;font-weight:700}
+.bgv .bgno{color:#0369A1;cursor:pointer;border-bottom:1px dashed #7DD3FC;font-variant-numeric:tabular-nums}
+.bgv .bgno:hover{color:var(--ac);border-bottom-style:solid}
+.bgv .reg.bgt td.nw{white-space:nowrap}
+.bgv .reg.bgt td.nw .bexp{font-weight:650}
+.bgv .reg.bgt td.party{min-width:220px}
+.bgv .reg.bgt td.party small{display:block;font-size:11.5px;color:var(--ink3);font-weight:500;margin-top:1px}
+.bgv .reg.bgt td.dim{color:#94A3B8}
+.bgv .hb .hbr.os .hbn{flex-direction:column;align-items:flex-start;gap:1px}
+.bgv .hbn .bsub{display:block;font-size:11px;color:var(--ink3);font-weight:500;letter-spacing:0;white-space:nowrap}
+.bgv .rtop{margin-bottom:14px}
+.bgv .bgdots{position:relative;height:34px;margin:12px 6px 0}
+.bgv .bgdots .tk{position:absolute;left:0;right:0;top:5px;height:6px;border-radius:6px;background:linear-gradient(90deg,#FCD34D,#FEF3C7)}
+.bgv .bgdots i{position:absolute;top:1px;width:14px;height:14px;border-radius:50%;background:#F59E0B;border:2px solid #fff;box-shadow:0 0 0 1px #D97706;transform:translateX(-50%)}
+.bgv .bgdots .l0,.bgv .bgdots .l1{position:absolute;top:19px;font-size:10.5px;color:var(--ink3)}
+.bgv .bgdots .l0{left:-6px}.bgv .bgdots .l1{right:-6px}
+.bgv .bgcols{display:flex;align-items:flex-end;gap:10px;height:56px;margin-top:8px}
+.bgv .bgcols div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;text-align:center;min-width:0}
+.bgv .bgcols b{font-size:10.5px;font-weight:650;color:var(--ink2);font-variant-numeric:tabular-nums}
+.bgv .bgcols i{display:block;border-radius:4px 4px 0 0;background:#BAE6FD;max-height:26px;min-height:3px;margin-top:2px}
+.bgv .bgcols div.hi i{background:#F59E0B}
+.bgv .bgcols span{font-size:10.5px;color:var(--ink3);margin-top:3px;white-space:nowrap}
+.bgv .bgkf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding:7px 10px;border-radius:10px;background:#FDF2F2;font-size:11.5px;color:#9B1C1C}
+.bgv .bgkf b{font-weight:700}
+.bgv .os2l b{font-weight:700;color:var(--ink)}
+.bgv .mm.osmm.bgmm{grid-template-columns:84px 1fr 96px}
+.bgv .mm.osmm.bgmm .mmv small{display:block;font-size:10.5px;color:var(--ink3);font-weight:500}
+.bgv .mmh{margin-top:6px}
+.bgv .legend.bglg{flex-wrap:wrap;white-space:normal;gap:6px 14px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line2)}
+.bgv .kp.bgw .kp-i{background:#FEF3D7;color:#B45309}
+.bgv .kp.bgr .kp-i{background:#FDECEC;color:#C2302F}
+.bgv .bgaps{display:flex;flex-direction:column}
+.bgv .bgap{display:grid;grid-template-columns:22px minmax(0,1fr) 86px 30px;gap:10px;align-items:center;padding:8px 2px;border-bottom:1px dashed var(--line2);font-size:12.5px}
+.bgv .bgap:last-child{border-bottom:0}
+.bgv .bgap .gi{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:#FFF3DD;color:#B45309}
+.bgv .bgap .gb{height:8px;border-radius:6px;background:#F1F4F8;overflow:hidden}
+.bgv .bgap .gb i{display:block;height:100%;border-radius:6px;background:#F59E0B}
+.bgv .bgap b{text-align:right;font-variant-numeric:tabular-nums}
+.bgv .osnote.bgok svg{color:#0F7A37}
+.bgv .reg.bgsum td.two b,.bgv .reg.bgsum td.two small{display:block}
+.bgv .reg.bgsum td.two small{font-size:11.5px;color:var(--ink3);font-weight:500}
+.bgv .reg.bgsum tfoot td{background:#F7FAFD;border-top:1px solid var(--line)}
+.bgv .reg.bgsum .sw{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:6px;vertical-align:0}
+.bgpw .mbox{width:min(1080px,100%)}
+.bgpw .btl{padding:0 40px;margin:6px 0 18px}
+.bgpw .btl .btw{position:relative;height:78px}
+.bgpw .btl .sg{position:absolute;top:28px;height:8px;display:flex;justify-content:center;align-items:center}
+.bgpw .btl .sg::before{content:"";position:absolute;left:0;right:0;top:0;bottom:0}
+.bgpw .btl .sg.done::before{background:#0284C7}
+.bgpw .btl .sg.left::before{background:#BAE6FD}
+.bgpw .btl .sg.soon::before{background:#F59E0B}
+.bgpw .btl .sg.claim::before{background:repeating-linear-gradient(45deg,#FCD34D 0 4px,#FEF3C7 4px 8px)}
+.bgpw .btl .sg.over::before{background:#FCA5A5}
+.bgpw .btl .sg.gone::before{background:#CBD5E1}
+.bgpw .btl .sg em{position:relative;z-index:1;font-style:normal;font-size:11px;font-weight:650;color:#334155;background:#fff;border:1px solid var(--line2);border-radius:999px;padding:1px 8px;white-space:nowrap;box-shadow:0 1px 2px rgba(15,23,42,.06)}
+.bgpw .btl .pt{position:absolute;top:0;z-index:2;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap}
+.bgpw .btl .pl{font-size:10px;font-weight:700;letter-spacing:.12em;color:#64748B;height:20px}
+.bgpw .btl .pd{width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid #0284C7;margin-top:3px}
+.bgpw .btl .pt.t .pd{background:#0F172A;border-color:#fff;box-shadow:0 0 0 2px #0F172A}
+.bgpw .btl .pt.t .pl{color:#0F172A}
+.bgpw .btl .pt.e.soon .pd{border-color:#F59E0B}
+.bgpw .btl .pt.e.over .pd{border-color:#DC2626}
+.bgpw .btl .pt.e.gone .pd,.bgpw .btl .pt.c .pd{border-color:#94A3B8}
+.bgpw .btl .pv{font-size:12px;font-weight:650;margin-top:7px;font-variant-numeric:tabular-nums}
+.bgpw .bdl{display:grid;grid-template-columns:170px minmax(0,1fr);border:1px solid var(--line2);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.bgpw .bdl>div{padding:8px 12px;font-size:12.5px;border-bottom:1px solid var(--line2);min-width:0}
+.bgpw .bdl>div:nth-child(odd){background:#F7F9FC;color:#64748B;font-weight:600;font-size:12px}
+.bgpw .bdl>div:nth-last-child(-n+2){border-bottom:0}
+.bgpw .bpap{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.bgpw .bpap span{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:10px;border:1px solid var(--line2);background:#FBFCFE;font-size:12.5px;font-weight:600;color:#334155}
+.bgpw .bpap span.ok{border-color:#BAE6FD;background:#F0F9FF;color:#0369A1}
+.bgpw .bpap span.no{color:#94A3B8;border-style:dashed;background:#fff}
+.bgpw .brmk{padding:10px 12px;border-radius:12px;background:#F7F9FC;font-size:12.5px;color:var(--ink2)}
+.bgpw .mbody h4.osph{margin-top:16px}
+.bgpw .mst b.bad{color:#C2302F}
+@media (max-width:860px){.bgpw .mstats{grid-template-columns:repeat(2,minmax(0,1fr))}.bgpw .mbody{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.bgpw .bdl{grid-template-columns:128px minmax(0,1fr)}.bgv .bgap{grid-template-columns:22px minmax(0,1fr) 56px 26px}
+  .bgv .hb .hbr.os{grid-template-columns:18px minmax(0,1fr) 80px 42px;row-gap:6px}.bgv .hb .hbr.os .hbt{grid-column:2/5;grid-row:2}
+  .bgpw .btl{padding:0 30px}}
+.bgv .bgcards{display:none}
+@media (max-width:520px){
+  .bgv .tw.bgtw{display:none}
+  .bgv .bgcards{display:flex;flex-direction:column;gap:10px}
+  .bgv .bgc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--sh1)}
+  .bgv .card .bgc{box-shadow:none;background:#FBFCFE}
+  .bgv .bgc-h{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .bgv .bgc-h b{font-size:13.5px}
+  .bgv .bgc-n{font-size:13px;font-weight:600;margin-top:8px;color:var(--ink)}
+  .bgv .bgc-s{font-size:11.5px;color:var(--ink3);margin-top:2px}
+  .bgv .bgc-f{display:flex;align-items:center;gap:10px;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line2)}
+  .bgv .bgc-v{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+  .bgv .bgc-d{font-size:12px;color:var(--ink3);margin-left:auto}
+  .bgv .bgc-d b{color:var(--ink);font-weight:650}
+  .bgv .bgc-x{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:11.5px;color:var(--ink3)}
+  .bgv .bgc-x .bok,.bgv .bgc-x .bno{margin-left:5px}
+}
+/* ICICI Bank only: the bank pill next to each page title */
+.bgv .ph h1 .bgbank{display:inline-flex;align-items:center;gap:6px;margin-left:12px;padding:5px 11px 5px 9px;border-radius:999px;background:#FFF4EC;border:1px solid #FDD3B5;color:#9A3412;font-size:13px;font-weight:700;letter-spacing:0;line-height:1;vertical-align:middle;position:relative;top:-2px;white-space:nowrap}
+.bgv .ph h1 .bgbank svg{width:14px;height:14px;flex:none}
+@media (max-width:520px){.bgv .ph h1 .bgbank{font-size:12px;margin-left:8px;padding:4px 9px 4px 7px}}
+/* links styled as buttons and chips: never underlined */
+.bgv a.bpdf,.bgpw a.btn,.bgv a.btn{text-decoration:none}
+.bgv a.bpdf:hover{background:#E0F2FE;color:#075985}
+.bgpw .bpap a{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:10px;border:1px solid #BAE6FD;background:#F0F9FF;color:#0369A1;font-size:12.5px;font-weight:600;text-decoration:none}
+.bgpw .bpap a:hover{background:#E0F2FE;border-color:#7DD3FC;color:#075985}
+.bgpw .bpap a:focus-visible,.bgpw a.btn:focus-visible,.bgv a.bpdf:focus-visible{outline:2px solid #0284C7;outline-offset:2px}
+.bgpw button.btn[disabled]{opacity:.45;cursor:not-allowed}
+/* the four BG pages as tabs (the Target ERP Admin page: one menu item) */
+.bgv .bgtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.bgv .bgtab{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:#fff;color:var(--ink2);font:inherit;font-size:13px;font-weight:650;cursor:pointer;box-shadow:var(--sh1)}
+.bgv .bgtab svg{color:var(--ic,#0284C7)}
+.bgv .bgtab:hover{border-color:#7DD3FC;color:var(--ink)}
+.bgv .bgtab.on{background:#0284C7;border-color:#0284C7;color:#fff}
+.bgv .bgtab.on svg{color:#fff}
+.bgv .bgtab:focus-visible{outline:2px solid #0284C7;outline-offset:2px}
+@media (max-width:520px){.bgv .bgtabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.bgv .bgtab{flex:none;padding:7px 12px}}
+/* the sheet could not be read */
+.bgv .osempty.bgbad{background:#FEF6F6;border-color:#F5C2C2;color:#7F1D1D}
+.bgv .osempty.bgbad svg{color:#C2302F}
+</style>
 <style id="clk-css">
 .strip .strip-r{display:flex;align-items:center;gap:14px;white-space:nowrap}
 .nowclk{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 11px 0 8px;border-radius:999px;background:#13213F;color:#F7D068;
@@ -1850,7 +1995,7 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.10 · 18-Dec-2026</p>
+<p class="bver">Index v11.11 · 19-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -1865,7 +2010,7 @@ body[data-mod=ADV]{--ac:#16A34A;--ac2:#22C55E;--act:#DCFCE7}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.10 · 18-Dec-2026</p>
+<p class="bver">Index v11.11 · 19-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -5133,11 +5278,755 @@ var NOWCLK = (function () {
   return { VER: '1.0.0', parts: parts, html: html, put: put };
 })();
 </script>
+<script>'NGB-ERP part bg';
+
+
+
+
+
+
+
+
+
+
+
+
+(function (root) {
+  'use strict';
+  const IC = {"activity":"<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>","alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","building":"<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"/><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"/><path d=\"M10 6h4\"/><path d=\"M10 10h4\"/><path d=\"M10 14h4\"/><path d=\"M10 18h4\"/>","calcheck":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M16 2v4\"/><path d=\"M8 2v4\"/><path d=\"M3 10h18\"/><path d=\"m9 16 2 2 4-4\"/>","calendar":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M16 2v4\"/><path d=\"M8 2v4\"/><path d=\"M3 10h18\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","checkc":"<path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"/><path d=\"m9 11 3 3L22 4\"/>","chevL":"<path d=\"m15 18-6-6 6-6\"/>","chevR":"<path d=\"m9 18 6-6-6-6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","download":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/>","file":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","fileMinus":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M9 15h6\"/>","filter":"<polygon points=\"22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","hourglass":"<path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","layers":"<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>","list":"<path d=\"M3 12h.01\"/><path d=\"M3 18h.01\"/><path d=\"M3 6h.01\"/><path d=\"M8 12h13\"/><path d=\"M8 18h13\"/><path d=\"M8 6h13\"/>","mail":"<rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/>","mouse":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","receipt":"<path d=\"M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 17.5v-11\"/>","rupee":"<path d=\"M6 3h12\"/><path d=\"M6 8h12\"/><path d=\"m6 13 8.5 8\"/><path d=\"M6 13h3\"/><path d=\"M9 13c6.667 0 6.667-10 0-10\"/>","search":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","send":"<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\"/><path d=\"m21.854 2.147-10.94 10.939\"/>","shield":"<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><path d=\"m9 12 2 2 4-4\"/>","sort":"<path d=\"m21 16-4 4-4-4\"/><path d=\"M17 20V4\"/><path d=\"m3 8 4-4 4 4\"/><path d=\"M7 4v16\"/>","target":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>","trophy":"<path d=\"M6 9H4.5a2.5 2.5 0 0 1 0-5H6\"/><path d=\"M18 9h1.5a2.5 2.5 0 0 0 0-5H18\"/><path d=\"M4 22h16\"/><path d=\"M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22\"/><path d=\"M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22\"/><path d=\"M18 2H6v7a6 6 0 0 0 12 0V2Z\"/>","truck":"<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>"};
+  const MODC = { c: '#0284C7', c2: '#38BDF8', cl: '#7DD3FC', t: '#E0F2FE' };      
+  const ST = {
+    LIVE: { lab: 'Live', c: '#0284C7', cls: 'live', ic: 'shield' },
+    EXP30: { lab: 'Expiring ≤30 days', c: '#F59E0B', cls: 'soon', ic: 'clock' },
+    EXPD: { lab: 'Expired', c: '#DC2626', cls: 'expd', ic: 'alert' },
+    REQ: { lab: 'Return requested', c: '#7C3AED', cls: 'req', ic: 'send' },
+    RET: { lab: 'Returned', c: '#94A3B8', cls: 'ret', ic: 'checkc' }
+  };
+  const SK = ['LIVE', 'EXP30', 'EXPD', 'REQ', 'RET'];
+  const SG = { ALL: null, ACT: ['LIVE', 'EXP30'], PEND: ['EXPD', 'REQ'], RET: ['RET'] };
+  const PAGES = [
+    { k: 'dash', name: 'BG Dashboard', crumb: 'DASHBOARD', ic: 'shield', icc: '#38BDF8' },
+    { k: 'exp', name: 'Expiry & Return', crumb: 'EXPIRY & RETURN', ic: 'calcheck', icc: '#FBBF24' },
+    { k: 'ana', name: 'Analysis', crumb: 'ANALYSIS', ic: 'activity', icc: '#A78BFA' },
+    { k: 'reg', name: 'BG Register', crumb: 'BG REGISTER', ic: 'file', icc: '#FDBA74' }
+  ];
+  const TYPEC = { 'S.D': ['Security deposit (S.D)', '#0284C7'], 'C.P.B.G.': ['Performance (C.P.B.G.)', '#6366F1'], 'EMD': ['Earnest money (EMD)', '#14B8A6'] };
+  const TYPEX = ['#0EA5E9', '#8B5CF6', '#F97316', '#84CC16', '#EC4899'];          
+  const AGC = ['#F87171', '#EF4444', '#DC2626', '#991B1B'];                         
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const MONU = MON.map(m => m.toUpperCase());
+  const REG_SORTS = [['iss', 'Oldest issue first'], ['exp', 'Expiry date'], ['big', 'Biggest amount'], ['no', 'BG no.']];
+  const EXP_SORTS = [['due', 'Tab order'], ['big', 'Biggest amount'], ['no', 'BG no.']];
+  const SIZES = [15, 30, 0];
+  const EPS = 0.004;
+
+  
+  const h = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ic = (n, s, sw) => `<svg viewBox="0 0 24 24" width="${s || 18}" height="${s || 18}" fill="none" stroke="currentColor" stroke-width="${sw || 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n] || ''}</svg>`;
+  const num = v => { if (typeof v === 'number') return isFinite(v) ? v : 0; const x = parseFloat(String(v == null ? '' : v).replace(/[₹,\s]/g, '').replace(/^Rs\.?/i, '')); return isFinite(x) ? x : 0; };
+  const r2 = v => Math.round(v * 100) / 100;
+  const cmpS = (a, b) => String(a).localeCompare(String(b), 'en', { sensitivity: 'base', numeric: true });
+  const lak = v => { const x = Math.round(v / 1e3) / 100; return (x === 0 ? 0 : x).toFixed(2); };
+  const fL = v => '₹ ' + lak(v) + ' L';
+  const big = v => `<span class="cu">₹ ${lak(v)}</span><small>L</small>`;
+  const cnt = (n, w) => `<span class="cu">${n}</span><small>${w}</small>`;
+  const inr = n => { const r = Math.round(Math.abs(n)), s = String(r), l3 = s.slice(-3), rest = s.slice(0, -3); return (n < 0 && r ? '−' : '') + (rest ? rest.replace(/\B(?=(\d{2})+(?!\d))/g, ',') + ',' + l3 : l3); };
+  const fD = s => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ''); return m ? m[3] + '-' + MON[+m[2] - 1] + '-' + m[1].slice(2) : ''; };
+  const fDs = s => fD(s).slice(0, 6);                                              
+  const pct = (a, b) => b > EPS ? (a / b * 100).toFixed(1) + '%' : '–';
+  const wpc = (a, b) => b > EPS ? Math.max(0, Math.min(100, a / b * 100)).toFixed(2) : '0';
+  const nB = n => n + (n === 1 ? ' BG' : ' BGs');
+  const sum = l => l.reduce((s, b) => s + b.amt, 0);
+  const dsh = v => v === '' || v == null ? '<span class="dim">–</span>' : h(v);
+  const okLink = v => /^https:\/\/[^\s"'<>`]+$/i.test(String(v == null ? '' : v).trim()) ? String(v).trim() : '';
+  const day0 = iso => Date.parse(iso + 'T00:00:00Z');
+  const diffD = (a, b) => Math.round((day0(b) - day0(a)) / 864e5);
+  const addD = (iso, n) => { const d = new Date(day0(iso)); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const dur = d => { d = Math.abs(d); if (d < 60) return d + (d === 1 ? ' day' : ' days'); const m = Math.round(d / 30.44); if (m < 24) return m + ' months'; const y = Math.floor(m / 12), mm = m % 12; return y + ' yr' + (mm ? ' ' + mm + ' mo' : ''); };
+  const stLabel = (k, alert) => k === 'EXP30' ? 'Expiring ≤' + (alert || 30) + ' days' : (ST[k] || ST.LIVE).lab;
+   
+  function iso(v) {
+    const s = String(v == null ? '' : v).trim(); if (!s) return '';
+    let m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s), y, mo, d;
+    if (m) { y = +m[1]; mo = +m[2]; d = +m[3]; }
+    else if ((m = /^(\d{1,2})[-\/ .]([A-Za-z]{3})[A-Za-z]*[-\/ .,]*(\d{2}|\d{4})$/.exec(s))) { mo = MONU.indexOf(m[2].toUpperCase()) + 1; d = +m[1]; y = +m[3] < 100 ? 2000 + +m[3] : +m[3]; }
+    else if ((m = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/.exec(s))) { d = +m[1]; mo = +m[2]; y = +m[3]; }
+    else return '';
+    if (!(mo >= 1 && mo <= 12 && d >= 1 && d <= 31 && y >= 1990 && y <= 2100)) return '';
+    const t = new Date(Date.UTC(y, mo - 1, d));
+    return t.getUTCMonth() === mo - 1 ? t.toISOString().slice(0, 10) : '';
+  }
+   
+  function sentOf(v) {
+    const s = String(v == null ? '' : v).trim(); if (!s || /^(no|n|false|0|-|–|not sent|pending)$/i.test(s)) return '';
+    return iso(s) || 'yes';
+  }
+
+  
+  function status(b, raw, alert) {
+    const t = String(raw || '').toUpperCase().replace(/\s+/g, ' ');
+    if (b.recv || /RETURN RECEIVED|RETURNED/.test(t)) return 'RET';
+    const req = /RETURN REQUEST/.test(t);
+    if (b.dte != null) {
+      if (b.dte < 0) return req || b.rmail ? 'REQ' : 'EXPD';
+      return req ? 'REQ' : b.dte <= alert ? 'EXP30' : 'LIVE';
+    }
+    return req ? 'REQ' : /EXPIRED/.test(t) ? 'EXPD' : /EXPIRING/.test(t) ? 'EXP30' : 'LIVE';
+  }
+   
+  function parse(cols, rows, opt) {
+    opt = opt || {};
+    const today = iso(opt.today) || new Date().toISOString().slice(0, 10), alert = +opt.alert >= 1 && +opt.alert <= 365 ? Math.round(+opt.alert) : 30;
+    const ix = {}; (cols || []).forEach((c, i) => { ix[String(c).toLowerCase()] = i; });
+    const g = (r, k) => (k in ix && r[ix[k]] != null ? r[ix[k]] : '');
+    const s = (r, k) => String(g(r, k)).trim();
+    const out = [];
+    (rows || []).forEach(r => {
+      if (!Array.isArray(r)) return;
+      const no = s(r, 'no'), amt = r2(num(g(r, 'amt')));
+      if (!no && !(Math.abs(amt) > EPS)) return;
+      const b = { id: out.length, no, amt, iss: iso(g(r, 'iss')), exp: iso(g(r, 'exp')), claim: iso(g(r, 'claim')), tdate: iso(g(r, 'tdate')), recv: iso(g(r, 'recv')),
+        ben: s(r, 'ben'), grp: s(r, 'grp') || 'Unmapped', comp: s(r, 'comp'), tender: s(r, 'tender'), type: s(r, 'type'), prod: s(r, 'prod'), detail: s(r, 'detail'),
+        pdf: okLink(g(r, 'pdf')), mail: /^(1|true|yes|y)$/i.test(s(r, 'mail')), alert: sentOf(g(r, 'alert')), rmail: sentOf(g(r, 'rmail')), rmk: s(r, 'rmk'),
+        pod: okLink(g(r, 'pod')), track: okLink(g(r, 'track')), amd: okLink(g(r, 'amd')), amdt: okLink(g(r, 'amdt')), amdp: okLink(g(r, 'amdp')), rdoc: okLink(g(r, 'rdoc')) };
+      b.dte = b.exp ? diffD(today, b.exp) : null;
+      b.ten = b.exp && b.iss ? diffD(b.iss, b.exp) : null;
+      b.st = status(b, s(r, 'st'), alert);
+      out.push(b);
+    });
+    return out;
+  }
+   
+  function load(ans, today) {
+    ans = ans && typeof ans === 'object' ? ans : {};
+    const alert = +ans.alert >= 1 && +ans.alert <= 365 ? Math.round(+ans.alert) : 30;
+    if (!ans.ok) return { list: [], bank: String(ans.bank || ''), alert, at: String(ans.at || ''), err: String(ans.why || ans.err || 'The BG sheet could not be read.'), today: iso(today) };
+    return { list: parse(ans.cols, ans.rows, { today, alert }), bank: String(ans.bank || 'ICICI Bank'), alert, at: String(ans.at || ''), err: '', today: iso(today) };
+  }
+   
+  function fix(st) {
+    st = st && typeof st === 'object' ? st : {};
+    const f = st.f && typeof st.f === 'object' ? st.f : {}, o = {};
+    ['comp', 'grp', 'st', 'type', 'mon'].forEach(k => {
+      const v = f[k]; if (typeof v !== 'string' || v === '') return;
+      if (k === 'st' && SK.indexOf(v) < 0) return;
+      if (k === 'mon' && !/^\d{4}-\d{2}$/.test(v)) return;
+      o[k] = v;
+    });
+    return {
+      page: PAGES.some(p => p.k === st.page) ? st.page : 'dash',
+      sg: st.sg in SG ? st.sg : 'ALL',
+      f: o, et: ['in90', 'pend', 'ret'].indexOf(st.et) >= 0 ? st.et : 'pend',
+      q: typeof st.q === 'string' ? st.q : '',
+      sort: ['iss', 'exp', 'big', 'no', 'due'].indexOf(st.sort) >= 0 ? st.sort : '',
+      size: SIZES.indexOf(st.size) >= 0 ? st.size : 15,
+      pg: Math.max(0, Math.floor(+st.pg || 0))
+    };
+  }
+  function agg(l) {
+    const A = { n: l.length, v: r2(sum(l)), st: {} };
+    SK.forEach(k => { const x = l.filter(b => b.st === k); A.st[k] = { n: x.length, v: r2(sum(x)) }; });
+    A.act = { n: A.st.LIVE.n + A.st.EXP30.n, v: r2(A.st.LIVE.v + A.st.EXP30.v) };
+    A.pend = { n: A.st.EXPD.n + A.st.REQ.n, v: r2(A.st.EXPD.v + A.st.REQ.v) };
+    return A;
+  }
+  const isAct = b => b.st === 'LIVE' || b.st === 'EXP30';
+  const isPend = b => b.st === 'EXPD' || b.st === 'REQ';
+  const inSg = (sg, b) => !SG[sg] || SG[sg].indexOf(b.st) >= 0;
+  const qOk = (q, b) => !q || [b.no, b.ben, b.grp, b.comp, b.tender, b.prod, b.type, b.rmk, b.detail].join(' ').toUpperCase().indexOf(q) >= 0;
+  const fOk = (f, b, keys) => keys.every(k => {
+    const v = f[k]; if (v == null) return true;
+    if (k === 'comp') return v === '-' ? !b.comp : b.comp === v;
+    if (k === 'type') return v === '-' ? !b.type : b.type === v;
+    if (k === 'grp') return b.grp === v;
+    if (k === 'st') return b.st === v;
+    if (k === 'mon') return b.exp.slice(0, 7) === v;
+    return true;
+  });
+  const byExp = (a, b) => (a.exp || '9999') < (b.exp || '9999') ? -1 : (a.exp || '9999') > (b.exp || '9999') ? 1 : a.id - b.id;
+  
+
+  function filter(st, list, page) {
+    st = fix(st); page = page || st.page; list = list || [];
+    const q = String(st.q || '').trim().toUpperCase();
+    if (page === 'ana') return list.slice();
+    if (page === 'exp') {
+      let l;
+      if (st.et === 'in90') l = list.filter(b => isAct(b) && b.dte != null && b.dte <= 90).sort((a, b) => a.dte - b.dte || a.id - b.id);
+      else if (st.et === 'ret') l = list.filter(b => b.st === 'RET').sort((a, b) => ((b.recv || '') < (a.recv || '') ? -1 : (b.recv || '') > (a.recv || '') ? 1 : 0) || -byExp(a, b));
+      else l = list.filter(isPend).sort(byExp);
+      return l.filter(b => qOk(q, b));
+    }
+    if (page === 'reg') return list.filter(b => inSg(st.sg, b) && fOk(st.f, b, ['comp', 'grp', 'st', 'type', 'mon']) && qOk(q, b));
+    return list.filter(b => inSg(st.sg, b) && fOk(st.f, b, ['comp', 'grp', 'type', 'mon']));
+  }
+  function sortL(l, how) {
+    const a = l.slice();
+    if (how === 'big') a.sort((x, y) => y.amt - x.amt || x.id - y.id);
+    else if (how === 'no') a.sort((x, y) => cmpS(x.no, y.no) || x.id - y.id);
+    else if (how === 'exp') a.sort(byExp);
+    else if (how === 'iss') a.sort((x, y) => (x.iss || '9999') < (y.iss || '9999') ? -1 : (x.iss || '9999') > (y.iss || '9999') ? 1 : x.id - y.id);
+    return a;
+  }
+   
+  function by(l, key) {
+    const m = new Map();
+    l.forEach(b => { const k = b[key]; if (!m.has(k)) m.set(k, []); m.get(k).push(b); });
+    return Array.from(m.entries()).map(([k, x]) => ({ k, l: x, A: agg(x) }));
+  }
+  const total = data => { const l = (data && data.list) || []; return { n: l.length, v: r2(sum(l)) }; };
+  const bankOf = data => String((data && data.bank) || 'Bank');
+  const modName = data => bankOf(data).toUpperCase() + ' BG';
+   
+  function months(today) {
+    let y = +today.slice(0, 4), m = +today.slice(5, 7) - 1; const out = [];
+    for (let i = 0; i < 12; i++) { out.push({ key: y + '-' + String(m + 1).padStart(2, '0'), lab: MON[m] + '-' + String(y).slice(2) }); m++; if (m > 11) { m = 0; y++; } }
+    return out;
+  }
+  function ctx(st, data, host) {
+    st = fix(st); data = data || {}; host = host || {};
+    const list = data.list || [], today = iso(host.today) || data.today || new Date().toISOString().slice(0, 10);
+    return { st, data, host, list, A: agg(list), bank: bankOf(data), mod: modName(data), alert: data.alert || 30, today };
+  }
+
+  
+  const stChip = (k, alert) => { const s = ST[k] || ST.LIVE; return `<span class="bst ${s.cls}">${ic(s.ic, 13, 2.4)}${stLabel(k, alert)}</span>`; };
+  function daysChip(b) {
+    if (b.st === 'RET') return '<span class="bdy g">back</span>';
+    if (b.dte == null) return '<span class="dim">–</span>';
+    if (b.dte < 0) return `<span class="bdy r">${-b.dte} d ago</span>`;
+    return `<span class="bdy ${b.dte <= 30 ? 'a' : b.dte <= 90 ? 'y' : 'g'}">${b.dte} days</span>`;
+  }
+  const noLk = b => `<span class="bgno" data-bgpop="${h(b.no)}" role="button" tabindex="0" title="Open BG details">${h(b.no || '(no BG no.)')}</span>`;
+  const yes = t => `<span class="bok">${ic('checkc', 13, 2.4)}${t}</span>`;
+  const no = t => `<span class="bno">${ic('x', 13, 2.6)}${t}</span>`;
+  const sentTxt = (v, short) => v === 'yes' ? 'Sent' : 'Sent ' + (short ? fDs(v) : fD(v));
+  const nothing = t => `<div class="osempty">${ic('info', 16)}<span>${t}</span></div>`;
+  const stackBar = (A, mx) => `<span class="osb">${SK.map(k => A.st[k].v > EPS ? `<i style="flex:0 0 calc(${wpc(A.st[k].v, mx)}% - 2px);background:${ST[k].c}" title="${h(ST[k].lab)} ${fL(A.st[k].v)}"></i>` : '').join('')}</span>`;
+  const stLegend = (short, alert) => `<div class="legend bglg">${SK.map(k => `<span><i style="background:${ST[k].c}"></i>${short && k === 'EXP30' ? '≤' + alert + ' days' : stLabel(k, alert)}</span>`).join('')}</div>`;
+  const kp = (lab, icn, val, sub, extra, cls) => `<div class="kp${cls ? ' ' + cls : ''}"><div class="kp-h"><span class="kp-l">${lab}</span><span class="kp-i">${ic(icn, 16)}</span></div><div class="kp-v">${val}</div><div class="kp-s">${sub}</div>${extra || ''}</div>`;
+  const card = (cls, title, sub, body, lg) => `<div class="card ${cls}"><div class="ch"><div><h3>${title}</h3><div class="sub">${sub}</div></div>${lg || ''}</div>${body}</div>`;
+  const chartBox = (hgt, d) => `<div class="chart" data-bgchart="col" data-bgd="${h(JSON.stringify(d))}" style="height:${hgt}px"></div>`;
+  const rs = (bg, col, icn, lab, val) => `<div class="rs"><span style="background:${bg};color:${col}">${ic(icn, 16)}</span><div>${lab}<b>${val}</b></div></div>`;
+  const typeName = t => t ? (TYPEC[t] ? TYPEC[t][0] : t) : 'Not entered';
+  function typeList(l) {
+    const T = by(l, 'type').sort((a, b) => (a.k === '') - (b.k === '') || (TYPEC[b.k] ? 1 : 0) - (TYPEC[a.k] ? 1 : 0) || b.A.v - a.A.v || cmpS(a.k, b.k));
+    let x = 0;
+    return T.map(t => ({ k: t.k, l: t.l, A: t.A, name: typeName(t.k), c: !t.k ? '#CBD5E1' : TYPEC[t.k] ? TYPEC[t.k][1] : TYPEX[(x++) % TYPEX.length] }));
+  }
+
+  function ph(c, P, sub, chip) {
+    const xp = c.host.canExport && c.host.exportRows ? `<button type="button" class="btn ghost rp" data-bgxp="1" title="Download this page as an Excel file">${ic('download', 16)}Export</button>` : '';
+    return `<div class="ph"><div><div class="crumb"><span class="cd"></span><span class="cco">${h(c.host.crumb || 'ALL COMPANIES')}</span><span class="sep">${ic('chevR', 14, 2.4)}</span>${h(c.mod)}<span class="sep">${ic('chevR', 14, 2.4)}</span><span class="pg">${P.crumb}</span></div>` +
+      `<h1>${P.name}<span class="bgbank">${ic('building', 14)}${h(c.bank)}</span></h1><p>${sub}</p></div><div class="ph-r">${chip || ''}${xp}</div></div>` + tabsRow(c);
+  }
+  function tabsRow(c) {
+    if (!c.host.tabs) return '';
+    return '<div class="bgtabs" role="group" aria-label="BG pages">' + PAGES.map(p => { const on = c.st.page === p.k;
+      return `<button type="button" class="bgtab rp${on ? ' on' : ''}" data-bgpage="${p.k}" aria-pressed="${on}" style="--ic:${p.icc}">${ic(p.ic, 15)}<span>${p.name}</span></button>`; }).join('') + '</div>';
+  }
+  function fbar(c, keys) {
+    const f = c.st.f, L = c.list;
+    const opts = {
+      comp: () => by(L, 'comp').sort((a, b) => (a.k === '') - (b.k === '') || b.A.v - a.A.v).map(g => [g.k || '-', (g.k || 'Not entered') + ' · ' + nB(g.A.n)]),
+      grp: () => by(L, 'grp').sort((a, b) => (a.k === 'Unmapped') - (b.k === 'Unmapped') || b.A.v - a.A.v).map(g => [g.k, g.k + ' · ' + nB(g.A.n)]),
+      st: () => SK.map(k => [k, stLabel(k, c.alert) + ' · ' + nB(c.A.st[k].n)]),
+      type: () => typeList(L).map(t => [t.k || '-', t.name + ' · ' + nB(t.A.n)]),
+      mon: () => Array.from(new Set(L.filter(b => b.exp).map(b => b.exp.slice(0, 7)))).sort().map(k => [k, MON[+k.slice(5) - 1] + '-' + k.slice(2, 4)])
+    };
+    const META = { comp: ['users', 'COMPANY', 'All companies'], grp: ['globe', 'BENEFICIARY', 'All beneficiaries'], st: ['filter', 'STATUS', 'All statuses'], type: ['file', 'BG TYPE', 'All types'], mon: ['calendar', 'EXPIRY MONTH', 'All months'] };
+    const sel = k => { const o = opts[k](), m = META[k];
+      return `<div class="fl"><label><span class="fi">${ic(m[0], 12, 2.2)}</span>${m[1]}</label><select class="sel${f[k] != null ? ' act' : ''}" data-bgf="${k}" aria-label="${m[1]}"><option value="*">${m[2]} (${o.length})</option>` +
+        o.map(x => `<option value="${h(x[0])}"${f[k] === x[0] ? ' selected' : ''}>${h(x[1])}</option>`).join('') + '</select></div>'; };
+    const any = keys.some(k => f[k] != null);
+    return `<div class="fbar">${keys.map(sel).join('')}<button type="button" class="fbtn rp" data-bgclr="1"${any ? '' : ' disabled'}>${ic('x', 15, 2.4)}<span>Clear filters</span></button></div>`;
+  }
+  function errMsg(c) {
+    if (c.data.err) return `<div class="osempty bgbad">${ic('alert', 16)}<span>The BG sheet could not be read: ${h(c.data.err)} Press Refresh; if it happens again, tell the admin.</span></div>`;
+    if (!c.list.length) return nothing(`No ${h(c.bank)} BG in the BG Master tab of the BG sheet.`);
+    return '';
+  }
+  const asOf = c => { const m = /^(\d{4}-\d{2}-\d{2})(?:[ T](\d{1,2}):(\d{2}))?/.exec(c.data.at || ''); if (!m) return ''; let t = ''; if (m[2] != null) { const hh = +m[2]; t = ' ' + ((hh % 12) || 12) + ':' + m[3] + (hh < 12 ? ' AM' : ' PM'); } return fD(m[1]) + t; };
+  function actTable(c, rows, cols, from) {
+    from = from || 0;
+    const head = { idx: '<th>#</th>', no: '<th>BG NO. · PRODUCT</th>', ben: '<th>BENEFICIARY</th>', comp: '<th>COMPANY</th>', type: '<th>TYPE</th>', amt: '<th class="num">BG AMOUNT (₹)</th>',
+      iss: '<th>ISSUE DATE</th>', exp: '<th>EXPIRY DATE</th>', days: '<th class="num">DAYS</th>', alert: '<th>' + c.alert + '-DAY ALERT</th>', claim: '<th>CLAIM EXPIRY</th>',
+      mail: '<th>OFFICER EMAIL</th>', rmail: '<th>RETURN MAIL</th>', recv: '<th>RETURN RECEIVED</th>', st: '<th>STATUS</th>', pdf: '<th>BG PDF</th>' };
+    const alertCell = b => b.alert ? yes(sentTxt(b.alert, true)) : b.st === 'EXP30' ? no('Not sent') : b.exp && isAct(b) ? `<span class="dim">Due ${fDs(addD(b.exp, -c.alert))}</span>` : '<span class="dim">–</span>';
+    const cell = (k, b, i) => {
+      switch (k) {
+        case 'idx': return `<td class="dim">${from + i + 1}</td>`;
+        case 'no': return `<td class="two vno"><b>${noLk(b)}</b><small>${dsh(b.prod)}</small></td>`;
+        case 'ben': return `<td class="party"><b>${h(b.ben || '–')}</b><small>${h(b.grp)}${b.tender ? ' · ' + h(b.tender) : ''}</small></td>`;
+        case 'comp': return `<td class="co">${dsh(b.comp)}</td>`;
+        case 'type': return `<td>${dsh(b.type)}</td>`;
+        case 'amt': return `<td class="num due">${inr(b.amt)}</td>`;
+        case 'iss': return `<td class="nw">${fD(b.iss) || '<span class="dim">–</span>'}</td>`;
+        case 'exp': return `<td class="nw"><b class="bexp">${fD(b.exp) || '–'}</b></td>`;
+        case 'days': return `<td class="num">${daysChip(b)}</td>`;
+        case 'alert': return `<td>${alertCell(b)}</td>`;
+        case 'claim': return `<td class="nw">${fD(b.claim) || '<span class="dim">–</span>'}</td>`;
+        case 'mail': return `<td>${b.mail ? yes('On file') : no('Missing')}</td>`;
+        case 'rmail': return `<td>${b.rmail ? yes(sentTxt(b.rmail, true)) : no('Not sent')}</td>`;
+        case 'recv': return `<td class="nw">${fD(b.recv) || '<span class="dim">–</span>'}</td>`;
+        case 'st': return `<td>${stChip(b.st, c.alert)}</td>`;
+        case 'pdf': return `<td>${b.pdf ? `<a class="bpdf" href="${h(b.pdf)}" target="_blank" rel="noopener noreferrer" title="Open the BG PDF (new tab)">${ic('file', 13, 2.2)}PDF</a>` : no('Not uploaded')}</td>`;
+      }
+      return '<td></td>';
+    };
+    const has = k => cols.indexOf(k) >= 0;
+    const cards = '<div class="bgcards">' + rows.map(b => {
+      const x = [];
+      if (has('alert') && isAct(b)) x.push(`<span>${c.alert}-day alert${b.alert ? yes(sentTxt(b.alert, true)) : b.st === 'EXP30' ? no('Not sent') : ` <span class="dim">goes ${fDs(addD(b.exp || c.today, -c.alert))}</span>`}</span>`);
+      if (has('rmail')) x.push(`<span>Return mail${b.rmail ? yes(sentTxt(b.rmail, true)) : no('Not sent')}</span>`);
+      if (has('mail') && !b.mail) x.push(`<span>Officer email${no('Missing')}</span>`);
+      if (has('pdf') && !b.pdf) x.push(`<span>${no('BG PDF not uploaded')}</span>`);
+      return `<div class="bgc"><div class="bgc-h"><b>${noLk(b)}</b>${stChip(b.st, c.alert)}</div><div class="bgc-n">${h(b.ben || '–')}</div><div class="bgc-s">${b.comp ? h(b.comp) : 'company –'} · ${b.type ? h(b.type) : 'type –'} · ${h(b.prod || '–')}</div>` +
+        `<div class="bgc-f"><span class="bgc-v">${fL(b.amt)}</span><span class="bgc-d">Expiry <b>${fD(b.exp) || '–'}</b></span>${daysChip(b)}</div>${x.length ? `<div class="bgc-x">${x.join('')}</div>` : ''}</div>`;
+    }).join('') + '</div>';
+    return `<div class="tw bgtw"><table class="reg bgt"><thead><tr>${cols.map(k => head[k]).join('')}</tr></thead><tbody>` +
+      rows.map((b, i) => `<tr>${cols.map(k => cell(k, b, i)).join('')}</tr>`).join('') + '</tbody></table></div>' + cards;
+  }
+  function pager(N, size, pg) {
+    if (!size || N <= size) return `<div class="ospgr"><span>Showing all ${N}</span></div>`;
+    const pages = Math.ceil(N / size), p = Math.min(pg, pages - 1), from = p * size;
+    return `<div class="ospgr"><span>Showing ${from + 1}–${Math.min(N, from + size)} of ${N} · page ${p + 1} of ${pages}</span><span class="ospgb"><button type="button" class="btn ghost rp" data-bgpg="-1"${p ? '' : ' disabled'}>${ic('chevL', 15, 2.4)}Prev</button>` +
+      `<button type="button" class="btn ghost rp" data-bgpg="1"${p < pages - 1 ? '' : ' disabled'}>Next${ic('chevR', 15, 2.4)}</button></span></div>`;
+  }
+  const slice = (l, st) => { const size = st.size || l.length || 1, pages = Math.max(1, Math.ceil(l.length / size)), pg = Math.min(st.pg, pages - 1); return { rows: l.slice(pg * size, pg * size + size), from: pg * size, pg }; };
+  function rbar(c, holder, sorts, cur) {
+    return `<div class="rbar"><label class="search">${ic('search', 16)}<input type="search" data-bgq="1" value="${h(c.st.q)}" placeholder="${holder}" aria-label="Search" autocomplete="off"></label><div class="rctl">` +
+      `<label class="btn ghost rsz">${ic('sort', 15)}<select data-bgsort="1" aria-label="Sort">${sorts.map(s => `<option value="${s[0]}"${cur === s[0] ? ' selected' : ''}>${s[1]}</option>`).join('')}</select></label>` +
+      `<label class="btn ghost rsz">Rows <select data-bgsize="1" aria-label="Rows">${SIZES.map(n => `<option value="${n}"${c.st.size === n ? ' selected' : ''}>${n || 'All'}</option>`).join('')}</select></label></div></div>`;
+  }
+  function rtabs(tabs, attr, cur, note) {
+    return `<div class="rtop"><div class="rtabs" role="group" aria-label="Show">` + tabs.map(t => { const on = t.k === cur;
+      return `<button type="button" class="rtab rp${on ? ' on' : ''}" ${attr}="${t.k}" aria-pressed="${on}" style="--c:${t.c};--c2:${t.c2}"><i></i>${t.lab}<em>${t.n}</em></button>`; }).join('') + `</div><span class="rnote">${note}</span></div>`;
+  }
+  function hbCard(c, cls, title, sub, groups, nameOf, subOf, valOf, pctOf, attr) {
+    const mx = Math.max.apply(null, groups.map(g => g.A.v).concat([1]));
+    const rows = groups.map((g, i) => {
+      const click = attr && !g.rest ? ` ${attr}="${h(g.key != null ? g.key : g.k)}" role="button" tabindex="0" title="${h(nameOf(g))}: show these BGs in the BG Register"` : '';
+      return `<div class="hbr${click ? ' rp' : ' osoff'} os"${click}><span class="hbk">${g.rest ? '–' : i + 1}</span><span class="hbn"><span class="nm">${h(nameOf(g))}</span><span class="bsub">${subOf(g)}</span></span><span class="hbt" style="background:none">` +
+        `${stackBar(g.A, mx)}</span><span class="hbv">${fL(valOf(g))}</span><span class="hbp">${pctOf(g)}</span></div>`;
+    }).join('');
+    return card(cls, title, sub, `<div class="hb cl">${rows}</div>` + stLegend(true, c.alert));
+  }
+  function monthChart(c, l, hgt) {
+    const ms = months(c.today);
+    const v = ms.map(m => r2(sum(l.filter(b => isAct(b) && b.exp.slice(0, 7) === m.key))));
+    return chartBox(hgt, { label: 'Active BGs by expiry month', cats: ms.map(m => m.lab), keys: ms.map(m => m.key), top: v.map(x => x > 0 ? lak(x) : ''),
+      series: [{ name: c.bank + ' BGs', color: MODC.c, vals: v }], click: 1 });
+  }
+  function statusCard(c, cls, A) {
+    const t = A.v;
+    const tall = t > EPS ? '<div class="tall">' + SK.map(k => { const v = A.st[k].v; return v > EPS ? `<span style="width:${wpc(v, t)}%;background:${ST[k].c}">${v / t > 0.09 ? pct(v, t).replace('.0%', '%') : ''}</span>` : ''; }).join('') + '</div>' : '';
+    const rows = SK.map(k => { const s = A.st[k], go = s.n > 0;
+      return `<div class="mixr${go ? ' rp' : ' osoff'}"${go ? ` data-bgst="${k}" role="button" tabindex="0" title="${h(stLabel(k, c.alert))}: show these BGs"` : ''}><i style="background:${ST[k].c}"></i><span>${stLabel(k, c.alert)} <span class="osdim">· ${nB(s.n)}</span></span><span class="mv">${fL(s.v)}</span><span class="mp">${pct(s.v, t)}</span></div>`; }).join('');
+    return card(cls, 'BGs by status', `All ${A.n} BGs · click a status for its BGs`, tall + `<div class="mixl">${rows}</div><div class="osnote">${ic('info', 13)}Not back yet (expired + return requested): <b>${fL(A.pend.v)}</b> · ${nB(A.pend.n)}</div>`);
+  }
+  function grpTopCard(c, cls, l, A) {
+    const G = by(l, 'grp').sort((a, b) => b.A.v - a.A.v || cmpS(a.k, b.k));
+    const top = G.slice(0, 3), rest = G.slice(3);
+    if (rest.length) { let rl = []; rest.forEach(g => { rl = rl.concat(g.l); }); top.push({ k: rest.length + (rest.length === 1 ? ' other group' : ' other groups'), l: rl, A: agg(rl), rest: true }); }
+    return hbCard(c, cls, 'By beneficiary group', 'Top 3 groups and the rest · all BGs split by status · click a group for its BGs', top, g => g.k, g => nB(g.A.n) + ' · ' + g.A.act.n + ' active',
+      g => g.A.v, g => pct(g.A.v, A.v), 'data-bgg');
+  }
+  function compCard(c, cls, l, A) {
+    const G = by(l, 'comp').sort((a, b) => (a.k === '') - (b.k === '') || b.A.v - a.A.v || cmpS(a.k, b.k)).map(g => Object.assign(g, { key: g.k || '-' }));
+    return hbCard(c, cls, 'By company', 'Company column of the register · split by status · click a company for its BGs', G, g => g.k || 'Not entered', g => nB(g.A.n) + ' · ' + g.A.pend.n + ' not back',
+      g => g.A.v, g => pct(g.A.v, A.v), 'data-bgc');
+  }
+
+  
+  function pgDash(c) {
+    const P = PAGES[0], L = filter(c.st, c.list, 'dash'), A = agg(L);
+    const in30 = L.filter(b => isAct(b) && b.dte != null && b.dte <= c.alert), in90 = L.filter(b => isAct(b) && b.dte != null && b.dte <= 90).sort((a, b) => a.dte - b.dte || a.id - b.id);
+    const pend = L.filter(isPend), oldest = pend.filter(b => b.dte != null).sort((a, b) => a.dte - b.dte)[0], bigB = L.slice().sort((a, b) => b.amt - a.amt)[0];
+    const noPdf = L.filter(b => !b.pdf).length, lastRet = L.filter(b => b.recv).sort((a, b) => (a.recv < b.recv ? 1 : -1))[0];
+    let x = ph(c, P, `Only ${h(c.bank)} BGs from the BG register sheet · given for our contracts · alert ${c.alert} days before expiry${asOf(c) ? ' · as on ' + asOf(c) : ''}`,
+      `<span class="chip"><span class="cdot" style="background:#F59E0B"></span>Expire in the next ${c.alert} days · <b>${fL(sum(in30))}</b> · ${nB(in30.length)}</span>`);
+    const stop = errMsg(c); if (stop) return x + stop;
+    const SA = c.A, all = c.list;
+    const seg = (k, col, icn, name, l2, foot) => {
+      const v = sum(l2), on = c.st.sg === k;
+      return `<button type="button" class="seg rp${on ? ' on' : ''}" data-bgsg="${k}" aria-pressed="${on}" style="--c:${col}"><div class="seg-h"><span class="seg-ic">${ic(icn, 16)}</span><span class="seg-n">${name}</span>${on ? `<span class="seg-ck">${ic('check', 13, 3)}</span>` : ''}</div>` +
+        `<div class="seg-v">${big(v)}</div><div class="seg-s">${nB(l2.length)} · ${k === 'ALL' ? '100%' : pct(v, SA.v)}</div><div class="seg-bar"><i style="width:${k === 'ALL' ? 100 : wpc(v, SA.v)}%"></i></div><div class="seg-f"><span>${foot}</span></div></button>`;
+    };
+    const big0 = all.slice().sort((a, b) => b.amt - a.amt)[0], act0 = all.filter(isAct), act90 = act0.filter(b => b.dte != null && b.dte <= 90), pend0 = all.filter(isPend), ret0 = all.filter(b => b.st === 'RET');
+    const lastR0 = ret0.filter(b => b.recv).sort((a, b) => (a.recv < b.recv ? 1 : -1))[0];
+    x += '<div class="segs os4">' + seg('ALL', '#334155', 'building', 'ALL ' + h(c.bank.toUpperCase()) + ' BGs', all, 'Largest BG <b>' + (big0 ? fL(big0.amt) : '–') + '</b>') +
+      seg('ACT', '#0284C7', 'shield', 'ACTIVE · LIVE + EXPIRING', act0, 'Expire in 90 days <b>' + fL(sum(act90)) + '</b>') +
+      seg('PEND', '#DC2626', 'alert', 'EXPIRED · NOT BACK YET', pend0, 'Return mail sent <b>' + SA.st.REQ.n + ' of ' + SA.pend.n + '</b>') +
+      seg('RET', '#64748B', 'checkc', 'RETURNED', ret0, 'Last received <b>' + (lastR0 ? fD(lastR0.recv) : '–') + '</b>') + '</div>';
+    x += fbar(c, ['comp', 'grp', 'type', 'mon']);
+    if (!L.length) return x + nothing('No BG matches these filters. Clear filters to see all.');
+    const pa = [0, 0, 0, 0]; pend.forEach(b => { const d = b.dte == null ? 0 : -b.dte; pa[d <= 90 ? 0 : d <= 180 ? 1 : d <= 365 ? 2 : 3] += b.amt; });
+    const mini = A.pend.v > EPS ? `<div class="osmini">${pa.map((v, i) => v > EPS ? `<span style="flex:0 0 calc(${wpc(v, A.pend.v)}% - 2px);background:${AGC[i]}"></span>` : '').join('')}</div><div class="osminil">` +
+      ['0-90 d', '91-180', '181-365', '1 yr+'].map((l2, i) => `<span><i style="background:${AGC[i]}"></i>${l2}</span>`).join('') + '</div>' : '';
+    const dots = `<div class="bgdots"><span class="tk"></span>${in30.map(b => `<i style="left:${wpc(b.dte, c.alert)}%" title="${h(b.no)} · ${b.dte} days · ${fL(b.amt)}"></i>`).join('')}<span class="l0">Today</span><span class="l1">${c.alert} days</span></div>`;
+    const c3 = [[0, 30], [31, 60], [61, 90]].map(r => sum(in90.filter(b => b.dte >= r[0] && b.dte <= r[1]))), c3m = Math.max.apply(null, c3.concat([1]));
+    const cols3 = '<div class="bgcols">' + c3.map((v, i) => `<div${i ? '' : ' class="hi"'}><b>${lak(v)}</b><i style="height:${Math.max(8, v / c3m * 100).toFixed(0)}%"></i><span>${['0–30 d', '31–60 d', '61–90 d'][i]}</span></div>`).join('') + '</div>';
+    const sent = A.st.REQ.n, notSent = A.st.EXPD.n;
+    const two = sent + notSent ? `<div class="os2b"><span style="flex:0 0 calc(${wpc(sent, sent + notSent)}% - 1px);background:#7C3AED"></span><span style="flex:1;background:#FCA5A5"></span></div><div class="os2l"><span>Mail sent <b>${sent}</b></span><span>Not sent yet <b>${notSent}</b></span></div>` : '';
+    const over1 = pend.filter(b => b.dte != null && b.dte < -365);
+    const kf = `<div class="bgkf"><span>Over 1 year</span><b>${nB(over1.length)} · ${fL(sum(over1))}</b></div>`;
+    const pdfBar = `<div class="os2b"><span style="flex:0 0 calc(${wpc(A.n - noPdf, A.n)}% - 1px);background:#0284C7"></span><span style="flex:1;background:#F59E0B"></span></div><div class="os2l"><span>Uploaded <b>${A.n - noPdf}</b></span><span>Missing <b>${noPdf}</b></span></div>`;
+    x += '<div class="kpis">' +
+      kp('EXPIRING IN ' + c.alert + ' DAYS', 'clock', big(sum(in30)), nB(in30.length) + ' · renew or plan the return', dots, 'bgw') +
+      kp('EXPIRING IN 90 DAYS', 'calendar', big(sum(in90)), nB(in90.length) + (in90[0] ? ' · next on ' + fD(in90[0].exp) : ''), cols3) +
+      kp('EXPIRED · NOT BACK YET', 'alert', big(A.pend.v), nB(A.pend.n) + ' · chase the officer for release', mini, 'bgr') +
+      kp('RETURN REQUESTED', 'send', cnt(A.st.REQ.n, 'BGs'), 'Return mail sent · ' + fL(A.st.REQ.v) + ' waiting', two) +
+      kp('OLDEST NOT BACK', 'hourglass', oldest ? cnt(-oldest.dte, 'days') : '<span class="cu">–</span>', oldest ? h(oldest.no) + ' · expired ' + fD(oldest.exp) : 'Every expired BG is back', kf) +
+      kp('BG PDF NOT UPLOADED', 'file', cnt(noPdf, 'BGs'), 'of ' + nB(A.n) + ' · ' + pct(noPdf, A.n) + ' · fill the PDF link', pdfBar) + '</div>';
+    x += `<div class="sect">CHARTS<span class="sect-h">${ic('mouse', 14)}Click any month, status, group, company or BG no. for its BGs</span></div><div class="grid">`;
+    x += card('c8', 'Expiring in the next 12 months', 'Active BGs by expiry month · value in ₹ Lacs · number on top = BG value expiring', monthChart(c, L, 300)) + statusCard(c, 'c4', A);
+    x += grpTopCard(c, 'c6', L, A) + compCard(c, 'c6', L, A);
+    x += card('c12', 'Act now: expiring in the next 90 days', 'Active BGs · renew or plan the return · soonest first · click a BG no. for its details',
+      in90.length ? actTable(c, in90, ['no', 'ben', 'comp', 'type', 'amt', 'exp', 'days', 'alert', 'mail', 'st']) : nothing('No active BG expires in the next 90 days.'));
+    return x + '</div>';
+  }
+  function pgExp(c) {
+    const P = PAGES[1], L = c.list, A = c.A;
+    const in90 = filter({ et: 'in90' }, L, 'exp'), pend = filter({ et: 'pend' }, L, 'exp'), ret = filter({ et: 'ret' }, L, 'exp');
+    let x = ph(c, P, `${h(c.bank)} BGs: what expires next, and the expired BGs still to come back from the beneficiary · alert ${c.alert} days before expiry`,
+      `<span class="chip"><span class="cdot" style="background:#DC2626"></span>Not back yet · <b>${fL(A.pend.v)}</b> · ${nB(A.pend.n)}</span>`);
+    const stop = errMsg(c); if (stop) return x + stop;
+    const op = pend.filter(b => b.dte != null)[0];
+    x += '<div class="rsum">' + rs('#E0F2FE', '#0369A1', 'shield', 'Active · ' + nB(A.act.n), fL(A.act.v)) + rs('#FEF3D7', '#B45309', 'clock', 'Expire in 90 days · ' + nB(in90.length), fL(sum(in90))) +
+      rs('#FDECEC', '#C2302F', 'alert', 'Expired, not back · ' + nB(pend.length), fL(A.pend.v)) + rs('#F1F4F8', '#475569', 'hourglass', 'Oldest not back', op ? fD(op.exp) + ' · ' + (-op.dte) + ' days' : '–') + '</div>';
+    const bk = [0, 0, 0, 0], bn = [0, 0, 0, 0], LAB = ['Expired 0–90 days', 'Expired 91–180 days', 'Expired 181–365 days', 'Expired over 1 year'];
+    pend.forEach(b => { const d = b.dte == null ? 0 : -b.dte, i = d <= 90 ? 0 : d <= 180 ? 1 : d <= 365 ? 2 : 3; bk[i] += b.amt; bn[i]++; });
+    const tall = A.pend.v > EPS ? '<div class="tall">' + bk.map((v, i) => v > EPS ? `<span style="width:${wpc(v, A.pend.v)}%;background:${AGC[i]}">${v / A.pend.v > 0.12 ? pct(v, A.pend.v).replace('.0%', '%') : ''}</span>` : '').join('') + '</div>' : '';
+    const rows = bk.map((v, i) => `<div class="mixr osoff"><i style="background:${AGC[i]}"></i><span>${LAB[i]} <span class="osdim">· ${nB(bn[i])}</span></span><span class="mv">${fL(v)}</span><span class="mp">${pct(v, A.pend.v)}</span></div>`).join('');
+    x += '<div class="grid">' + card('c8', 'Expiring in the next 12 months', 'Active BGs by expiry month · value in ₹ Lacs · number on top = BG value expiring · click a month for its BGs', monthChart(c, L, 280)) +
+      card('c4', 'Not back yet, by age', 'Expired BGs still with the beneficiary · days since expiry', tall + `<div class="mixl">${rows}</div><div class="osnote">${ic('info', 13)}Return mail sent for <b>${A.st.REQ.n} of ${A.pend.n}</b> · officer email missing for <b>${pend.filter(b => !b.mail).length}</b></div>`) + '</div>';
+    x += `<div class="sect">BG LIST<span class="sect-h">${ic('mouse', 14)}Click a BG no. for its details</span></div>`;
+    const NOTE = { in90: 'Renew or plan the return · the soonest expiry first', pend: 'Chase the officer for release · the oldest expiry first', ret: 'Back with us · the latest return first' };
+    x += '<div class="card">' + rtabs([{ k: 'in90', lab: 'Expiring in 90 days', n: in90.length, c: '#D97706', c2: '#F5B03A' }, { k: 'pend', lab: 'Expired, not back', n: pend.length, c: '#DC2626', c2: '#F87171' },
+      { k: 'ret', lab: 'Returned', n: ret.length, c: '#64748B', c2: '#94A3B8' }], 'data-bget', c.st.et, NOTE[c.st.et]);
+    const sort = EXP_SORTS.some(s => s[0] === c.st.sort) ? c.st.sort : 'due';
+    x += rbar(c, 'Search BG no., beneficiary, tender no. …', EXP_SORTS, sort);
+    const F = filter(c.st, L, 'exp'), S2 = sort === 'due' ? F : sortL(F, sort);
+    if (!S2.length) return x + nothing(c.st.q ? 'No BG matches. Clear the search.' : 'No BG here.') + '</div>';
+    const pg = slice(S2, c.st);
+    const COLS = { in90: ['no', 'ben', 'comp', 'amt', 'exp', 'days', 'alert', 'mail', 'st'], pend: ['no', 'ben', 'comp', 'amt', 'exp', 'days', 'claim', 'mail', 'rmail', 'st'], ret: ['no', 'ben', 'comp', 'amt', 'exp', 'rmail', 'recv', 'st'] };
+    return x + actTable(c, pg.rows, COLS[c.st.et], pg.from) + pager(S2.length, c.st.size, c.st.pg) + '</div>';
+  }
+  function pgAna(c) {
+    const P = PAGES[2], L = c.list, A = c.A;
+    const srt = L.slice().sort((a, b) => b.amt - a.amt), bigB = srt[0], top5 = sum(srt.slice(0, 5));
+    let x = ph(c, P, `Who holds our ${h(c.bank)} BGs, how long they run, and what is still missing in the register`,
+      A.n ? `<span class="chip"><span class="cdot"></span>Top 5 BGs · <b>${pct(top5, A.v)}</b> of all BG value</span>` : '');
+    const stop = errMsg(c); if (stop) return x + stop;
+    const tl = L.filter(b => b.ten != null), tenAvg = tl.length ? Math.round(tl.reduce((s, b) => s + b.ten, 0) / tl.length) : null;
+    const cl = L.filter(b => b.claim && b.exp), clAvg = cl.length ? Math.round(cl.reduce((s, b) => s + diffD(b.exp, b.claim), 0) / cl.length) : null;
+    x += '<div class="kpis">' + kp('AVERAGE BG AMOUNT', 'rupee', big(A.v / A.n), nB(A.n) + ' · ' + fL(A.v) + ' in all') +
+      kp('LARGEST BG', 'trophy', big(bigB.amt), h(bigB.no) + (bigB.exp ? ' · expires ' + fD(bigB.exp) : '')) +
+      kp('LARGEST BG SHARE', 'target', `<span class="cu">${pct(bigB.amt, A.v)}</span>`, 'of all BG value · ' + h(bigB.grp)) +
+      kp('TOP 5 BGs', 'layers', `<span class="cu">${pct(top5, A.v)}</span>`, 'of all BG value · ' + fL(top5)) +
+      kp('AVERAGE TENURE', 'calendar', tenAvg == null ? '<span class="cu">–</span>' : cnt(tenAvg, 'days'), tenAvg == null ? 'No issue / expiry dates' : 'Issue to expiry · about ' + (tenAvg / 365).toFixed(1) + ' years') +
+      kp('CLAIM PERIOD', 'hourglass', clAvg == null ? '<span class="cu">–</span>' : cnt(clAvg, 'days'), 'Average, expiry to claim expiry · ' + nB(L.length - L.filter(b => b.claim).length) + ' blank') + '</div>';
+    x += `<div class="sect">CHARTS<span class="sect-h">${ic('mouse', 14)}Click any group, type or company for its BGs</span></div><div class="grid">`;
+    const G = by(L, 'grp').sort((a, b) => (a.k === 'Unmapped') - (b.k === 'Unmapped') || b.A.act.v - a.A.act.v || b.A.v - a.A.v || cmpS(a.k, b.k));
+    x += hbCard(c, 'c8', 'By beneficiary group', 'Bar = all BGs by status · value = active BGs · % = share of active value', G, g => g.k,
+      g => nB(g.A.n) + ' · ' + g.A.act.n + ' active', g => g.A.act.v, g => pct(g.A.act.v, A.act.v), 'data-bgg');
+    const T = typeList(L);
+    const tall = A.v > EPS ? '<div class="tall">' + T.map(y => y.A.v > EPS ? `<span style="width:${wpc(y.A.v, A.v)}%;background:${y.c}">${y.A.v / A.v > 0.1 ? pct(y.A.v, A.v).replace('.0%', '%') : ''}</span>` : '').join('') + '</div>' : '';
+    const trows = T.map(y => `<div class="mixr rp" data-bgty="${h(y.k || '-')}" role="button" tabindex="0" title="${h(y.name)}: show these BGs"><i style="background:${y.c}"></i><span>${h(y.name)} <span class="osdim">· ${nB(y.A.n)}</span></span><span class="mv">${fL(y.A.v)}</span><span class="mp">${pct(y.A.v, A.v)}</span></div>`).join('');
+    const blankT = L.filter(b => !b.type).length;
+    const TEN = [['≤ 1 year', 0, 366], ['1–2 years', 367, 731], ['2–3 years', 732, 1096], ['Over 3 years', 1097, 1e9]].map(r => { const l2 = tl.filter(b => b.ten >= r[1] && b.ten <= r[2]); return { lab: r[0], l: l2, v: sum(l2) }; });
+    const tmx = Math.max.apply(null, TEN.map(r => r.v).concat([1]));
+    const tenRows = TEN.map(r => `<div class="mm osmm bgmm"><span class="mml">${r.lab}</span><span class="thin">${T.map(t => { const v = sum(r.l.filter(b => b.type === t.k)); return v > EPS ? `<span style="width:${wpc(v, tmx)}%;background:${t.c}"></span>` : ''; }).join('')}` +
+      `</span><span class="mmv">${fL(r.v)}<small>${nB(r.l.length)}</small></span></div>`).join('');
+    x += card('c4', 'By BG type', 'BG Type column · value and share of all BGs · click a type for its BGs', tall + `<div class="mixl">${trows}</div><div class="mmh">BY TENURE · ISSUE TO EXPIRY</div><div>${tenRows}</div>` +
+      (blankT ? `<div class="osnote">${ic('info', 13)}Type not entered for <b>${nB(blankT)}</b> · fill the BG Type column</div>` : ''));
+    const gaps = [['Company blank', L.filter(b => !b.comp).length], ['BG Type blank', blankT], ['Contract / Tender No. blank', L.filter(b => !b.tender).length],
+      ['BG PDF link blank', L.filter(b => !b.pdf).length], ['Officer email blank', L.filter(b => !b.mail).length], ['Expiry date blank', L.filter(b => !b.exp).length],
+      ['Claim expiry date blank', L.filter(b => !b.claim).length], ['Beneficiary not in Mapping tab', L.filter(b => b.grp === 'Unmapped').length]];
+    const gmx = Math.max.apply(null, gaps.map(g => g[1]).concat([1]));
+    const grows = '<div class="bgaps">' + gaps.map(g => `<div class="bgap"><span class="gi">${ic('alert', 13, 2.4)}</span><span class="gl">${g[0]}</span><span class="gb"><i style="width:${wpc(g[1], gmx)}%"></i></span><b>${g[1]}</b></div>`).join('') + '</div>';
+    const gapCard = card('c4', 'Data gaps in the register', `BGs with a blank or unknown column · of ${A.n} BGs`, grows + `<div class="osnote">${ic('info', 13)}Fill these in the BG Master tab; the ERP reads it again every 15 min</div>`);
+    const BK = [['Expired over 1 year', -1e9, -366], ['Expired 181–365 days', -365, -181], ['Expired 91–180 days', -180, -91], ['Expired 0–90 days', -90, -1], ['Due in 0–30 days', 0, 30], ['Due in 31–90 days', 31, 90], ['Due in 91–180 days', 91, 180], ['Due in 181–365 days', 181, 365], ['Due after 1 year', 366, 1e9]];
+    const CAT = ['Exp. 1 yr+', 'Exp. 181–365', 'Exp. 91–180', 'Exp. 0–90', 'Due 0–30', 'Due 31–90', 'Due 91–180', 'Due 181–365', 'Due 1 yr+'];
+    const nr = L.filter(b => b.st !== 'RET' && b.dte != null), bv = BK.map(k => nr.filter(b => b.dte >= k[1] && b.dte <= k[2]));
+    const d = { label: 'Expiry ageing of BGs not returned', cats: CAT, keys: CAT, top: bv.map(l2 => l2.length ? lak(sum(l2)) : ''),
+      series: [{ name: 'Expired, not back', color: '#DC2626', vals: bv.map((l2, i) => i < 4 ? r2(sum(l2)) : 0) }, { name: 'Due in 90 days', color: '#F59E0B', vals: bv.map((l2, i) => i === 4 || i === 5 ? r2(sum(l2)) : 0) },
+        { name: 'Due later', color: '#0284C7', vals: bv.map((l2, i) => i > 5 ? r2(sum(l2)) : 0) }] };
+    x += card('c8', 'Expiry ageing', `BG value by days to expiry · value in ₹ Lacs · ${nB(nr.length)} not returned`, chartBox(290, d),
+      '<div class="legend"><span><i style="background:#DC2626"></i>Expired, not back</span><span><i style="background:#F59E0B"></i>Due in 90 days</span><span><i style="background:#0284C7"></i>Due later</span></div>') + gapCard;
+    const BKS = by(L, 'comp').sort((a, b) => (a.k === '') - (b.k === '') || b.A.v - a.A.v || cmpS(a.k, b.k));
+    const cellNV = s => `<td class="num two"><b>${s.n}</b><small>${s.n ? fL(s.v) : '–'}</small></td>`;
+    const tb = '<div class="tw"><table class="reg bgsum"><thead><tr><th>COMPANY</th>' + SK.map(k => `<th class="num"><span class="sw" style="background:${ST[k].c}"></span>${stLabel(k, c.alert).toUpperCase()}</th>`).join('') + '<th class="num">ALL BGs</th><th class="num">ACTIVE</th></tr></thead><tbody>' +
+      BKS.map(g => `<tr><td class="party"><b class="lk" data-bgc="${h(g.k || '-')}" role="button" tabindex="0" title="Show these BGs">${h(g.k || 'Not entered')}</b></td>` + SK.map(k => cellNV(g.A.st[k])).join('') + cellNV(g.A) + cellNV(g.A.act) + '</tr>').join('') +
+      '</tbody><tfoot><tr><td><b>Total</b></td>' + SK.map(k => cellNV(A.st[k])).join('') + cellNV(A) + cellNV(A.act) + '</tr></tfoot></table></div>' +
+      `<div class="osnote bgok">${ic('checkc', 13)}Check: company total = all ${h(c.bank)} BGs · <b>${BKS.reduce((s, g) => s + g.A.n, 0)} = ${A.n}</b> · ${fL(A.v)}</div>`;
+    x += card('c12', 'Company and status', `${h(c.bank)} BGs of each company · number of BGs and BG value · click a company for its BGs`, tb);
+    return x + '</div>';
+  }
+  function pgReg(c) {
+    const P = PAGES[3], A = c.A, st = c.st;
+    let x = ph(c, P, `Every ${h(c.bank)} BG in the BG Master tab · click a BG no. for its details`, '');
+    const stop = errMsg(c); if (stop) return x + stop;
+    x += fbar(c, ['comp', 'grp', 'st', 'type', 'mon']);
+    const base = c.list.filter(b => fOk(st.f, b, ['comp', 'grp', 'st', 'type', 'mon']));
+    const nOf = k => base.filter(b => inSg(k, b)).length;
+    x += '<div class="card">' + rtabs([{ k: 'ALL', lab: 'All BGs', n: nOf('ALL'), c: '#334155', c2: '#64748B' }, { k: 'ACT', lab: 'Active', n: nOf('ACT'), c: '#0284C7', c2: '#38BDF8' },
+      { k: 'PEND', lab: 'Expired, not back', n: nOf('PEND'), c: '#DC2626', c2: '#F87171' }, { k: 'RET', lab: 'Returned', n: nOf('RET'), c: '#64748B', c2: '#94A3B8' }], 'data-bgrt', st.sg, 'In the BG Master order · the oldest issue date first');
+    const F = filter(st, c.list, 'reg'), FA = agg(F);
+    x += '<div class="rsum">' + rs('#E0F2FE', '#0369A1', 'shield', 'BGs · ' + FA.n, fL(FA.v)) + rs('#E0F2FE', '#0369A1', 'checkc', 'Active · ' + FA.act.n, fL(FA.act.v)) + rs('#FDECEC', '#C2302F', 'alert', 'Not back yet · ' + FA.pend.n, fL(FA.pend.v)) +
+      rs('#F1F4F8', '#475569', 'file', 'BG PDF uploaded', F.filter(b => b.pdf).length + ' of ' + FA.n) + '</div>';
+    const sort = REG_SORTS.some(s => s[0] === st.sort) ? st.sort : 'iss';
+    x += rbar(c, 'Search BG no., beneficiary, tender no., product …', REG_SORTS, sort);
+    if (!F.length) return x + nothing('No BG matches. Clear the search or the filters.') + '</div>';
+    const S2 = sortL(F, sort), pg = slice(S2, st);
+    return x + actTable(c, pg.rows, ['idx', 'no', 'ben', 'comp', 'type', 'amt', 'iss', 'exp', 'days', 'st', 'pdf'], pg.from) + pager(S2.length, st.size, st.pg) + '</div>';
+  }
+
+  
+  const XH = ['#', 'BG No.', 'Product', 'Beneficiary', 'Beneficiary group', 'Company', 'BG type', 'BG amount (₹)', 'Issue date', 'Expiry date', 'Days to expiry', 'Claim expiry',
+    'Status', '30-day alert', 'Officer email', 'Return mail', 'Return received', 'Contract / Tender No.', 'BG PDF', 'Remarks'];
+  function xlOf(c) {
+    const st = c.st, P = PAGES.filter(p => p.k === st.page)[0] || PAGES[0], day = fD(c.today);
+    const name = c.bank + ' BG - ' + P.name + (day ? ' - ' + day : '');
+    const f = st.f, ft = [];
+    if (st.page === 'dash' || st.page === 'reg') {
+      if (st.sg !== 'ALL') ft.push({ ACT: 'Active', PEND: 'Expired, not back', RET: 'Returned' }[st.sg]);
+      if (f.comp) ft.push('Company ' + (f.comp === '-' ? 'not entered' : f.comp)); if (f.grp) ft.push(f.grp); if (f.type) ft.push('Type ' + (f.type === '-' ? 'not entered' : f.type));
+      if (f.mon) ft.push('Expiry ' + MON[+f.mon.slice(5) - 1] + '-' + f.mon.slice(2, 4)); if (st.page === 'reg' && f.st) ft.push(stLabel(f.st, c.alert));
+    }
+    if (st.page === 'exp') ft.push({ in90: 'Expiring in 90 days', pend: 'Expired, not back', ret: 'Returned' }[st.et]);
+    if ((st.page === 'reg' || st.page === 'exp') && st.q) ft.push('search: ' + st.q);
+    const ttl = [[c.bank + ' BG · ' + P.name + ' · from the BG register sheet'], [(c.data.at ? 'Read ' + asOf(c) : '') + (ft.length ? ' · ' + ft.join(' · ') : '')], []];
+    if (st.page === 'ana') {
+      const BKS = by(c.list, 'comp').sort((a, b) => (a.k === '') - (b.k === '') || b.A.v - a.A.v || cmpS(a.k, b.k));
+      const head = ['Company'].concat([].concat.apply([], SK.map(k => [stLabel(k, c.alert), stLabel(k, c.alert) + ' (₹)'])), ['All BGs', 'All (₹)', 'Active BGs', 'Active (₹)']);
+      const row = (nm, A) => [nm].concat([].concat.apply([], SK.map(k => [A.st[k].n, A.st[k].v])), [A.n, A.v, A.act.n, A.act.v]);
+      return { name, aoa: ttl.concat([head], BKS.map(g => row(g.k || 'Not entered', g.A)), [[], row('Total', c.A)]) };
+    }
+    let L;
+    if (st.page === 'exp') { const s2 = EXP_SORTS.some(s => s[0] === st.sort) ? st.sort : 'due', F = filter(st, c.list, 'exp'); L = s2 === 'due' ? F : sortL(F, s2); }
+    else if (st.page === 'reg') L = sortL(filter(st, c.list, 'reg'), REG_SORTS.some(s => s[0] === st.sort) ? st.sort : 'iss');
+    else L = filter(st, c.list, 'dash');
+    const sentX = v => v ? (v === 'yes' ? 'Sent' : 'Sent ' + fD(v)) : '';
+    return { name, aoa: ttl.concat([XH], L.map((b, i) => [i + 1, b.no, b.prod, b.ben, b.grp, b.comp, b.type, b.amt, fD(b.iss), fD(b.exp), b.dte == null ? '' : b.dte, fD(b.claim),
+      stLabel(b.st, c.alert), sentX(b.alert), b.mail ? 'On file' : 'Missing', sentX(b.rmail), fD(b.recv), b.tender, b.pdf ? 'Uploaded' : 'Not uploaded', b.rmk]),
+      [[], ['', 'TOTAL · ' + nB(L.length), '', '', '', '', '', r2(sum(L))]]) };
+  }
+  function build(st, data, host) {
+    const c = ctx(st, data, host), pg = c.st.page;
+    const html = pg === 'exp' ? pgExp(c) : pg === 'ana' ? pgAna(c) : pg === 'reg' ? pgReg(c) : pgDash(c);
+    return { html, xl: c.data.err || !c.list.length ? null : xlOf(c) };
+  }
+  function menu(st, data, host) {
+    const c = ctx(st, data, host), A = c.A, n30 = c.list.filter(b => b.st === 'EXP30').length;
+    const sub = c.data.err ? { dash: 'The BG sheet was not read', exp: '–', ana: '–', reg: '–' } :
+      { dash: fL(A.v) + ' · ' + nB(A.n), exp: n30 + ' expire in ' + c.alert + ' days · ' + A.pend.n + ' not back', ana: 'Group · ageing · data gaps', reg: 'Every BG · search and filter' };
+    return PAGES.map(p => ({ k: p.k, name: p.name, ic: p.ic, icc: p.icc, sub: sub[p.k], n: c.data.err ? null : p.k === 'exp' ? n30 : p.k === 'reg' ? A.n : null, bad: p.k === 'exp', on: c.st.page === p.k }));
+  }
+  function strip(st, data, host) {
+    const c = ctx(st, data, host);
+    return `<span>${h(c.bank.toUpperCase())} BGs ONLY · ALL VALUES IN ₹ LACS (L)</span><span class="dates"><span>BG register read at <b>${asOf(c) || '–'}</b></span><span>Updates every <b>15 min</b></span></span><span>ALERT ${c.alert} DAYS BEFORE EXPIRY</span>`;
+  }
+
+  
+  function popHtml(c, bno) {
+    const b = c.list.filter(x => x.no === bno)[0]; if (!b) return '';
+    const s = ST[b.st] || ST.LIVE, T = c.today;
+    const top = `<div class="mtop"><div class="mk">${ic('shield', 14)}BANK GUARANTEE</div><h2 id="bgPopT">${h(b.no)} <span class="bpst ${s.cls}">${ic(s.ic, 13, 2.4)}${stLabel(b.st, c.alert)}</span></h2>` +
+      `<p>${h(c.bank)} · for ${h(b.ben || '–')} · ${b.type ? h(b.type) : 'type not entered'} · company ${b.comp ? h(b.comp) : 'not entered'}</p>` +
+      `<button type="button" class="mclose rp" data-bgpx="1" aria-label="Close">${ic('x', 18, 2.4)}</button></div>`;
+    const dl = b.dte == null ? '–' : b.dte < 0 ? (-b.dte) + (b.dte === -1 ? ' day ago' : ' days ago') : b.dte + (b.dte === 1 ? ' day' : ' days');
+    const sts = [['BG AMOUNT', fL(b.amt)], ['ISSUE DATE', fD(b.iss) || '–'], ['EXPIRY DATE', fD(b.exp) || '–'], [b.dte != null && b.dte < 0 ? 'EXPIRED' : 'DAYS LEFT', b.st === 'RET' ? 'Returned' : dl, b.st !== 'RET' && b.dte != null && b.dte <= c.alert ? 'bad' : ''], ['CLAIM EXPIRY', fD(b.claim) || '–']];
+    const stats = `<div class="mstats">${sts.map((x, j) => `<div class="mst" style="--d:${j * 50}ms"><div>${x[0]}</div><b${x[2] ? ` class="${x[2]}"` : ''}>${x[1]}</b></div>`).join('')}</div>`;
+    let tl = '';
+    if (b.iss && b.exp && b.iss <= b.exp) {
+      const pts = [{ k: 'a', lab: 'ISSUED', d: b.iss, o: 0 }, { k: 'e', lab: 'EXPIRY', d: b.exp, o: 2 }, { k: 't', lab: 'TODAY', d: T, o: 1 }];
+      if (b.claim && b.claim !== b.exp) pts.push({ k: 'c', lab: 'CLAIM ENDS', d: b.claim, o: 3 });
+      pts.sort((p, q) => (p.d < q.d ? -1 : p.d > q.d ? 1 : p.o - q.o));
+      const N = pts.length; let segs = '';
+      for (let j = 0; j < N - 1; j++) {
+        const p0 = pts[j], p1 = pts[j + 1], past = p1.d <= T, afterExp = p0.d >= b.exp && p0.k !== 'a';
+        const kind = past ? (afterExp ? (b.st === 'RET' ? 'gone' : 'over') : 'done') : (afterExp ? 'claim' : (b.dte != null && b.dte <= c.alert ? 'soon' : 'left'));
+        segs += `<span class="sg ${kind}" style="left:${(j / (N - 1) * 100).toFixed(2)}%;width:${(100 / (N - 1)).toFixed(2)}%"><em>${dur(diffD(p0.d, p1.d))}</em></span>`;
+      }
+      tl = `<h4>Timeline</h4><div class="btl"><div class="btw">${segs}${pts.map((p, i) => {
+        const dk = p.k === 'e' ? (b.st === 'RET' ? ' gone' : b.dte < 0 ? ' over' : b.dte <= c.alert ? ' soon' : '') : '';
+        return `<div class="pt ${p.k}${dk}" style="left:${(i / (N - 1) * 100).toFixed(2)}%"><span class="pl">${p.lab}</span><span class="pd"></span><span class="pv">${fD(p.d)}</span></div>`; }).join('')}</div></div>`;
+    }
+    const row = (k, v) => `<div>${k}</div><div>${v}</div>`, ne = t => `<span class="dim">${t || 'Not entered'}</span>`;
+    const left = `<div>${tl}<h4>Beneficiary and contract</h4><div class="bdl">${row('Beneficiary', `<b>${h(b.ben || '–')}</b>`)}${row('Beneficiary group', h(b.grp))}${row('Company', b.comp ? h(b.comp) : ne())}` +
+      row('Contract / Tender No.', b.tender ? h(b.tender) : no('Not entered')) + row('Tender date', fD(b.tdate) || ne()) + row('Product', b.prod ? h(b.prod) : ne()) + row('BG type', b.type ? h(typeName(b.type)) : ne()) +
+      (b.detail ? row('Contract detail', h(b.detail)) : '') + '</div></div>';
+    const alertTxt = b.alert ? yes(sentTxt(b.alert)) : b.st === 'EXP30' ? no('Not sent') : b.exp && isAct(b) ? `<span class="dim">Goes on ${fD(addD(b.exp, -c.alert))}</span>` : '<span class="dim">–</span>';
+    const paper = (u, icn, lab) => u ? `<a class="ok" href="${h(u)}" target="_blank" rel="noopener noreferrer" title="Open ${lab} (new tab)">${ic(icn, 14)}${lab}</a>` : `<span class="no">${ic(icn, 14)}${lab}</span>`;
+    const right = `<div><h4>Alerts and return</h4><div class="bdl">${row(c.alert + '-day alert mail', alertTxt)}${row('Officer email', b.mail ? yes('On file') : no('Missing'))}` +
+      row('Return mail to officer', b.rmail ? yes(sentTxt(b.rmail)) : b.dte != null && b.dte < 0 && b.st !== 'RET' ? no('Not sent yet') : '<span class="dim">After expiry</span>') + row('Return received', b.recv ? yes(fD(b.recv)) : b.st === 'RET' ? yes('Yes') : '<span class="dim">–</span>') + '</div>' +
+      `<h4>Papers</h4><div class="bpap">${paper(b.pdf, 'file', 'BG PDF')}${paper(b.pod, 'truck', 'POD')}${paper(b.track, 'truck', 'Tracking')}${paper(b.amd, 'fileMinus', 'Amendment')}` +
+      (b.amdt ? paper(b.amdt, 'truck', 'Amendment tracking') : '') + (b.amdp ? paper(b.amdp, 'truck', 'Amendment POD') : '') + paper(b.rdoc, 'receipt', 'Return receiving doc') + '</div>' +
+      `<h4 class="osph">Remarks</h4><div class="brmk">${b.rmk ? h(b.rmk) : '<span class="dim">No remarks</span>'}</div></div>`;
+    const go = !!c.host.onState;
+    const pdfBtn = b.pdf ? `<a class="btn pri rp" href="${h(b.pdf)}" target="_blank" rel="noopener noreferrer" title="Open the BG PDF (new tab)">${ic('file', 15)}<span>Open BG PDF</span></a>`
+      : `<button type="button" class="btn pri rp" disabled title="No BG PDF link in the BG Master tab">${ic('file', 15)}<span>Open BG PDF</span></button>`;
+    const foot = `<div class="mhint"><span>${ic('info', 14)} Read only · from the BG Master tab of the BG register sheet</span><div class="mbtns">${go ? `<button type="button" class="btn ghost rp" data-bgpreg="1">${ic('list', 15)}<span>Show in BG Register</span></button>` : ''}${pdfBtn}</div></div>`;
+    return top + stats + `<div class="mbody">${left}${right}</div>` + foot;
+  }
+  let POP = null;                                                      
+  function popDraw(quiet) {
+    if (!POP) return;
+    if (!POP.root.isConnected) { popClose(); return; }
+    const c = ctx(POP.host.state(), POP.host.data() || {}, POP.host), html = popHtml(c, POP.no);
+    if (!html) { popClose(); return; }                                
+    const old = POP.el.querySelector('.mbox'), y = quiet && old ? old.scrollTop : 0;
+    POP.el.classList.toggle('osq', !!quiet);
+    POP.el.innerHTML = `<div class="mback" data-bgpx="1"></div><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="bgPopT">${html}</div>`;
+    const box = POP.el.querySelector('.mbox');
+    if (quiet) box.scrollTop = y;
+    else { const x = POP.el.querySelector('.mclose'); if (x) try { x.focus({ preventScroll: true }); } catch (e) { x.focus(); } }
+  }
+  function popClose() {
+    if (!POP) return;
+    const p = POP; POP = null;
+    clearInterval(p.tm); p.el.hidden = true; p.el.innerHTML = '';
+    document.documentElement.classList.remove('ospopen');
+    if (p.back && p.back.isConnected && p.back.focus) try { p.back.focus({ preventScroll: true }); } catch (e) {   }
+  }
+  function popWire(el) {
+    el.addEventListener('click', e => {
+      const t = POP && e.target && e.target.closest ? e.target.closest('[data-bgpx],[data-bgpreg]') : null;
+      if (!t || !el.contains(t)) return;
+      if (t.hasAttribute('data-bgpx')) return popClose();
+      const host = POP.host, bno = POP.no; if (!host.onState) return;
+      const s = fix(host.state()); s.page = 'reg'; s.sg = 'ALL'; s.f = {}; s.q = bno; s.pg = 0;
+      popClose(); host.onState(s, 'nav');
+    });
+  }
+   
+  function popOpen(root, host, bno) {
+    if (typeof document === 'undefined') return;
+    if (POP) popClose();
+    let el = document.getElementById('bgPop');
+    if (!el) { el = document.createElement('div'); el.id = 'bgPop'; el.className = 'osv ospw bgv bgpw'; el.hidden = true; document.body.appendChild(el); popWire(el); }
+    POP = { root, host, no: String(bno), el, back: document.activeElement, tm: 0 };
+    el.hidden = false;
+    document.documentElement.classList.add('ospopen');
+    POP.tm = setInterval(() => { if (POP && (!POP.root.isConnected || !POP.root.firstElementChild || !POP.root.getClientRects().length)) popClose(); }, 700);
+    popDraw(false);
+  }
+  if (typeof document !== 'undefined' && document.addEventListener) {
+    document.addEventListener('keydown', e => { if (POP && e.key === 'Escape') { e.preventDefault(); popClose(); } });
+  }
+
+  
+  function nice(mx) { if (!(mx > 0)) return 1; const p = Math.pow(10, Math.floor(Math.log10(mx))), m = mx / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p; }
+  const decs = s => s >= 1 ? 0 : s >= 0.1 ? 1 : 2;
+  function colChart(el, d) {
+    const W = el.clientWidth, n = (d.cats || []).length; if (!W) return;
+    const H = el.clientHeight || 300, Lm = 46, Rm = 10, Tm = 26, Bm = 30, base = H - Bm, ih = base - Tm;
+    const tot = d.cats.map((_, i) => d.series.reduce((s, x) => s + (+x.vals[i] || 0), 0) / 1e5), mx = Math.max.apply(null, tot.concat([0]));
+    if (!n || !(mx > 0)) { el.innerHTML = nothing('No active BG expires in these months.'); return; }
+    const step = nice(mx * 1.08 / 4), top = Math.ceil(mx * 1.08 / step) * step, y = v => base - v / top * ih, band = (W - Lm - Rm) / n, bw = Math.min(46, band * 0.52), narrow = band < 56;
+    let g = '';
+    for (let k = 0; k * step <= top + 1e-9; k++) { const yy = y(k * step); g += `<line x1="${Lm}" x2="${W - Rm}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${k ? '#EDF1F6' : '#C3CCD8'}"/><text class="ax" x="${Lm - 10}" y="${(yy + 4).toFixed(1)}" text-anchor="end">${(k * step).toFixed(decs(step))}</text>`; }
+    d.cats.forEach((cat, i) => {
+      const x = Lm + band * i + (band - bw) / 2; let acc = 0, bars = '';
+      const segs = d.series.map(s => ({ v: (+s.vals[i] || 0) / 1e5, c: s.color })).filter(s => s.v > 0);
+      segs.forEach((s, j) => {
+        const y0 = y(acc), y1 = y(acc + s.v), last = j === segs.length - 1, gap = j > 0 ? 2 : 0, hh = Math.max(0, y0 - y1 - gap), r = last ? Math.min(4, hh) : 0, yt = y0 - gap - hh;
+        bars += r ? `<path d="M${x.toFixed(1)},${(y0 - gap).toFixed(1)} V${(yt + r).toFixed(1)} Q${x.toFixed(1)},${yt.toFixed(1)} ${(x + r).toFixed(1)},${yt.toFixed(1)} H${(x + bw - r).toFixed(1)} Q${(x + bw).toFixed(1)},${yt.toFixed(1)} ${(x + bw).toFixed(1)},${(yt + r).toFixed(1)} V${(y0 - gap).toFixed(1)} Z" fill="${s.c}"/>`
+          : `<rect x="${x.toFixed(1)}" y="${yt.toFixed(1)}" width="${bw.toFixed(1)}" height="${hh.toFixed(1)}" fill="${s.c}"/>`;
+        acc += s.v;
+      });
+      const tl = d.top && d.top[i] ? (narrow ? d.top[i] : '₹ ' + d.top[i]) : '';
+      const tip = cat + ': ' + d.series.map(s => s.name + ' ' + fL(+s.vals[i] || 0)).join(' · ');
+      const go = d.click && acc > 0;
+      g += `<g${go ? ` class="osclk" data-bgm="${h(d.keys[i])}" role="button" tabindex="0" aria-label="${h(tip)}: show these BGs"` : ''}><title>${h(tip)}</title><rect x="${(Lm + band * i).toFixed(1)}" y="${Tm}" width="${band.toFixed(1)}" height="${ih}" fill="transparent"/>${bars}` +
+        (tl ? `<text x="${(x + bw / 2).toFixed(1)}" y="${(y(acc) - 7).toFixed(1)}" text-anchor="middle" class="ostop" style="font-size:${narrow ? 10 : 11}px">${h(tl)}</text>` : '') +
+        `<text class="ax" x="${(x + bw / 2).toFixed(1)}" y="${H - 9}" text-anchor="middle">${h(narrow ? cat.slice(0, 3) : cat)}</text></g>`;
+    });
+    el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${h(d.label || 'Chart')}">${g}</svg>`;
+  }
+  function draw(rootEl) {
+    if (!rootEl || !rootEl.querySelectorAll) return;
+    Array.prototype.forEach.call(rootEl.querySelectorAll('[data-bgchart]'), el => {
+      let d = null; try { d = JSON.parse(el.getAttribute('data-bgd') || 'null'); } catch (e) { d = null; }
+      if (d) colChart(el, d);
+    });
+  }
+
+  
+  let FOCUS = null;
+  function wire(rootEl, host) {
+    if (!rootEl || rootEl.__bgWired) return; rootEl.__bgWired = 1;
+    const S = () => fix(host.state()), go = (s, why) => host.onState(s, why);
+    let qt = 0;
+    const SEL = '[data-bgpop],[data-bgsg],[data-bgrt],[data-bget],[data-bgst],[data-bgg],[data-bgc],[data-bgty],[data-bgm],[data-bgclr],[data-bgpg],[data-bgxp],[data-bgpage]';
+    const toReg = (s, f, keepSg) => { const merge = s.page === 'dash' || s.page === 'reg'; s.f = merge ? Object.assign({}, s.f, f) : f; if (!keepSg || !merge) s.sg = 'ALL'; s.page = 'reg'; s.q = ''; s.pg = 0; return go(s, 'nav'); };
+    rootEl.addEventListener('click', e => {
+      const t = e.target && e.target.closest ? e.target.closest(SEL) : null;
+      if (!t || !rootEl.contains(t) || t.disabled) return;
+      const a = n => t.getAttribute(n);
+      if (t.hasAttribute('data-bgpop')) return popOpen(rootEl, host, a('data-bgpop'));
+      const s = S();
+      if (t.hasAttribute('data-bgpage')) { s.page = a('data-bgpage'); s.pg = 0; return go(s, 'nav'); }
+      if (t.hasAttribute('data-bgsg') || t.hasAttribute('data-bgrt')) { s.sg = a('data-bgsg') || a('data-bgrt'); s.pg = 0; return go(s, 'seg'); }
+      if (t.hasAttribute('data-bget')) { s.et = a('data-bget'); s.pg = 0; return go(s, 'tab'); }
+      if (t.hasAttribute('data-bgst')) { const f = Object.assign({}, s.page === 'dash' ? s.f : {}, { st: a('data-bgst') }); s.f = f; s.sg = 'ALL'; s.page = 'reg'; s.q = ''; s.pg = 0; return go(s, 'nav'); }
+      if (t.hasAttribute('data-bgg')) return toReg(s, { grp: a('data-bgg') }, true);
+      if (t.hasAttribute('data-bgc')) return toReg(s, { comp: a('data-bgc') }, true);
+      if (t.hasAttribute('data-bgty')) return toReg(s, { type: a('data-bgty') }, true);
+      if (t.hasAttribute('data-bgm')) return toReg(s, { mon: a('data-bgm') }, true);
+      if (t.hasAttribute('data-bgclr')) { s.f = {}; s.pg = 0; return go(s, 'f'); }
+      if (t.hasAttribute('data-bgpg')) { s.pg = Math.max(0, s.pg + (+a('data-bgpg') || 0)); return go(s, 'pg'); }
+      if (t.hasAttribute('data-bgxp')) { const r = build(s, host.data(), host).xl; if (r && host.exportRows) host.exportRows(r.name, r.aoa); }
+    });
+    rootEl.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const t = e.target;
+      if (!t || !t.matches || t.matches('button,input,select,a') || !t.matches(SEL)) return;
+      e.preventDefault(); e.stopPropagation();   
+      if (typeof t.click === 'function') t.click(); else t.dispatchEvent(new MouseEvent('click', { bubbles: true }));   
+    });
+    rootEl.addEventListener('change', e => {
+      const t = e.target; if (!t || !t.matches) return;
+      const s = S();
+      if (t.matches('select[data-bgf]')) { const k = t.getAttribute('data-bgf'); if (t.value === '*') delete s.f[k]; else s.f[k] = t.value; s.pg = 0; return go(s, 'f'); }
+      if (t.matches('select[data-bgsort]')) { s.sort = t.value; s.pg = 0; return go(s, 'sort'); }
+      if (t.matches('select[data-bgsize]')) { s.size = +t.value || 0; s.pg = 0; return go(s, 'size'); }
+    });
+    rootEl.addEventListener('input', e => {
+      const t = e.target; if (!t || !t.matches || !t.matches('input[data-bgq]')) return;
+      clearTimeout(qt);
+      qt = setTimeout(() => { const s = S(); s.q = t.value; s.pg = 0; FOCUS = t.selectionStart == null ? t.value.length : t.selectionStart; go(s, 'q'); }, 250);
+    });
+  }
+   
+  function render(rootEl, st, data, host) {
+    if (!rootEl) return;
+    if (rootEl.classList) { rootEl.classList.add('osv'); rootEl.classList.add('bgv'); }
+    rootEl.innerHTML = build(st, data, host).html;
+    wire(rootEl, host);
+    draw(rootEl);
+    if (FOCUS != null) { const i = rootEl.querySelector('input[data-bgq]'); if (i) { i.focus(); try { i.setSelectionRange(FOCUS, FOCUS); } catch (e) {   } } FOCUS = null; }
+    if (POP && POP.root === rootEl) popDraw(true);
+  }
+
+  const BGV = {
+    VER: '1.0.0', PAGES: PAGES.map(p => Object.assign({}, p)), COLOR: MODC, ST, ICONS: IC, ic, esc: h, stLabel,
+    parse, load, fix, filter, agg, total, modName, menu, strip, build, render, wire, draw, months,
+    page: (st, data, host) => build(st, data, host).html, table: (st, data, host) => build(st, data, host).xl,
+    popup: (st, data, host, bno) => popHtml(ctx(st, data || {}, host || {}), bno),
+    popOpen, closePop: () => popClose(), popIsOpen: () => !!POP, fL, fD, inr, iso
+  };
+  root.BGV = BGV;
+  if (typeof module !== 'undefined' && module.exports) module.exports = BGV;
+})(typeof window !== 'undefined' ? window : this);
+</script>
 <script>'NGB-ERP part ui';
  
 (function () {
 'use strict';
-const APP_VER = 'v11.10 · 18-Dec-2026';
+const APP_VER = 'v11.11 · 19-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -5516,6 +6405,15 @@ const AD = (o => ({ on: !!(o && o.on) && !OS.on, see: false, st: o && o.st && ty
   sort: String(o.st.sort || 'big'), size: [30, 60, 0].indexOf(o.st.size) >= 0 ? o.st.size : 30 } : {}, data: null, raw: '', at: 0, load: false, err: '', seq: 0, ls: 'load',
   lt: 'Reading Advance from Google Sheets…' }))(store.get('ngb_erp_adv'));
 const adOn = () => AD_OK && AD.on && AD.see && !osOn();
+
+
+
+
+const BG_OK = typeof BGV !== 'undefined' && !!BGV.render;
+const BG = (o => ({ on: !!(o && o.on) && !OS.on && !AD.on, see: false, bank: '', st: o && o.st && typeof o.st === 'object' ? { page: String(o.st.page || 'dash'),
+  sg: String(o.st.sg || 'ALL'), et: String(o.st.et || 'pend'), sort: String(o.st.sort || ''), size: [15, 30, 0].indexOf(o.st.size) >= 0 ? o.st.size : 15 } : {}, data: null,
+  raw: '', at: 0, load: false, err: '', seq: 0, ls: 'load', lt: 'Reading the BG register from Google Sheets…' }))(store.get('ngb_erp_bg'));
+const bgOn = () => BG_OK && BG.on && BG.see && !osOn() && !adOn();
 const GAS = !!(window.google && google.script && google.script.run);
 let RAW = null, MODEL = null, CAN_EDIT = false, TGT_ERR = '', KC = {};
 let PRJ = { on: false, none: {} };   
@@ -5776,8 +6674,8 @@ function renderTop() {
   <div class="hr">${isViewer() ? (USER ? `<div class="v9who${isUser() ? ' usr' : ''}" title="${esc(USER.email)}"><span class="v9av">${esc(initials(USER.name))}</span><span class="v9wt"><b>${esc(USER.name)}</b><small>${isUser() ? 'Sub user · ' : ''}${esc(USER.desig ||
       USER.email)}</small></span>${prjChip()}</div>` : '')
     : `${admSetLink() ? `<a class="v9btn rp" id="setBtn" href="${esc(admSetLink())}" target="_blank" rel="noopener" title="All Company ERP Setting sheet: users, share mails, activity log, user manage">${ic('sliders', 16, 2.2)}<span class="v9bt">Settings</span></a>` :
-        ''}${admPill()}`}<div class="live" id="live" data-s="${osOn() ? OS.ls : adOn() ? AD.ls : LIVE.s}"><i></i><span id="liveT">${esc(osOn() ? OS.lt : adOn() ? AD.lt : LIVE.t)}</span></div><button type="button" class="refresh rp${(osOn() ? OS.load : adOn() ? AD.load : LOAD[S.co]) ? ' busy' : ''}" id="refresh"${GAS ? '' :
-        ' disabled'} title="${osOn() ? 'Read Outstanding again from Google Sheets' : adOn() ? 'Read Advance again from Google Sheets' : 'Read ' + esc(coNick(S.co)) + ' again from Google Sheets'}">${ic('refresh', 16, 2.4)}<span class="rft">Refresh</span></button>${bellHtml()}${isViewer() || admOn() ? `<button type="button" class="v9btn rp" id="signOut" title="Sign out of the ERP">${ic('logout', 16,
+        ''}${admPill()}`}<div class="live" id="live" data-s="${osOn() ? OS.ls : adOn() ? AD.ls : bgOn() ? BG.ls : LIVE.s}"><i></i><span id="liveT">${esc(osOn() ? OS.lt : adOn() ? AD.lt : bgOn() ? BG.lt : LIVE.t)}</span></div><button type="button" class="refresh rp${(osOn() ? OS.load : adOn() ? AD.load : bgOn() ? BG.load : LOAD[S.co]) ? ' busy' : ''}" id="refresh"${GAS ? '' :
+        ' disabled'} title="${osOn() ? 'Read Outstanding again from Google Sheets' : adOn() ? 'Read Advance again from Google Sheets' : bgOn() ? 'Read the BG register again from Google Sheets' : 'Read ' + esc(coNick(S.co)) + ' again from Google Sheets'}">${ic('refresh', 16, 2.4)}<span class="rft">Refresh</span></button>${bellHtml()}${isViewer() || admOn() ? `<button type="button" class="v9btn rp" id="signOut" title="Sign out of the ERP">${ic('logout', 16,
         2.2)}<span class="v9bt">Sign out</span></button>${idleHtml()}` : ''}</div>`;
   $('#top').classList.toggle('vw', isViewer());
   $('#top').classList.toggle('aw', admOn());    
@@ -5787,6 +6685,7 @@ function setLive(s, t) {
   LIVE.s = s; LIVE.t = t;
   if (osOn()) { osLive(); return; }   
   if (adOn()) { adLive(); return; }   
+  if (bgOn()) { bgLive(); return; }   
   const el = $('#live'); if (el) { el.dataset.s = s; $('#liveT').textContent = t; admPillFit(); }    
   const b = $('#refresh'); if (b) b.classList.toggle('busy', !!LOAD[S.co]);
   document.querySelectorAll('#top .cot').forEach(c => c.classList.toggle('busy', !!LOAD[c.dataset.co]));
@@ -5796,6 +6695,7 @@ function renderStrip() { renderStripParts(); NOWCLK.put(); }
 function renderStripParts() {    
   if (osOn()) { $('#strip').innerHTML = OSV.strip(osSt(), osData(), OSH); return; }   
   if (adOn()) { $('#strip').innerHTML = ADV.strip(adSt(), adData(), ADH); return; }   
+  if (bgOn()) { $('#strip').innerHTML = BGV.strip(bgSt(), bgData(), BGH); return; }   
   if (!MODEL) { $('#strip').innerHTML = `<span>ALL VALUES IN ₹ LACS (L) · EXCLUDING GST</span><span class="dates">${stripDates()}</span><span></span>`; return; }
   const y = +MODEL.fyStart.slice(0, 4);
   $('#strip').innerHTML = `<span>ALL VALUES IN ₹ LACS (L) · EXCLUDING GST</span><span class="dates">${stripDates()}</span><span>FY ${y}-${String(y + 1).slice(2)} · APR–MAR</span>`;
@@ -5847,14 +6747,14 @@ function renderSide() {
   if (RAIL_MQ.matches) { el.className = 'side-in rl' + (el.classList.contains('wide') ? ' wide' : ''); el.innerHTML = railHtml(info); return; }
   el.className = 'side-in';
   const { sub, badge, val } = info;
-  const st = osOn() ? osPhoneStat() : adOn() ? adPhoneStat() : MODEL ? `<div class="sstat" id="sstat" data-s="${LIVE.s}"><div class="sst-h"><i></i>${LIVE.s === 'bad' ? 'Sheets not read' : 'Live from Google Sheets'}</div>
+  const st = osOn() ? osPhoneStat() : adOn() ? adPhoneStat() : bgOn() ? bgPhoneStat() : MODEL ? `<div class="sstat" id="sstat" data-s="${LIVE.s}"><div class="sst-h"><i></i>${LIVE.s === 'bad' ? 'Sheets not read' : 'Live from Google Sheets'}</div>
     <div class="sst-r"><span>Sale</span><b>${fD(MODEL.lastSale)}</b></div><div class="sst-r"><span>DN</span><b>${fD(MODEL.lastDn)}</b></div><div class="sst-r"><span>Unbilled</span><b>${fD(MODEL.asOnIso)}</b></div>
     <div class="sst-f">${LIVE.at ? 'Read at ' + fTime(LIVE.at) + ' · ' : ''}auto-refresh every 15 min</div>${TGT_ERR ? `<div class="sst-w">Targets not loaded: ${esc(TGT_ERR)}</div>` : ''}</div>` : '';
-  const modSw = `<div class="side-sec"><span class="sdot"></span>MODULE</div><div class="modsw" role="group" aria-label="Module">${['SALE', 'DN', 'UNB'].map(k => { const mm = MOD[k]; return `<button type="button" class="smod rp${S.mod === k && !osOn() && !adOn() ? ' on' :
-      ''}" data-mod="${k}" aria-pressed="${S.mod === k && !osOn() && !adOn()}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}"><span class="mi">${ic(mm.ic, 18)}</span><span class="mt"><span class="ml">${mm.name.toUpperCase()}</span><span class="mv">${val[k] || '…'}</span></span></button>`; }).join(
-      '')}${osModSw()}${adModSw()}</div><span class="msep" aria-hidden="true"></span><div class="side-div" style="margin:14px 8px 16px"></div>`;
-  el.innerHTML = `${modSw}<div class="side-sec"><span class="sdot"></span>${osOn() ? 'OUTSTANDING' : adOn() ? 'ADVANCE' : m.name.toUpperCase()} MENU</div>
-  <nav class="nav" aria-label="Pages">${osOn() ? osNavItems() : adOn() ? adNavItems() : PAGES.filter(p => !p.mods || p.mods.indexOf(S.mod) >= 0).map(p => {
+  const modSw = `<div class="side-sec"><span class="sdot"></span>MODULE</div><div class="modsw" role="group" aria-label="Module">${['SALE', 'DN', 'UNB'].map(k => { const mm = MOD[k]; return `<button type="button" class="smod rp${S.mod === k && !osOn() && !adOn() && !bgOn() ? ' on' :
+      ''}" data-mod="${k}" aria-pressed="${S.mod === k && !osOn() && !adOn() && !bgOn()}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}"><span class="mi">${ic(mm.ic, 18)}</span><span class="mt"><span class="ml">${mm.name.toUpperCase()}</span><span class="mv">${val[k] || '…'}</span></span></button>`; }).join(
+      '')}${osModSw()}${adModSw()}${bgModSw()}</div><span class="msep" aria-hidden="true"></span><div class="side-div" style="margin:14px 8px 16px"></div>`;
+  el.innerHTML = `${modSw}<div class="side-sec"><span class="sdot"></span>${osOn() ? 'OUTSTANDING' : adOn() ? 'ADVANCE' : bgOn() ? esc(bgName()) : m.name.toUpperCase()} MENU</div>
+  <nav class="nav" aria-label="Pages">${osOn() ? osNavItems() : adOn() ? adNavItems() : bgOn() ? bgNavItems() : PAGES.filter(p => !p.mods || p.mods.indexOf(S.mod) >= 0).map(p => {
     const dash = p.k === 'dash', dis = p.k === 'target' && S.mod === 'UNB';
     return `<button type="button" class="nv rp${S.page === p.k ? ' on' : ''}${dash ? ' main-item' : ''}${dis ? ' dis' : ''}" data-page="${p.k}"${dis ? ' aria-disabled="true" title="Targets are for Sale and DN"' : ''}${S.page === p.k ? ' aria-current="page"' : ''} style="--ic:${dash ? m.cl : p.icc}">
       <span class="nic">${ic(dash ? m.ic : p.ic, 18)}</span><span class="nt"><b>${dash ? m.name + ' Dashboard' : p.name}</b><span class="nrow"><small>${esc(sub[p.k])}</small>${badge[p.k] || ''}</span></span></button>${dash ? '<div class="side-div" style="margin:4px 8px 8px"></div>' : ''}`; }).join(
@@ -5874,19 +6774,20 @@ function railHtml(info) {
       coNick(c.key))}</small></span></button>`; }).join('');
    
   const mods = ['SALE', 'DN', 'UNB'];
-  const modChips = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn() && !adOn(); return `<button type="button" class="rl-chip${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="mi">${ic(mm.ic, 13, 2.4)}</span>${mm.name}</button>`; }).join('');
-  const modRows = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn() && !adOn(); return `<button type="button" class="rl-it rmod${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="rl-ii">${ic(mm.ic, 18)}</span><span class="rl-tx"><b class="cap">${mm.name.toUpperCase()}</b><small>${vOf(k)}</small></span></button>`; }).join('');
+  const modChips = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn() && !adOn() && !bgOn(); return `<button type="button" class="rl-chip${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="mi">${ic(mm.ic, 13, 2.4)}</span>${mm.name}</button>`; }).join('');
+  const modRows = mods.map(k => { const mm = MOD[k], on = S.mod === k && !osOn() && !adOn() && !bgOn(); return `<button type="button" class="rl-it rmod${on ? ' on' : ''}" data-mod="${k}" aria-pressed="${on}" style="--c:${mm.c};--c2:${mm.c2};--cl:${mm.cl}" title="${mm.name}"><span class="rl-ii">${ic(mm.ic, 18)}</span><span class="rl-tx"><b class="cap">${mm.name.toUpperCase()}</b><small>${vOf(k)}</small></span></button>`; }).join('');
    
   const pages = PAGES.filter(p => !p.mods || p.mods.indexOf(S.mod) >= 0).map(p => {
     const dash = p.k === 'dash', dis = p.k === 'target' && S.mod === 'UNB', name = dash ? m.name + ' Dashboard' : p.name, on = S.page === p.k;
     return `<button type="button" class="rl-it${on ? ' on' : ''}${dis ? ' dis' : ''}" data-page="${p.k}" title="${esc(dis ? 'Targets are for Sale and DN' : name)}"${dis ? ' aria-disabled="true"' : ''}${on ? ' aria-current="page"' : ''} style="--ic:${dash ? m.cl : p.icc}"><span class="rl-ii">${ic(dash ? m.ic : p.ic, 18)}</span><span class="rl-tx"><b>${esc(name)}</b><span class="rl-row"><small>${esc(info.sub[p.k])}</small>${info.badge[p.k] || ''}</span></span></button>`;
   }).join('');
-  const live = osOn() ? osRailLive() : adOn() ? adRailLive() : `<div class="rl-it rl-live" id="sstat" data-s="${LIVE.s}"${TGT_ERR ? ` title="Targets not loaded: ${esc(TGT_ERR)}"` : ''}><span class="rl-ii"><i></i></span><span class="rl-tx"><b><span class="lv-ok">Live from Google Sheets</span><span class="lv-load">Reading Google Sheets…</span><span class="lv-bad">Sheets not read</span></b><small${TGT_ERR ? ' class="warn"' : ''}>${TGT_ERR ? 'Targets not loaded: ' + esc(TGT_ERR)
+  const live = osOn() ? osRailLive() : adOn() ? adRailLive() : bgOn() ? bgRailLive() : `<div class="rl-it rl-live" id="sstat" data-s="${LIVE.s}"${TGT_ERR ? ` title="Targets not loaded: ${esc(TGT_ERR)}"` : ''}><span class="rl-ii"><i></i></span><span class="rl-tx"><b><span class="lv-ok">Live from Google Sheets</span><span class="lv-load">Reading Google Sheets…</span><span class="lv-bad">Sheets not read</span></b><small${TGT_ERR ? ' class="warn"' : ''}>${TGT_ERR ? 'Targets not loaded: ' + esc(TGT_ERR)
       : LIVE.at ? 'Read at ' + fTime(LIVE.at) + ' · every 15 min' : 'auto-refresh every 15 min'}</small></span></div>`;
   return sec('co', ic('building', 20), 'Company', 'COMPANY', `${esc(co.short || S.co)} · ${esc(coNick(S.co))}`, coChips, coRows, '')
-    + sec('mod', ic('layers', 20), 'Module', 'MODULE', osOn() ? osModSmall() : adOn() ? adModSmall() : `${m.name} · ${vOf(S.mod)}`, '', modRows + osModRow() + adModRow(), 'mlist')   
+    + sec('mod', ic('layers', 20), 'Module', 'MODULE', osOn() ? osModSmall() : adOn() ? adModSmall() : bgOn() ? bgModSmall() : `${m.name} · ${vOf(S.mod)}`, '', modRows + osModRow() + adModRow() + bgModRow(), 'mlist')   
     + (osOn() ? sec('menu', ic('list', 20), 'Menu', 'OUTSTANDING MENU', esc(osPage().name), '', osRailItems(), 'menu')   
       : adOn() ? sec('menu', ic('list', 20), 'Menu', 'ADVANCE MENU', esc(adPage().name), '', adRailItems(), 'menu')   
+      : bgOn() ? sec('menu', ic('list', 20), 'Menu', esc(bgName()) + ' MENU', esc(bgPage().name), '', bgRailItems(), 'menu')   
       : sec('menu', ic('list', 20), 'Menu', m.name.toUpperCase() + ' MENU', esc(pageOf(S.mod, S.page) === 'dash' ? m.name + ' Dashboard' : CRUMB[pageOf(S.mod, S.page)]), '', pages, 'menu'))
     + `<div class="rl-sp"></div><div class="rl-foot">${live}<button type="button" class="rl-it" id="verBtn" title="Version history"><span class="rl-ii">${ic('history', 17)}</span><span class="rl-tx"><b>Version history</b><small>${esc(APP_VER)}</small></span></button></div>`;
 }
@@ -7433,6 +8334,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.11', '19-Dec-2026', 'BG: a new module after Advance, named after the bank in Mail Settings › BG bank (ICICI BANK BG), with BG Dashboard, Expiry & Return, Analysis and BG Register, from the BG sheet (BG Analysis Dashboard › BG Master, only read). Click a BG no. for its popup with Open BG PDF. The admin and SEE ALL sub admins always see it; others only when they are in Mail Settings › Who can see BG (emails).'],
     ['v11.10', '18-Dec-2026', 'Yellow strip: the date and time now (India time) on the right, ticking each second, on every page. On narrower computer screens a shorter date (18-Dec-26 \u00b7 11:00 AM); on a phone the short date with seconds.'],
     ['v11.9', '17-Dec-2026', 'Outstanding: a bill no. of an older bill (from before 1-Apr of this year) opens its invoice as Tally prints it: the older bills still due were copied from Tally once (the hourly Tally Sync copies this year\u2019s DNs and invoices only). An older bill that Tally did not have now says No Tally copy of this older bill, with its date, in place of Not copied from Tally yet.'],
     ['v11.8', '16-Dec-2026', 'Advance: one Clear all filters button clears the company, the customer, the age, the search and PSU / Retail, so every customer comes back; it is on whenever something narrows the page, also on a page where no customer matches, and it keeps its words on a laptop screen. The search box narrows only the Customer List; the Dashboard is never cut by it. The CUSTOMER list shows only the chosen company\u2019s customers, and choosing a company drops a customer it does not have. A customer opened from the company popup is set in the CUSTOMER filter, where it can be seen and cleared.'],
@@ -7857,6 +8759,7 @@ function osSeeSet(d) {
 function osOpen() {
   if (!OS_OK || !OS.see) return;
   if (AD.on) { AD.on = false; adSave(); if (AD_OK) ADV.closePop(); }   
+  if (BG.on) { BG.on = false; bgSave(); if (BG_OK) BGV.closePop(); }   
   if (!OS.on) { OS.on = true; osSt().page = 'dash'; }
   osSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
   try { window.scrollTo(0, 0); } catch (e) {   }
@@ -8110,6 +9013,7 @@ function adSeeSet(d) {
 function adOpen() {
   if (!AD_OK || !AD.see) return;
   if (OS.on) { OS.on = false; osSave(); if (OS_OK && OSV.closePop) OSV.closePop(); }   
+  if (BG.on) { BG.on = false; bgSave(); if (BG_OK) BGV.closePop(); }   
   if (!AD.on) AD.on = true;
   adSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
   try { window.scrollTo(0, 0); } catch (e) {   }
@@ -8243,6 +9147,264 @@ function adFilters() {
   return o.join(', ');
 }
 
+
+
+
+
+
+
+
+
+function bgSave() { store.set('ngb_erp_bg', { on: !!BG.on, st: { page: BG.st.page, sg: BG.st.sg, et: BG.st.et, sort: BG.st.sort, size: BG.st.size } }); }
+ 
+function bgSt() { const st = BGV.fix(BG.st); BG.st = st; return st; }
+function bgData() { return BG.data || { list: [], bank: BG.bank || 'ICICI Bank', alert: 30, at: '', err: '', today: todayIso() }; }
+const bgBank = () => String((BG.data && BG.data.bank) || BG.bank || 'ICICI Bank');
+const bgName = () => bgBank().toUpperCase() + ' BG';
+const BGH = {
+  get today() { return todayIso(); },
+  get canExport() { return !!PERM.export; },
+  crumb: 'ALL COMPANIES',
+  state: () => bgSt(),
+  data: () => bgData(),
+  onState: (st, why) => {
+    BG.st = st; bgSave();
+    if (why === 'nav') { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); } }
+    render(why !== 'nav');
+  },
+  exportRows: (name, aoa) => bgExport(name, aoa)
+};
+function bgRender(quiet) {
+  document.body.dataset.mod = 'BG';
+  PEND.clear(); clearHover();
+  bgLive();
+  renderTop(); renderStrip(); renderSide();
+  if (!RAIL_MQ.matches) {   
+    const sd = $('#side'), on = sd && sd.querySelector('.modsw .on');
+    if (on && !sd.scrollLeft) { const r = on.getBoundingClientRect(), s = sd.getBoundingClientRect(); if (r.right > s.right) sd.scrollLeft = r.left - s.left - 10; }
+  }
+  const main = $('#main');
+  main.classList.remove('anim');
+  if (!BG.data) {
+    if (BG.err && !BG.load) main.innerHTML = bootMsg('Could not load the BG register', BG.err, false, `<button type="button" class="btn pri rp" id="bgRetry">${ic('refresh', 16, 2.4)}Try again</button><button type="button" class="btn ghost rp" data-mod="${S.mod}" style="margin-left:8px">${ic('chevL', 16,
+      2.4)}Back to ${esc(MOD[S.mod].name)}</button>`);
+    else { main.innerHTML = bgSkel(); if (!BG.load) bgLoad(); }
+    return;
+  }
+  let root = $('#bgRoot');
+  if (!root || !main.contains(root)) { main.innerHTML = '<div id="bgRoot" class="osv bgv"></div>'; root = $('#bgRoot'); }
+  BGV.render(root, bgSt(), bgData(), BGH);
+  if (!quiet) { void main.offsetWidth; main.classList.add('anim'); }
+}
+
+
+
+function bgLoad(quiet) {
+  if (!GAS || !BG_OK || BG.load) return;
+  const seq = ++BG.seq, who = AUTH.t + '|' + ADM.t, gone = () => BG.seq !== seq;
+  BG.load = true; BG.err = '';
+  bgLive();
+  const dog = setTimeout(() => {
+    if (gone() || !BG.load) return;
+    BG.load = false; BG.seq++;
+    bgFail('Google did not answer in ' + LOAD_LIMIT / 1000 + ' seconds: the internet is slow or stopped, or Google is busy. Press Try again.', quiet);
+  }, LOAD_LIMIT);
+  gsr()
+    .withSuccessHandler(json => {
+      clearTimeout(dog); if (gone()) return;
+      BG.load = false;
+      if (who !== AUTH.t + '|' + ADM.t) return;
+      let d = null;
+      try { d = typeof json === 'string' ? JSON.parse(json) : json; } catch (e) { d = null; }
+      if (!d || typeof d !== 'object') { bgFail('The BG data came back damaged. Press Refresh to try again.', quiet); return; }
+      if (d.needLogin) { bgLive(); if (!LOAD[S.co]) loadGas(); return; }   
+      if (d.err === 'see') { const was = bgOn(); bgSeeSet({ bgSee: false }); if (was) bgToErp(); return; }
+      if (!d.ok && d.err !== 'sheet') { bgFail('The BG register could not be read (' + esc(d.err || 'no data') + ').', quiet); return; }
+      const today = todayIso(), raw = JSON.stringify([d.ok ? 1 : 0, d.cols, d.rows, d.bank, d.alert, d.why || '', today]), same = !!BG.data && BG.raw === raw;
+      if (!same) BG.data = BGV.load(d, today);
+      else BG.data.at = String(d.at || BG.data.at || '');   
+      if (d.bank) BG.bank = String(d.bank);
+      BG.raw = raw; BG.at = Date.now(); BG.err = '';
+      if (!bgOn()) return;
+      if (same && quiet) { bgLive(); renderStrip(); renderSide(); return; }
+      render(!!quiet);
+    })
+    .withFailureHandler(err => {
+      clearTimeout(dog); if (gone()) return;
+      BG.load = false;
+      if (who !== AUTH.t + '|' + ADM.t) return;
+      bgFail('Google could not read the BG register: ' + esc(err && err.message ? err.message : err) + '. Press Try again.', quiet);
+    })
+    .getBg(AUTH.t);
+}
+function bgFail(msg, quiet) {
+  BG.err = msg;
+  if (!bgOn()) return;
+  if (!BG.data) { render(); return; }
+  bgLive(); renderSide();
+  if (!quiet) toast(msg, 'err', 0);
+}
+ 
+function bgLive() {
+  const bad = !!(BG.data && BG.data.err);
+  const L = BG.load ? ['load', 'Reading the BG register from Google Sheets…'] : BG.err && !BG.data ? ['bad', 'Could not read the BG register']
+    : bad ? ['bad', 'BG sheet not read · ' + fTime(BG.at)] : BG.err ? ['warn', 'Last read ' + fTime(BG.at) + ' · refresh failed']
+    : BG.at ? ['ok', 'Live · Google Sheets · ' + fTime(BG.at)] : ['load', 'Reading the BG register from Google Sheets…'];
+  BG.ls = L[0]; BG.lt = L[1];
+  if (!bgOn()) return;
+  const el = $('#live'); if (el) { el.dataset.s = BG.ls; $('#liveT').textContent = BG.lt; admPillFit(); }
+  const b = $('#refresh'); if (b) b.classList.toggle('busy', !!BG.load);
+  const ss = $('#sstat'); if (ss) ss.dataset.s = BG.ls;
+}
+ 
+function bgSeeSet(d) {
+  const was = bgOn();
+  BG.see = BG_OK && !!(d && d.bgSee);
+  if (BG.see) {
+    const b = String((d && d.bgBank) || '').trim();
+    if (b && b !== BG.bank) {   
+      BG.bank = b;
+      if (BG.data && BG.data.bank !== b) { if (BG_OK) BGV.closePop(); BG.data = null; BG.raw = ''; BG.at = 0; BG.err = ''; BG.seq++; BG.load = false; }
+    }
+    return;
+  }
+  if (BG_OK) BGV.closePop();
+  BG.data = null; BG.raw = ''; BG.at = 0; BG.err = ''; BG.load = false; BG.seq++;
+  if (BG.on) { BG.on = false; bgSave(); }
+  if (was) toast('BG is not part of your sign-in any more. Please ask the admin if you need it.', 'info', 9000);
+}
+function bgOpen() {
+  if (!BG_OK || !BG.see) return;
+  if (OS.on) { OS.on = false; osSave(); if (OS_OK && OSV.closePop) OSV.closePop(); }   
+  if (AD.on) { AD.on = false; adSave(); if (AD_OK) ADV.closePop(); }   
+  if (!BG.on) BG.on = true;
+  bgSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
+  try { window.scrollTo(0, 0); } catch (e) {   }
+  render();
+  if (BG.data && !BG.load && Date.now() - BG.at > 15 * 60 * 1000) bgLoad(true);
+}
+function bgNav(k) {
+  if (!bgOn()) return;
+  const st = bgSt(); st.page = k; st.pg = 0; bgSave();
+  try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+  render();
+}
+ 
+function bgClose(k) {
+  BG.on = false; bgSave();
+  if (k && MOD[k] && S.mod !== k) { S.mod = k; S.comp = 'ALL'; S.prod = 'ALL'; S.q = ''; S.pg = 1; S.sort = 'def'; MARK = null; }
+  if (S.mod === 'UNB' && S.page === 'target') S.page = 'dash';
+  if (S.mod !== 'DN' && S.page === 'dnbill') S.page = 'dash';
+  S.modal = null; S.mstack = [];
+  bgToErp();
+}
+function bgToErp() {
+  if (BG_OK) BGV.closePop();
+  document.body.dataset.mod = S.mod;
+  try { window.scrollTo(0, 0); } catch (e) {   }
+  if (MODEL) { render(); return; }
+  if (CACHE[S.co]) { useCo(S.co); return; }
+  renderShell(loadingMsg());
+  if (!LOAD[S.co]) loadGas();
+}
+
+
+function bgCo(k) {
+  if (CACHE[k]) useCoData(k);
+  else { RAW = null; MODEL = null; CAN_EDIT = false; TGT_ERR = ''; LIVE.at = 0; KC = {}; }
+  try { window.scrollTo(0, 0); } catch (e) {   }
+  render();
+}
+ 
+function bgClick(t) {
+  const d = t.dataset;
+  if (d.mod === 'BG') { bgOpen(); return true; }
+  if (d.bgnav) { bgNav(d.bgnav); return true; }
+  if (t.id === 'bgRetry') { bgLoad(); render(); return true; }
+  if (!bgOn()) return false;
+  if (t.id === 'refresh' || t.id === 'retryBtn') { if (GAS) bgLoad(); return true; }
+  if (d.mod === 'OS' || d.mod === 'ADV') { BG.on = false; bgSave(); BGV.closePop(); return false; }   
+  if (d.mod) { bgClose(d.mod); return true; }
+  return false;
+}
+function bgExport(name, aoa) {
+  if (!PERM.export) return;
+  if (typeof XLSX === 'undefined') { toast('The Excel tool did not load. Check the internet connection and reload the page.', 'err', 0); return; }
+  const rows = Array.isArray(aoa) ? aoa : [], filename = (String(name || 'BG').replace(/[\\/:*?"<>|]+/g, '-').trim().slice(0, 120) || 'BG') + '.xlsx';
+  const n = Math.max(0, rows.filter(r => r && r.length > 1).length - 1);
+  try {
+    const wb = XLSX.utils.book_new(), ws = XLSX.utils.aoa_to_sheet(rows), w = [];
+    rows.forEach(r => { if (r && r.length > 1) r.forEach((v, i) => { const x = Math.min(48, String(v == null ? '' : v).length + 2); if (!(w[i] >= x)) w[i] = x; }); });
+    ws['!cols'] = w.map(x => ({ wch: Math.max(9, x || 9) }));
+    XLSX.utils.book_append_sheet(wb, ws, 'BG');
+    XLSX.writeFile(wb, filename);
+    v9Exp(wb, filename, n);
+    toast('Downloaded <b>' + esc(filename) + '</b> (' + fN(n) + ' rows).', 'ok', 9000);
+  } catch (e) { toast('Download failed: ' + esc(e.message), 'err', 0); }
+}
+
+const bgVal = () => (BG.data ? (BG.data.err ? 'Sheet not read' : BGV.fL(BGV.total(BG.data).v)) : '<span class="rl-skv" title="Not read yet"></span>');
+const bgModSmall = () => esc(bgName()) + ' · ' + bgVal();
+function bgModRow() {
+  if (!BG_OK || !BG.see) return '';
+  const c = BGV.COLOR, on = bgOn(), nm = esc(bgName());
+  return `<button type="button" class="rl-it rmod${on ? ' on' : ''}" data-mod="BG" aria-pressed="${on}" style="--c:${c.c};--c2:${c.c2};--cl:${c.cl}" title="${nm}"><span class="rl-ii">${BGV.ic('shield', 18)}</span><span class="rl-tx"><b class="cap">${nm}</b><small>${bgVal()}</small></span></button>`;
+}
+function bgModSw() {
+  if (!BG_OK || !BG.see) return '';
+  const c = BGV.COLOR, on = bgOn();
+  return `<button type="button" class="smod rp${on ? ' on' : ''}" data-mod="BG" aria-pressed="${on}" style="--c:${c.c};--c2:${c.c2};--cl:${c.cl}"><span class="mi">${BGV.ic('shield', 18)}</span><span class="mt"><span class="ml">${esc(bgName())}</span><span class="mv">${BG.data && !BG.data.err ? BGV.fL(BGV.total(BG.data).v) : '…'}</span></span></button>`;
+}
+function bgItems() {
+  const got = !!BG.data;
+  return BGV.menu(bgSt(), bgData(), BGH).map(p => Object.assign(p, { sub: got ? p.sub : 'Loading…', badge: got && p.n != null ? `<span class="nb${p.bad && p.n > 0 ? ' bad' : ''}">${fN(p.n)}</span>` : '' }));
+}
+function bgRailItems() {
+  return bgItems().map(p => `<button type="button" class="rl-it${p.on ? ' on' : ''}" data-bgnav="${p.k}" title="${esc(p.name)}"${p.on ? ' aria-current="page"' : ''} style="--ic:${p.icc}"><span class="rl-ii">${BGV.ic(p.ic, 18)}</span><span class="rl-tx"><b>${esc(p.name)}</b><span class="rl-row"><small>${esc(p.sub)}</small>${p.badge}</span></span></button>`).join('');
+}
+function bgNavItems() {
+  return bgItems().map(p => {
+    const dash = p.k === 'dash';
+    return `<button type="button" class="nv rp${p.on ? ' on' : ''}${dash ? ' main-item' : ''}" data-bgnav="${p.k}"${p.on ? ' aria-current="page"' : ''} style="--ic:${p.icc}">
+      <span class="nic">${BGV.ic(p.ic, 18)}</span><span class="nt"><b>${esc(p.name)}</b><span class="nrow"><small>${esc(p.sub)}</small>${p.badge}</span></span></button>${dash ? '<div class="side-div" style="margin:4px 8px 8px"></div>' : ''}`;
+  }).join('');
+}
+const bgPage = () => BGV.PAGES.find(p => p.k === bgSt().page) || BGV.PAGES[0];
+const bgRailLive = () => `<div class="rl-it rl-live" id="sstat" data-s="${BG.ls}"><span class="rl-ii"><i></i></span><span class="rl-tx"><b><span class="lv-ok">Live from Google Sheets</span><span class="lv-load">Reading Google Sheets…</span><span class="lv-bad">Sheet not read</span></b><small>${BG.at ? 'Read at ' + fTime(BG.at) + ' · every 15 min' : 'auto-refresh every 15 min'}</small></span></div>`;
+function bgPhoneStat() {
+  const got = BG.data && !BG.data.err;
+  return `<div class="sstat" id="sstat" data-s="${BG.ls}"><div class="sst-h"><i></i>${BG.ls === 'bad' ? 'Sheet not read' : 'Live from Google Sheets'}</div>
+    <div class="sst-r"><span>${esc(bgBank())} BGs</span><b>${got ? fN(BG.data.list.length) : '–'}</b></div>
+    <div class="sst-f">${BG.at ? 'Read at ' + fTime(BG.at) + ' · ' : ''}auto-refresh every 15 min</div></div>`;
+}
+function bgSkel() {
+  const P = bgPage(), b = (w, h, x) => `<span class="sk" style="width:${w};height:${h}px${x ? ';' + x : ''}"></span>`;
+  const crumb = `<div class="crumb"><span class="cd"></span><span class="cco">ALL COMPANIES</span><span class="sep">${ic('chevR', 14, 2.4)}</span>${esc(bgName())}<span class="sep">${ic('chevR', 14,
+      2.4)}</span><span class="pg">${esc(P.crumb)}</span></div>`;
+  const head = `<div class="skh"><div>${crumb}<h1>${esc(P.name)}</h1>${b('380px', 12, 'margin-top:10px')}</div><div class="ph-r">${b('96px', 38, 'border-radius:10px')}</div></div>`;
+  const seg = () => `<div class="seg"><div class="skr">${b('30px', 30, 'border-radius:9px;flex:none')}${b('42%', 11)}</div>${b('62%', 26, 'margin-top:16px')}${b('48%', 11, 'margin-top:10px')}${b('100%', 6,
+      'margin-top:16px;border-radius:6px')}</div>`;
+  const kp = i => `<div class="kp"><div class="skr" style="justify-content:space-between">${b('38%', 10)}${b('30px', 30, 'border-radius:9px;flex:none')}</div>${b(i % 2 ? '44%' : '52%', 22, 'margin-top:8px')}${b('40%', 10,
+      'margin-top:9px')}</div>`;
+  const hs = [46, 58, 52, 70, 64, 82, 76, 60];
+  return `<div class="skp" aria-busy="true" aria-label="Loading ${esc(P.name)}">${head}<div class="segs">${seg()}${seg()}${seg()}${seg()}</div><div class="kpis">${[0, 1, 2].map(kp).join('')}</div>
+<div class="grid"><div class="card c8">${b('190px', 14)}${b('120px', 10, 'margin-top:8px')}<div class="sk-bars">${hs.map(h => `<span class="sk" style="height:${h}%"></span>`).join('')}</div></div>
+<div class="card c4">${b('150px', 14)}${b('100px', 10, 'margin-top:8px')}<span class="sk sk-ring"></span>${b('80%', 10, 'margin:0 auto')}</div></div></div>`;
+}
+
+const bgPg = () => bgName() + ' › ' + (bgPage().k === 'dash' ? 'Dashboard' : bgPage().name);
+function bgFk() { const st = bgSt(), f = st.f; return [st.sg, f.st, f.comp, f.grp, f.type, f.mon].map(v => (v == null ? '*' : v)).join('|'); }
+function bgFilters() {
+  const st = bgSt(), f = st.f, o = [], ne = v => (v === '-' ? 'Not entered' : v);
+  if (st.sg && st.sg !== 'ALL') o.push('Show = ' + ({ ACT: 'Active', PEND: 'Expired, not back', RET: 'Returned' }[st.sg] || st.sg));
+  if (f.st) o.push('Status = ' + BGV.stLabel(f.st, bgData().alert));
+  if (f.comp != null) o.push('Company = ' + ne(f.comp));
+  if (f.grp != null) o.push('Beneficiary group = ' + f.grp);
+  if (f.type != null) o.push('BG type = ' + ne(f.type));
+  if (f.mon) o.push('Expiry month = ' + monthLabel(f.mon));
+  return o.join(', ');
+}
+
 function renderShell(msg) {
   renderTop(); renderStrip(); renderSide();
   if (msg) $('#main').innerHTML = msg;
@@ -8250,6 +9412,7 @@ function renderShell(msg) {
 function render(quiet) {
   if (osOn()) { osRender(quiet); return; }   
   if (adOn()) { adRender(quiet); return; }   
+  if (bgOn()) { bgRender(quiet); return; }   
   if (!MODEL) { document.body.dataset.mod = S.mod; renderShell(LOAD[S.co] ? loadingMsg() : ''); return; }    
   document.body.dataset.mod = S.mod;
   if (S.mod === 'UNB' && S.page === 'target') S.page = 'dash';
@@ -8313,7 +9476,7 @@ function loadGas(auto, only, pre) {
       if (!err) { if (d.prj && d.prj.on) { PRJ.on = true; PRJ.none[co] = !!d.prj.none; } else PRJ = { on: false, none: {} }; }   
       if (!err) { ROLE = d.role === 'viewer' || d.role === 'user' ? d.role : 'admin'; USER = d.user || null;
         PERM = Object.assign({ export: ROLE === 'admin', drive: ROLE === 'admin' }, d.perm || {}); if (ROLE !== 'admin') { PERM.drive = false; idleStart(); } else { if (d.admIdle) ADM.idleMin = d.admIdle; admSubSet(ADM.t ? d.sub : null); if (ADM.t) idleStart(); } if (ROLE === 'user') PERM.export = false;
-        if (Array.isArray(d.notes) && !NOTE.got) { NOTE.got = true; NOTES = d.notes; setTimeout(notePop, 900); } v9Live(d); osSeeSet(d); adSeeSet(d); }
+        if (Array.isArray(d.notes) && !NOTE.got) { NOTE.got = true; NOTES = d.notes; setTimeout(notePop, 900); } v9Live(d); osSeeSet(d); adSeeSet(d); bgSeeSet(d); }
       if (!err && ask.indexOf('rmk') >= 0 && (!Array.isArray(d.parts) || d.parts.indexOf('rmk') < 0)) {    
         d.rmkOld = true; d.remarks = {}; if (Array.isArray(d.parts)) d.parts = d.parts.concat('rmk');
       }
@@ -8383,6 +9546,7 @@ function setCo(k) {
   MARK = null; saveUi(); rmkClose();
   if (osOn()) { osCo(k); return; }   
   if (adOn()) { adCo(k); return; }   
+  if (bgOn()) { bgCo(k); return; }   
   if (CACHE[k]) { useCo(k); if (Date.now() - CACHE[k].at > 15 * 60 * 1000) loadGas(true); return; }
   RAW = null; MODEL = null; CAN_EDIT = false; TGT_ERR = ''; LIVE.at = 0; KC = {};
   document.body.dataset.mod = S.mod;
@@ -8391,7 +9555,7 @@ function setCo(k) {
   loadGas();
 }
 function fail(msg) {
-  if (osOn() || adOn()) { LIVE.s = 'bad'; LIVE.t = MODEL ? 'Last read ' + fTime(LIVE.at) + ' · refresh failed' : 'Could not read the sheets'; return; }   
+  if (osOn() || adOn() || bgOn()) { LIVE.s = 'bad'; LIVE.t = MODEL ? 'Last read ' + fTime(LIVE.at) + ' · refresh failed' : 'Could not read the sheets'; return; }   
   setLive('bad', MODEL ? 'Last read ' + fTime(LIVE.at) + ' · refresh failed' : 'Could not read the sheets');
   if (!MODEL || hardMissing().length) renderShell(bootMsg('Could not load the ' + esc(coNick(S.co)) + ' data', msg, true,
     S.co !== 'NGB' ? `<button type="button" class="btn ghost rp" data-co="NGB" style="margin-left:8px">${ic('chevL', 16, 2.4)}Back to N.G. Brothers</button>` : ''));
@@ -8424,6 +9588,7 @@ document.addEventListener('click', e => {
   if (ce && ce._spec && ce._spec.click) { const r = ce.getBoundingClientRect(), i = ce._spec.hit(e.clientX - r.left, e.clientY - r.top); if (i >= 0) { ce._spec.click(i); return; } }
   const t = tg.closest('button,[data-act],[data-seg],[data-tm],[data-pg]');
   if (!t || t.disabled) return;
+  if (bgClick(t)) return;   
   if (adClick(t)) return;   
   if (osClick(t)) return;   
   if (t.classList.contains('tclose')) { $('#toast').hidden = true; return; }
@@ -8504,6 +9669,7 @@ window.addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(redr
 setInterval(() => {
   if (GAS && !document.hidden && osOn() && !document.body.classList.contains('v9auth-on')) { osLoad(true); return; }   
   if (GAS && !document.hidden && adOn() && !document.body.classList.contains('v9auth-on')) { adLoad(true); return; }   
+  if (GAS && !document.hidden && bgOn() && !document.body.classList.contains('v9auth-on')) { bgLoad(true); return; }   
   if (GAS && !document.hidden && !LOAD[S.co] && !MARKING && !MARK && !document.body.classList.contains('v9auth-on')) loadGas(true);
 }, 15 * 60 * 1000);
 
@@ -8664,6 +9830,7 @@ function v9Clear() {
   RAW = null; MODEL = null; PRJ = { on: false, none: {} };   
   OS.data = null; OS.raw = ''; OS.at = 0; OS.load = false; OS.err = ''; OS.see = false; OS.seq++;   
   AD.data = null; AD.raw = ''; AD.at = 0; AD.load = false; AD.err = ''; AD.see = false; AD.seq++; if (AD_OK) ADV.closePop();   
+  BG.data = null; BG.raw = ''; BG.at = 0; BG.load = false; BG.err = ''; BG.see = false; BG.seq++; if (BG_OK) BGV.closePop();   
   if (OS_OK && OSV.closePop) OSV.closePop();   
   document.body.classList.add('v9wait');
   const m = $('#main'); if (m) m.innerHTML = '';
@@ -8675,7 +9842,7 @@ function v9SignOut(why) {
   const tok = AUTH.t, now = Date.now();
   if (LOGQ.v) { LOGQ.q.push({ k: 'd', ref: LOGQ.v.id, ms: now - LOGQ.v.t, t: now }); LOGQ.v = null; }
   const evs = v9Take();
-  const where = { co: S.co, pg: MODEL || osOn() || adOn() ? v9Pg() : '' };
+  const where = { co: S.co, pg: MODEL || osOn() || adOn() || bgOn() ? v9Pg() : '' };
   if (tok) google.script.run.withFailureHandler(() => {}).signOut(tok, why, where, evs);
   v9Clear();
   if (v10Mode() === 'pw') { v10Back(why === 'idle' ? { out: true } : { flash: 'You are signed out.', kind: 'info' }); return; }
@@ -8700,6 +9867,7 @@ function v9In(tok) {
 function v9Pg() {
   if (osOn()) return osPg();   
   if (adOn()) return adPg();   
+  if (bgOn()) return bgPg();   
   const m = (MOD[S.mod] || {}).name || S.mod;
   if (S.page === 'reg') return m + ' › Register › ' + ({ SALE: 'Sale invoices', DN: 'Delivery notes', UNB: 'Unbilled DN' }[S.mod] || '');
   if (S.page === 'dnbill') { const t = DB_TABS.find(x => x[0] === DBS.st); return m + ' › DN-Bill Report' + (t && t[0] !== 'ALL' ? ' › ' + t[1] : ''); }
@@ -8708,6 +9876,7 @@ function v9Pg() {
 function v9Filters() {
   if (osOn()) return osFilters();   
   if (adOn()) return adFilters();   
+  if (bgOn()) return bgFilters();   
   const f = [];
   if (S.seg !== 'ALL') f.push('Segment = ' + segUp(S.seg));
   if (S.month !== 'ALL') f.push('Month = ' + monthLabel(S.month));
@@ -8719,8 +9888,8 @@ function v9Filters() {
  
 const v9LogOn = () => ROLE === 'admin' ? !!(ADM.t && ADM.sub) : !!AUTH.t;
 function v9Track() {
-  if (!v9LogOn() || (!MODEL && !osOn() && !adOn())) return;
-  const pg = v9Pg(), key = S.co + '|' + pg, fk = osOn() ? osFk() : adOn() ? adFk() : [S.seg, S.month, S.comp, S.prod, S.unit].join('|');
+  if (!v9LogOn() || (!MODEL && !osOn() && !adOn() && !bgOn())) return;
+  const pg = v9Pg(), key = S.co + '|' + pg, fk = osOn() ? osFk() : adOn() ? adFk() : bgOn() ? bgFk() : [S.seg, S.month, S.comp, S.prod, S.unit].join('|');
   if (key !== LOGQ.key) {
     const was = LOGQ.key ? LOGQ.key.split('|')[0] : '';
     v9View(was && was !== S.co ? 'Changed company ' + was + ' → ' + S.co : 'Opened page', S.co, pg);
