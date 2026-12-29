@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.12, 24-Dec-2026; v11.11, 19-Dec-2026; v11.10, 18-Dec-2026; v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.13, 29-Dec-2026; v11.12, 24-Dec-2026; v11.11, 19-Dec-2026; v11.10, 18-Dec-2026; v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.12 (24-Dec-2026) of the Index (HTML file) · v11.12 · 24-Dec-2026 (remarks as a chat with the CRMs: Work resolved, the bell's Open / Resolved tabs, the row that blinks, REMARKS in the Outstanding Bill Register and the Advance Customer List; part chat, CHV 1.0.0; OSV 1.3.0, ADV 1.2.0) · v11.11 · 19-Dec-2026 (BG: the ICICI BANK BG module, BG Dashboard, Expiry & Return, Analysis, BG Register, the BG popup; part bg, BGV 1.0.0) · v11.10 · 18-Dec-2026 (Yellow strip: the date and time now; part clk, NOWCLK 1.0.0) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.13 (29-Dec-2026) of the Index (HTML file) · v11.13 · 29-Dec-2026 (Site and PO / PI / Call-up no.: the site under the party and the PO/PI/CALL-UP NO. · DATE column in the Sale Register, the DN tabs and the Outstanding Bill Register; sps / spd parts, spSync in the background; OSV 1.4.0) · v11.12 · 24-Dec-2026 (remarks as a chat with the CRMs: Work resolved, the bell's Open / Resolved tabs, the row that blinks, REMARKS in the Outstanding Bill Register and the Advance Customer List; part chat, CHV 1.0.0; OSV 1.3.0, ADV 1.2.0) · v11.11 · 19-Dec-2026 (BG: the ICICI BANK BG module, BG Dashboard, Expiry & Return, Analysis, BG Register, the BG popup; part bg, BGV 1.0.0) · v11.10 · 18-Dec-2026 (Yellow strip: the date and time now; part clk, NOWCLK 1.0.0) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.12 · 24-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.13 · 29-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 352 lines, longest 208 (line 281) · tv 1317 lines, longest 12127 (line 247) · os 1129 lines, longest 5077 (line 19) · adv 420 lines, longest 2941 (line 18) · clk 44 lines, longest 161 (line 10) · bg 744 lines, longest 4676 (line 16) · chat 374 lines, longest 1483 (line 17) · ui 5015 lines, longest 854 (line 2395)';    
+  var BUILT = 'engine 368 lines, longest 208 (line 297) · tv 1317 lines, longest 12127 (line 247) · os 1132 lines, longest 5077 (line 19) · adv 420 lines, longest 2941 (line 18) · clk 44 lines, longest 161 (line 10) · bg 744 lines, longest 4676 (line 16) · chat 374 lines, longest 1483 (line 17) · ui 5103 lines, longest 854 (line 2481)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -2050,6 +2050,19 @@ body[data-mod=BG]{--ac:#0284C7;--ac2:#38BDF8;--act:#E0F2FE}
 .bgv .osempty.bgbad{background:#FEF6F6;border-color:#F5C2C2;color:#7F1D1D}
 .bgv .osempty.bgbad svg{color:#C2302F}
 </style>
+<style id="sp-css">
+/* v11.13 (29-Dec-2026): Site and PO / PI / Call-up no. (the Sale Register, the DN tabs, the Outstanding Bill Register; Design 1) */
+table.reg th.sp-h{white-space:nowrap !important;line-height:1.25;letter-spacing:.02em}
+table.reg td.sp-po{white-space:nowrap}
+table.reg td.sp-po b{display:block;font-weight:650;color:#0F172A;font-variant-numeric:tabular-nums;max-width:150px;overflow:hidden;text-overflow:ellipsis}   /* a very long Order No. stops at 150 px with … (all of it in the tooltip and in Excel) */
+table.reg td.sp-po small{display:block;font-size:11.5px;color:#64748B;margin-top:2px}
+table.reg td.sp-po,table.reg th.sp-h{padding-left:6px;padding-right:6px}
+table.reg td.party.sp-alt{max-width:270px}
+table.reg td.party.sp-alt b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+table.reg td.party.sp-alt small{display:block;font-size:11.5px;color:#64748B;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-more{display:inline-block;margin-left:5px;padding:0 5px;border-radius:6px;background:#E0E7FF;color:#3730A3;font-size:10.5px;font-weight:700;vertical-align:1px;line-height:1.6}
+.sp-none{color:#94A3B8}
+</style>
 <style id="clk-css">
 .strip .strip-r{display:flex;align-items:center;gap:14px;white-space:nowrap}
 .nowclk{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 11px 0 8px;border-radius:999px;background:#13213F;color:#F7D068;
@@ -2073,7 +2086,7 @@ body[data-mod=BG]{--ac:#0284C7;--ac2:#38BDF8;--act:#E0F2FE}
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.12 · 24-Dec-2026</p>
+<p class="bver">Index v11.13 · 29-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -2088,7 +2101,7 @@ body[data-mod=BG]{--ac:#0284C7;--ac2:#38BDF8;--act:#E0F2FE}
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.12 · 24-Dec-2026</p>
+<p class="bver">Index v11.13 · 29-Dec-2026</p>
 </div>
 </div>
 </main>
@@ -2179,6 +2192,7 @@ function buildModel(raw, localOverride, asOnIso) {
     r.age = st === 'UNBILLED' ? Math.max(0, asOn - r.dn) : null;
     r.bucket = r.age == null ? '' : bucketOf(r.age);
   }
+  spAttach(raw, sale, dn, idx);   
   const maxOf = a => a.reduce((x, r) => (r.d > x ? r.d : x), '');
   const lastSale0 = maxOf(sale), lastDn0 = maxOf(dn);
   const ref = (lastSale0 > lastDn0 ? lastSale0 : lastDn0) || String(asOnIso || '').slice(0, 10) || new Date().toISOString().slice(0, 10);   
@@ -2192,6 +2206,21 @@ function buildModel(raw, localOverride, asOnIso) {
   return model;
 }
  
+
+
+
+function spAttach(raw, sale, dn, idx) {
+  const S1 = raw && raw.sps && typeof raw.sps === 'object' ? raw.sps : null, D1 = raw && raw.spd && typeof raw.spd === 'object' ? raw.spd : null;
+  const nos = a => (Array.isArray(a) ? a.filter(p => Array.isArray(p) && p[0]).map(p => [String(p[0]), String(p[1] == null ? '' : p[1])]) : []);
+  sale.forEach(s => {
+    const x = S1 ? S1[cnK(s.no)] : null;
+    s.site = Array.isArray(x) ? String(x[0] == null ? '' : x[0]) : ''; s.siteA = Array.isArray(x) ? String(x[1] == null ? '' : x[1]) : '';
+    s.po = Array.isArray(x) ? nos(x[2]) : [];
+  });
+  dn.forEach(r => { r.po = D1 ? nos(D1[cnK(r.no)]) : []; });
+  if (idx) dn.forEach(r => { const s = idx.get(String(r.no).toUpperCase()); if (s && !s.site && r.ro) s.site = String(r.ro); });
+}
+
 function refHas(t, k) {
   for (let i = t.indexOf(k); i >= 0; i = t.indexOf(k, i + 1)) {
     const a = i ? t.charAt(i - 1) : '', b = t.charAt(i + k.length);
@@ -2446,7 +2475,7 @@ function kpiUnb(rows, refShareVal) {
 function statusOf(ach) { if (ach == null) return 'Info'; return ach >= 1 ? 'On Track' : ach >= 0.8 ? 'Watch' : 'Off Track'; }
 function ratingOf(s) { return s >= 1 ? 'Excellent' : s >= 0.9 ? 'Good' : s >= 0.75 ? 'Average' : 'Needs Attention'; }
 
-if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel, cnK, buildTargets, targetRows, monthTarget, buildModel, kpiFlow, kpiUnb, sum, sumBy, SEGS, BUCKETS };
+if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel, cnK, spAttach, buildTargets, targetRows, monthTarget, buildModel, kpiFlow, kpiUnb, sum, sumBy, SEGS, BUCKETS };
 </script>
 <script>'NGB-ERP part tv';
 
@@ -3978,7 +4007,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
       if (f.month != null && f.month !== '' && (b.d || '').slice(0, 7) !== f.month) return false;
       if (f.age != null && f.age !== '' && (!isDue(b) || bucket(daysOf(b, today)) !== +f.age)) return false;
       if (f.st && (f.st === 'DUE' ? !isDue(b) : b.st !== f.st)) return false;
-      if (q && (b.no + ' ' + b.party + ' ' + b.comp + ' ' + b.prod + ' ' + b.note).toLowerCase().indexOf(q) < 0) return false;
+      if (q && (b.no + ' ' + b.party + ' ' + b.comp + ' ' + b.prod + ' ' + b.note + (f.qx ? ' ' + f.qx(b) : '')).toLowerCase().indexOf(q) < 0) return false;   
       return true;
     });
   }
@@ -4287,7 +4316,8 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
   const SORT_BILLS = [['new', 'Newest first'], ['old', 'Oldest first'], ['due', 'Most due first']];
   function pgBills(c) {
     const pk = 'bills', f = c.st.f, TST = { unpaid: 'Unpaid', part: 'Part paid', paid: 'Paid' };
-    const F0 = filter(c.all, { comp: f.comp, prod: f.prod, party: f.party, month: f.month, age: f.age, q: c.st.q[pk] }, c.opt);
+    const SP = c.host.sp || null;   
+    const F0 = filter(c.all, { comp: f.comp, prod: f.prod, party: f.party, month: f.month, age: f.age, q: c.st.q[pk], qx: SP && SP.q }, c.opt);
     const ct = { all: F0.length, unpaid: 0, part: 0, paid: 0 }; F0.forEach(b => { ct[b.st === 'Paid' ? 'paid' : b.st === 'Part paid' ? 'part' : 'unpaid']++; });
     const tab = TST[c.st.tab[pk]] ? c.st.tab[pk] : 'all', so = pickSort(c.st.sort[pk], SORT_BILLS);
     const L = tab === 'all' ? F0.slice() : F0.filter(b => b.st === TST[tab]);
@@ -4295,14 +4325,16 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
     const dueB = F0.filter(isDue), oldU = dueB.map(b => ({ b, dd: daysOf(b, c.today) })).sort((a, b) => b.dd - a.dd)[0], segCol = c.multi && c.seg === 'ALL';
     let x = ph(c, pk, `This FY's bills (paid ones too) and older bills still unpaid · bill value with GST · ${asOnTxt(c.sd)}`, '') + segCards(c) + fbar(c, 'bills');
     x += '<div class="card">' + rtabs(c, [{ k: 'all', lab: 'All bills', n: ct.all, c: MODC.c, c2: MODC.c2 }, { k: 'unpaid', lab: 'Unpaid', n: ct.unpaid, c: '#C2302F', c2: '#EF4444' }, { k: 'part', lab: 'Part paid', n: ct.part, c: '#B45309', c2: '#F59E0B' }, { k: 'paid', lab: 'Paid', n: ct.paid, c: '#0F7A37', c2: '#22C55E' }], tab, c.host.link ? 'Click a bill no. to open it as Tally prints it · a company or product for its breakdown' : 'Click a company or product for its breakdown · days = since the bill date');
-    x += rbar(c, 'Search bill no., party, company, product…', SORT_BILLS, so);
+    x += rbar(c, SP ? 'Search bill no., party, site, PO / PI / call-up no., company, product…' : 'Search bill no., party, company, product…', SORT_BILLS, so);
     x += `<div class="rsum">${rs(MODC.t, MODC.c, 'receipt', 'Bills · ' + ct.all, fL(sumBy(F0, b => b.bill)))}${rs('#E7F7EE', '#0F7A37', 'checkc', 'Received', fL(sumBy(F0, b => b.rec)))}${rs('#FDECEC', '#C2302F', 'clock', 'Still due · ' + nB(dueB.length), fL(sumBy(dueB, b => b.pend)))}${rs('#F1F4F8', '#475569', 'calendar', 'Oldest unpaid', oldU ? fD(oldU.b.d) + ' · ' + nD(oldU.dd) : '–')}</div>`;
     const pg = paged(c, L), RK = c.host.rmk || null;   
     const rkTr = b => { const k = RK && RK.cls ? String(RK.cls(b) || '').trim() : ''; return k ? `<tr class="${k}">` : '<tr>'; };
-    x += L.length ? `<div class="tw"><table class="reg"><thead><tr><th>BILL NO. · DATE</th><th>PARTY</th><th>COMPANY</th><th>PRODUCT</th>${segCol ? '<th>SEG.</th>' : ''}<th class="num">BILL VALUE (₹)</th><th class="num">RECEIVED (₹)</th><th class="num">STILL DUE (₹)</th><th class="num" title="Days since the bill date; for a paid bill, the days it took to pay">DAYS</th><th>STATUS</th><th class="two">PAID ON /<br>LAST RECEIPT</th>${RK ? RK.th() : ''}</tr></thead><tbody>` +
-      pg.rows.map(b => `${rkTr(b)}<td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td><td class="party"><b>${h(b.party)}</b>${b.note ? `<small>${h(b.note)}</small>` : ''}</td><td class="co">${pl('comp', b.comp)}</td><td class="pr">${pl('prod', b.prod)}</td>${segCol ? `<td>${SEGC[b.seg] ? `<span class="sg"><i style="background:${SEGC[b.seg]}"></i>${segName(b.seg)}</span>` : dsh(segName(b.seg))}</td>` : ''}<td class="num">${inr(b.bill)}</td><td class="num${b.rec > EPS ? '' : ' dim'}">${b.rec > EPS ? inr(b.rec) : '–'}</td><td class="num${b.pend > EPS ? ' due' : ' dim'}">${b.pend > EPS ? inr(b.pend) : '0'}</td><td class="num">${b.days != null ? b.days : daysOf(b, c.today)}</td><td>${stChip(b.st)}</td><td>${b.paid ? fD(b.paid) : '<span class="dim">–</span>'}</td>${RK ? RK.td(b) : ''}</tr>`).join('') +
-      `</tbody><tfoot><tr><td>TOTAL · ${nB(L.length)}</td><td></td><td></td><td></td>${segCol ? '<td></td>' : ''}<td class="num">${inr(sumBy(L, b => b.bill))}</td><td class="num">${inr(sumBy(L, b => b.rec))}</td><td class="num">${inr(sumBy(L, b => b.pend))}</td><td></td><td></td><td></td>${RK ? '<td></td>' : ''}</tr></tfoot></table></div>${pg.foot}` : nothing('No bill matches these filters.');
-    return { html: x + '</div>', xl: { name: xlName(c, pk), aoa: [XL_BILL].concat(L.map(xlBill)) } };
+    x += L.length ? `<div class="tw"><table class="reg"><thead><tr><th>BILL NO. · DATE</th>${SP ? '<th>PARTY · SITE</th>' + SP.th() : '<th>PARTY</th>'}<th>COMPANY</th><th>PRODUCT</th>${segCol ? '<th>SEG.</th>' : ''}<th class="num">BILL VALUE (₹)</th><th class="num">RECEIVED (₹)</th><th class="num">STILL DUE (₹)</th><th class="num" title="Days since the bill date; for a paid bill, the days it took to pay">DAYS</th><th>STATUS</th><th class="two">PAID ON /<br>LAST RECEIPT</th>${RK ? RK.th() : ''}</tr></thead><tbody>` +
+      pg.rows.map(b => `${rkTr(b)}<td class="two vno"><b>${billNo(c, b)}</b><small>${fD(b.d)}</small></td>${SP ? SP.party(b) + SP.td(b) : `<td class="party"><b>${h(b.party)}</b>${b.note ? `<small>${h(b.note)}</small>` : ''}</td>`}<td class="co">${pl('comp', b.comp)}</td><td class="pr">${pl('prod', b.prod)}</td>${segCol ? `<td>${SEGC[b.seg] ? `<span class="sg"><i style="background:${SEGC[b.seg]}"></i>${segName(b.seg)}</span>` : dsh(segName(b.seg))}</td>` : ''}<td class="num">${inr(b.bill)}</td><td class="num${b.rec > EPS ? '' : ' dim'}">${b.rec > EPS ? inr(b.rec) : '–'}</td><td class="num${b.pend > EPS ? ' due' : ' dim'}">${b.pend > EPS ? inr(b.pend) : '0'}</td><td class="num">${b.days != null ? b.days : daysOf(b, c.today)}</td><td>${stChip(b.st)}</td><td>${b.paid ? fD(b.paid) : '<span class="dim">–</span>'}</td>${RK ? RK.td(b) : ''}</tr>`).join('') +
+      `</tbody><tfoot><tr><td>TOTAL · ${nB(L.length)}</td><td></td>${SP ? '<td></td>' : ''}<td></td><td></td>${segCol ? '<td></td>' : ''}<td class="num">${inr(sumBy(L, b => b.bill))}</td><td class="num">${inr(sumBy(L, b => b.rec))}</td><td class="num">${inr(sumBy(L, b => b.pend))}</td><td></td><td></td><td></td>${RK ? '<td></td>' : ''}</tr></tfoot></table></div>${pg.foot}` : nothing('No bill matches these filters.');
+    const xh = SP && SP.xh ? XL_BILL.slice(0, 3).concat(SP.xh, XL_BILL.slice(3)) : XL_BILL;   
+    const xr = SP && SP.xh ? b => { const r = xlBill(b); return r.slice(0, 3).concat(SP.xl(b), r.slice(3)); } : xlBill;
+    return { html: x + '</div>', xl: { name: xlName(c, pk), aoa: [xh].concat(L.map(xr)) } };
   }
   
   
@@ -4880,7 +4912,7 @@ if (typeof module !== 'undefined') module.exports = { normProd, refHas, cnCancel
   }
 
   const OSV = {
-    VER: '1.3.0', PAGES: PAGES.map(p => Object.assign({}, p)), COLOR: MODC, ICONS: IC, ic, esc: h,
+    VER: '1.4.0', PAGES: PAGES.map(p => Object.assign({}, p)), COLOR: MODC, ICONS: IC, ic, esc: h,
     parse, meta, scope, bucket, agg, options, filter, side, trend, fix,
     page: (st, data, host) => build(st, data, host).html, table: (st, data, host) => build(st, data, host).xl, build,
     menu, strip, total, draw, wire, render, fL, fD, fDT, lak,
@@ -6480,7 +6512,7 @@ var NOWCLK = (function () {
  
 (function () {
 'use strict';
-const APP_VER = 'v11.12 · 24-Dec-2026';
+const APP_VER = 'v11.13 · 29-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -6934,7 +6966,7 @@ const saveUi = () => store.set('ngb_erp_v5', { co: S.co, mod: S.mod, page: S.pag
 
 
 const PART_ALL = ['sale', 'dn', 'ovr', 'bill', 'tgt', 'rmk'];
-const PART_RAW = { sale: ['sale'], dn: ['dn'], ovr: ['override'], bill: ['dnBill'], tgt: ['targets', 'targetsError'], rmk: ['remarks', 'remarksError', 'rmkOld', 'rmkMe', 'rmkFrom', 'rmkSeen'] };   
+const PART_RAW = { sale: ['sale', 'sps'], dn: ['dn', 'spd'], ovr: ['override'], bill: ['dnBill'], tgt: ['targets', 'targetsError'], rmk: ['remarks', 'remarksError', 'rmkOld', 'rmkMe', 'rmkFrom', 'rmkSeen'] };   
 const PART_NAME = { sale: 'Sale', dn: 'DN', bill: 'DN-Bill' };    
 const pageOf = (mod, page) => (mod === 'UNB' && page === 'target') || (mod !== 'DN' && page === 'dnbill') ? 'dash' : page;
 function needParts(co, mod, page) {
@@ -6967,6 +6999,8 @@ function mergeParts(co, d) {
   if (raw.dnBill === undefined) raw.dnBill = null;
   if (raw.targetsError === undefined) raw.targetsError = '';
   if (parts.indexOf('rmk') >= 0) { raw.remarks = d.remarks && typeof d.remarks === 'object' ? d.remarks : {}; raw.remarksError = d.remarksError || ''; raw.rmkOld = !!d.rmkOld; }
+  if (parts.indexOf('sale') >= 0) raw.sps = d.sps && typeof d.sps === 'object' ? d.sps : null;   
+  if (parts.indexOf('dn') >= 0) raw.spd = d.spd && typeof d.spd === 'object' ? d.spd : null;
   const got = Object.assign({}, prev && prev.got);
   parts.forEach(p => { got[p] = now; });
   const at = Math.min.apply(null, Object.keys(got).map(p => got[p]).concat([now]));
@@ -8391,13 +8425,96 @@ function pageKpiUnb() {
 }
 
  
+
+
+
+
+
+
+
+const spAsk = a => a.concat(a.indexOf('sale') >= 0 ? ['sps'] : [], a.indexOf('dn') >= 0 ? ['spd'] : []);   
+const spOnS = () => !!(RAW && RAW.sps);   
+const spOnD = () => !!(RAW && RAW.spd);
+const spTh = () => '<th class="sp-h">PO/PI/CALL-UP<br>NO. · DATE</th>';
+const spNos = po => (Array.isArray(po) ? po.map(p => p[0]).filter(Boolean).join(', ') : '');
+const spDates = po => (Array.isArray(po) ? po.map(p => (p[1] ? fD(p[1]) : '')).filter(Boolean).join(', ') : '');
+function spTd(po) {
+  const L = Array.isArray(po) ? po.filter(p => p && p[0]) : [];
+  if (!L.length) return '<td class="sp-po"><span class="sp-none">—</span></td>';
+  const tip = L.map(p => p[0] + (p[1] ? ' dt. ' + fD(p[1]) : '')).join('\n');
+  return `<td class="two sp-po" title="${esc(tip)}"><b>${esc(L[0][0])}</b><small>${L[0][1] ? fD(L[0][1]) : ''}${L.length > 1 ? `<span class="sp-more">+${L.length - 1}</span>` : ''}</small></td>`;
+}
+ 
+function spParty(party, site, addr, note) {
+  const sub = note || site, tip = party + (note ? '\n' + note : site ? '\n' + site + (addr ? ', ' + addr : '') : '');
+  return `<td class="party two sp-alt" title="${esc(tip)}"><b>${esc(party)}</b><small>${sub ? esc(sub) : '—'}</small></td>`;
+}
+ 
+function spSpecX(spec) {
+  const add = (at, head, row, widths) => Object.assign({}, spec, {
+    head: spec.head.slice(0, at).concat(head, spec.head.slice(at)),
+    row: r => { const a = spec.row(r); return a.slice(0, at).concat(row(r), a.slice(at)); },
+    num: spec.num.map(i => (i >= at ? i + head.length : i)), dates: spec.dates.map(i => (i >= at ? i + head.length : i)),
+    widths: spec.widths.slice(0, at).concat(widths, spec.widths.slice(at)) });
+  if (S.mod === 'SALE') return spOnS() ? add(3, ['Site', 'Site Address', 'PO / PI / Call-up No.', 'PO / PI / Call-up Date'], r => [r.site || '', r.siteA || '', spNos(r.po), spDates(r.po)], [30, 40, 24, 16]) : spec;
+  return spOnD() ? add(8, ['PO / PI / Call-up No.', 'PO / PI / Call-up Date'], r => [spNos(r.po), spDates(r.po)], [24, 16]) : spec;
+}
+ 
+const SP_OS = {
+  of: b => { const m = OS.data && OS.data.sp, x = m ? m[String(b.co || '').toUpperCase() + '|' + cnK(b.no)] : null;
+    return Array.isArray(x) ? { s: String(x[0] == null ? '' : x[0]), a: String(x[1] == null ? '' : x[1]), po: Array.isArray(x[2]) ? x[2] : [] } : null; },
+  party: b => { const x = SP_OS.of(b); return spParty(b.party, x ? x.s : '', x ? x.a : '', b.note); },
+  th: () => spTh(),
+  td: b => { const x = SP_OS.of(b); return spTd(x ? x.po : []); },
+  q: b => { const x = SP_OS.of(b); return x ? [x.s, x.a, spNos(x.po)].join(' ') : ''; },
+  xh: ['SITE', 'SITE ADDRESS', 'PO / PI / CALL-UP NO.', 'PO / PI / CALL-UP DATE'],
+  xl: b => { const x = SP_OS.of(b); return x ? [x.s, x.a, spNos(x.po), spDates(x.po)] : ['', '', '', ''] }
+};
+
+
+const SPS = { run: false, t: 0, redraw: false };
+function spSyncSoon() {
+  if (!GAS || SPS.run || Date.now() - SPS.t < 5 * 60000) return;
+  SPS.run = true; SPS.t = Date.now();
+  setTimeout(() => spSyncStep(0, 0), 1500);
+}
+function spSyncStep(k, wrote) {
+  const who = AUTH.t + '|' + ADM.t;
+  gsr()
+    .withSuccessHandler(json => {
+      let r = null;
+      try { r = typeof json === 'string' ? JSON.parse(json) : json; } catch (e) { r = null; }
+      if (who !== AUTH.t + '|' + ADM.t || !r || !r.ok || r.needLogin) { SPS.run = false; return; }
+      wrote += (+r.added || 0) + (+r.updated || 0);
+      if (r.left > 0 && k < 30) { setTimeout(() => spSyncStep(k + 1, wrote), 400); return; }
+      SPS.run = false;
+      if (wrote) spReload(S.co, 0);
+    })
+    .withFailureHandler(() => { SPS.run = false; })
+    .spSync(AUTH.t);
+}
+function spReload(co, n) {
+  if (co !== S.co || !CACHE[co]) return;
+  if (LOAD[co]) { if (n < 10) setTimeout(() => spReload(co, n + 1), 3000); return; }
+  const got = gotParts(co), parts = ['sale', 'dn'].filter(p => got[p]);
+  if (!parts.length) return;
+  SPS.redraw = true;
+  loadGas(true, parts, true);
+}
+ 
+function spRedraw(co) {
+  if (!SPS.redraw) return;
+  SPS.redraw = false;
+  if (co === S.co && S.page === 'reg' && !osOn() && !adOn() && !bgOn() && $('#regBody')) renderRegBody();
+}
+
 function regRows() {
   const q = S.q.trim().toLowerCase();
   let rs;
   if (S.mod === 'UNB') { rs = MODEL.dn.filter(r => pass(r) && isUnb(r)); rs.sort((a, b) => a.dn - b.dn || (a.no < b.no ? -1 : 1)); }
   else { rs = rows(); rs.sort((a, b) => b.dn - a.dn || (a.no < b.no ? 1 : -1)); }
   if (S.sort === 'rev') rs.reverse();
-  if (q) rs = rs.filter(r => [r.no, r.party, r.comp, r.prod, r.ro, r.ref, r.d, fD(r.d), r.invNo, rmkFind(r)].join(' ').toLowerCase().includes(q));
+  if (q) rs = rs.filter(r => [r.no, r.party, r.comp, r.prod, r.ro, r.site, r.siteA, spNos(r.po), r.ref, r.d, fD(r.d), r.invNo, rmkFind(r)].join(' ').toLowerCase().includes(q));   
   return rs;
 }
 const sortLabel = () => (S.mod === 'UNB') === (S.sort !== 'rev') ? 'Oldest first' : 'Newest first';
@@ -8433,23 +8550,23 @@ function regBody() {
     const inv = rs.filter(r => r.inv), cn = rs.filter(r => !r.inv);
     chips = [['#EEF0FF', '#4F46E5', 'receipt', `Invoices · ${fN(inv.length)}`, RL(sum(inv))], ['#FDECEC', '#C2302F', 'fileMinus', `Credit notes · ${fN(cn.length)}`, RL(sum(cn))], ['#E7F7EE', '#0F7A37', 'rupee', 'Net sale', RL(sum(rs))], ['#F1F4F8', '#475569', 'calendar', 'Latest bill',
         latest ? `${fD(latest.d)} · ${latest.inv ? tvA('SALE', latest.no) : esc(latest.no)}` : '—']];
-    head = '<th>VOUCHER NO. · DATE</th><th>PARTY</th><th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th>UNIT</th><th>TYPE</th><th class="r">VALUE (₹)</th><th>DN REFERENCE</th>' + rmkTh();
-    line = (r, k) => `<tr class="${r.inv ? '' : 'cn'}${rmkTrK(r)}" style="--d:${k * 18}ms"><td class="two vno"><b>${r.inv ? tvA('SALE', r.no) : esc(r.no)}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td><td class="party" title="${esc(r.party)}"><span>${esc(r.party)}</span></td><td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod',
+    head = '<th>VOUCHER NO. · DATE</th>' + (spOnS() ? '<th>PARTY · SITE</th>' + spTh() : '<th>PARTY</th>') + '<th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th>UNIT</th><th>TYPE</th><th class="r">VALUE (₹)</th><th>DN REFERENCE</th>' + rmkTh();
+    line = (r, k) => `<tr class="${r.inv ? '' : 'cn'}${rmkTrK(r)}" style="--d:${k * 18}ms"><td class="two vno"><b>${r.inv ? tvA('SALE', r.no) : esc(r.no)}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${spOnS() ? spParty(r.party, r.site, r.siteA, '') + spTd(r.po) : `<td class="party" title="${esc(r.party)}"><span>${esc(r.party)}</span></td>`}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod',
         r.prod)}</td><td>${esc(r.unit)}</td>
       <td><span class="typ ${r.inv ? 'inv' : 'cn'}">${r.inv ? 'Invoice' : 'Credit note'}</span></td><td class="r ${r.v < 0 ? 'bad' : ''}"><b>${Ru(r.v)}</b></td><td class="ref" title="${esc(r.ref)}"><span>${r.ref ? tvAs('DN', r.ref, r.inv ? r.no : '') : '—'}</span></td>${rmkTd(r)}</tr>`;
   } else if (S.mod === 'DN') {
     const b = rs.filter(r => r.status === 'BILLED'), u = rs.filter(isUnb);
     chips = [['#E2F6F3', '#0D9488', 'truck', `DN · ${fN(N)}`, RL(sum(rs))], ['#E7F7EE', '#0F7A37', 'checkc', `Billed · ${fN(b.length)}`, RL(sum(b))], ['#FFF3DD', '#B45309', 'hourglass', `Unbilled · ${fN(u.length)}`, RL(sum(u))], ['#F1F4F8', '#475569', 'calendar', 'Latest DN', latest ? `${fD(
         latest.d)} · ${tvA('DN', latest.no)}` : '—']];
-    head = '<th>DN NO. · DATE</th><th>PARTY · SITE / RO</th><th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th>UNIT</th><th class="r">VALUE (₹)</th><th>BILLING</th>' + rmkTh();
-    line = (r, k) => `<tr style="--d:${k * 18}ms"${rmkTrA(r)}><td class="two vno"><b>${tvA('DN', r.no, { billed: r.status === 'BILLED' ? tvFirst(r.invNo) : '' })}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${partyCell(r)}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod', r.prod)}</td><td>${esc(r.unit)}</td><td class="r"><b>${Ru(r.v)}</b></td><td>${billPill(
+    head = '<th>DN NO. · DATE</th><th>PARTY · SITE / RO</th>' + (spOnD() ? spTh() : '') + '<th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th>UNIT</th><th class="r">VALUE (₹)</th><th>BILLING</th>' + rmkTh();
+    line = (r, k) => `<tr style="--d:${k * 18}ms"${rmkTrA(r)}><td class="two vno"><b>${tvA('DN', r.no, { billed: r.status === 'BILLED' ? tvFirst(r.invNo) : '' })}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${partyCell(r)}${spOnD() ? spTd(r.po) : ''}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod', r.prod)}</td><td>${esc(r.unit)}</td><td class="r"><b>${Ru(r.v)}</b></td><td>${billPill(
         r)}</td>${rmkTd(r)}</tr>`;
   } else {
     const o60 = rs.filter(r => r.age > TARGETS.UNB.Y), oldest = rs.reduce((x, r) => (!x || r.age > x.age ? r : x), null), avg = N ? sumA(rs.map(r => r.age)) / N : 0;
     chips = [['#FFF3DD', '#B45309', 'hourglass', `Unbilled DN · ${fN(N)}`, RL(sum(rs))], ['#FDECEC', '#C2302F', 'alert', `Over ${TARGETS.UNB.Y} days · ${fN(o60.length)}`, RL(sum(o60))], ['#F1F4F8', '#475569', 'clock', 'Oldest DN', oldest ? `${oldest.age} days · ${fD(oldest.d)}` : '—'], ['#EEF4FF',
         '#24406E', 'scale', 'Average age', `${Math.round(avg)} days`]];
-    head = '<th>DN NO. · DATE</th><th>PARTY · SITE / RO</th><th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th class="r">VALUE (₹)</th><th>AGE</th>' + rmkTh() + (CAN_EDIT ? '<th>ACTION</th>' : '');
-    line = (r, k) => `<tr style="--d:${k * 18}ms"${MARK && MARK.no === r.no ? ' class="cur' + rmkTrK(r) + '"' : rmkTrA(r)}><td class="two vno"><b>${tvA('DN', r.no)}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${partyCell(r)}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod', r.prod)}</td>
+    head = '<th>DN NO. · DATE</th><th>PARTY · SITE / RO</th>' + (spOnD() ? spTh() : '') + '<th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th class="r">VALUE (₹)</th><th>AGE</th>' + rmkTh() + (CAN_EDIT ? '<th>ACTION</th>' : '');
+    line = (r, k) => `<tr style="--d:${k * 18}ms"${MARK && MARK.no === r.no ? ' class="cur' + rmkTrK(r) + '"' : rmkTrA(r)}><td class="two vno"><b>${tvA('DN', r.no)}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${partyCell(r)}${spOnD() ? spTd(r.po) : ''}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod', r.prod)}</td>
       <td class="r"><b>${Ru(r.v)}</b></td><td><span class="age" style="background:${ageCol(r.age)}">${r.age} d</span></td>${rmkTd(r)}${CAN_EDIT ? `<td class="acts">${markCell(r)}</td>` : ''}</tr>`;
   }
   const cols = (head.match(/<th/g) || []).length;
@@ -8472,7 +8589,7 @@ function pageReg() {
       'Credit notes in red' : S.co !== 'NGB' ? 'Billing status from the DN numbers written in the bills' + (ovrOn() ? ' + DN Override' : '') : 'Billing status from invoices + DN Override';
   return pageHead('Register', `Every Sale invoice, DN and Unbilled DN for the current filters · search${PERM.export ? ', export' : ''}${CAN_EDIT ? ' or mark billed' : ''}`, right) + context() + `<div class="card">
     <div class="rtop"><div class="rtabs" role="group" aria-label="Register">${tabs}</div><span class="rnote">${rnote}</span></div>
-    <div class="rbar"><label class="search rmk-s">${ic('search', 16)}<input id="regQ" type="search" placeholder="Search voucher / DN no., party, company, product, site${rmkOn() ? ', remark' : ''}…" value="${esc(S.q)}" aria-label="Search the register" autocomplete="off"></label>
+    <div class="rbar"><label class="search rmk-s">${ic('search', 16)}<input id="regQ" type="search" placeholder="Search voucher / DN no., party, site, PO / PI / call-up no., company, product${rmkOn() ? ', remark' : ''}…" value="${esc(S.q)}" aria-label="Search the register" autocomplete="off"></label>
       <div class="rctl"><button type="button" class="btn ghost rp" id="sortBtn">${ic('calendar', 15)}${sortLabel()}</button><label class="btn ghost rsz">Rows <select id="rowsSel" aria-label="Rows per page">${[15, 30, 50, 100].map(n => `<option value="${n}"${n === S.size ? ' selected' :
           ''}>${n}</option>`).join('')}</select></label></div></div>
     <div id="regBody">${regBody()}</div></div>`;
@@ -8855,6 +8972,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.13', '29-Dec-2026', 'Site and PO / PI / Call-up no.: the Sale Register, the Outstanding Bill Register and the DN tabs (Delivery notes, Unbilled DN) show the site of each bill or DN under the party and its PO / PI / call-up no. and date in a new column PO/PI/CALL-UP NO. · DATE, both read from the Tally voucher (Consignee, Order No.); search finds them and Export to Excel carries them. The NGB Target ERP CRM page shows the same.'],
     ['v11.12', '24-Dec-2026', 'Remarks as a chat with the CRMs: a REMARKS place on every row of the Outstanding Bill Register and the Advance Customer List too. A remark of a CRM comes to the bell of the admin and the sub admins, who answer in the same box; Work resolved (admin, sub admin or CRM) closes the work on both sides, the Resolved tab keeps it 30 days; a remark to a CRM makes that row blink on their page and shows in their bell. The NGB Target ERP CRM page writes to the same Remarks tab.'],
     ['v11.11', '19-Dec-2026', 'BG: a new module after Advance, named after the bank in Mail Settings › BG bank (ICICI BANK BG), with BG Dashboard, Expiry & Return, Analysis and BG Register, from the BG sheet (BG Analysis Dashboard › BG Master, only read). Click a BG no. for its popup with Open BG PDF. The admin and SEE ALL sub admins always see it; others only when they are in Mail Settings › Who can see BG (emails).'],
     ['v11.10', '18-Dec-2026', 'Yellow strip: the date and time now (India time) on the right, ticking each second, on every page. On narrower computer screens a shorter date (18-Dec-26 \u00b7 11:00 AM); on a phone the short date with seconds.'],
@@ -8921,7 +9039,7 @@ function filterText() {
   return f.join('  |  ');
 }
 const xDate = iso => { const [y, m, d] = iso.split('-').map(Number); return (Date.UTC(y, m - 1, d) - Date.UTC(1899, 11, 30)) / 864e5; };
-function regSpec() { return rmkSpec(regSpec0()); }    
+function regSpec() { return rmkSpec(spSpecX(regSpec0())); }   
 function regSpec0() {
   if (S.mod === 'SALE') return { title: 'SALE REGISTER', file: 'Sale_Register',
     head: ['Date', 'Voucher No', 'Party Name', 'Segment', 'Group', 'Company', 'Product', 'Unit', 'State', 'Type', 'Value ₹ (exc. GST)', 'Value ₹ Lacs', 'Delivery Note No & Date'],
@@ -9197,6 +9315,7 @@ const OSH = {
   get today() { return todayIso(); },
   get canExport() { return !!PERM.export; },
   get rmk() { return rmkXOn() ? RMK_HOOK.os : null; },   
+  get sp() { return OS.data && OS.data.sp ? SP_OS : null; },   
   logo: (k, px) => coLogo(k, px),
   coName: k => coName(k),
   link: (co, no) => (tvOk() && no ? TV.link(co, 'SALE', no, { date: osBillDay(co, no) }) : ''),   
@@ -9255,8 +9374,9 @@ function osLoad(quiet) {
       if (d.needLogin) { osLive(); if (!LOAD[S.co]) loadGas(); return; }   
       if (d.err === 'see') { const was = osOn(); osSeeSet({ osSee: false }); if (was) osToErp(); return; }
       if (d.err || !d.ok) { osFail(d.err === 'sheet' ? 'The All Company Outstanding sheet could not be read. Press Try again; if it happens again, tell the admin.' : 'Outstanding could not be read (' + esc(d.err || 'no data') + ').', quiet); return; }
-      const raw = JSON.stringify([d.cols, d.bills, d.mcols, d.meta, d.log]), same = !!OS.data && OS.raw === raw;
-      if (!same) OS.data = { bills: OSV.parse(d.cols || [], d.bills || []), meta: OSV.meta(d.mcols || [], d.meta || []), log: Array.isArray(d.log) ? d.log : [] };
+      const raw = JSON.stringify([d.cols, d.bills, d.mcols, d.meta, d.log, d.sp || null]), same = !!OS.data && OS.raw === raw;   
+      if (!same) OS.data = { bills: OSV.parse(d.cols || [], d.bills || []), meta: OSV.meta(d.mcols || [], d.meta || []), log: Array.isArray(d.log) ? d.log : [],
+        sp: d.sp && typeof d.sp === 'object' ? d.sp : null };
       OS.raw = raw; OS.at = Date.now(); OS.err = '';
       if (!osOn()) return;
       if (same && quiet) { osLive(); renderStrip(); renderSide(); return; }
@@ -10023,11 +10143,11 @@ function loadGas(auto, only, pre) {
         d.rmkOld = true; d.remarks = {}; if (Array.isArray(d.parts)) d.parts = d.parts.concat('rmk');
       }
       const had = Object.assign({}, gotParts(co));    
-      if (!err) CACHE[co] = mergeParts(co, d);
+      if (!err) { CACHE[co] = mergeParts(co, d); if (ask.indexOf('sale') >= 0 || ask.indexOf('dn') >= 0) spSyncSoon(); }   
       if (co !== S.co) { setLive(LIVE.s, LIVE.t); return; }
       if (err) { fail('The data came back incomplete: ' + esc(err) + '. Check the SALE and DN tabs, then press Refresh.'); return; }
       if (soft) rmkSoft(co);
-      else if (pre && !needParts(co, S.mod, S.page).some(p => ask.indexOf(p) >= 0 && !had[p])) useCoData(co);    
+      else if (pre && !needParts(co, S.mod, S.page).some(p => ask.indexOf(p) >= 0 && !had[p])) { useCoData(co); spRedraw(co); }    
       else useCo(co, !!auto);
       if (ask.indexOf('rmk') >= 0) rmkAfterRead(co, !!auto);
       if (!auto && !d.co) toast('Code.gs in Apps Script is older than v7: N.G. Brothers works, but ZIPL, ITPL and the Target ERP button need the v8 Code.gs. Paste it, Save, and deploy a new version.', 'err', 0);
@@ -10044,7 +10164,7 @@ function loadGas(auto, only, pre) {
       fail('Google could not read the ' + esc(coNick(co)) + ' sheets: ' + esc(err && err.message ? err.message : err) + '. Press Refresh to try again.');
       if (soft && S.page === 'reg' && $('#regBody')) renderRegBody(true);
     })
-    .getErpData(co, AUTH.t, ask);
+    .getErpData(co, AUTH.t, spAsk(ask));   
 }
 function useCo(co, quiet) {
   const c = CACHE[co];
