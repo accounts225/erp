@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>
-/* NGB website edition (v11.13, 29-Dec-2026; v11.12, 24-Dec-2026; v11.11, 19-Dec-2026; v11.10, 18-Dec-2026; v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
+/* NGB website edition (v11.14, 30-Dec-2026; v11.13, 29-Dec-2026; v11.12, 24-Dec-2026; v11.11, 19-Dec-2026; v11.10, 18-Dec-2026; v11.9, 17-Dec-2026; v11.8, 16-Dec-2026; v11.7, 16-Dec-2026; v11.6, 16-Dec-2026; v11.5, 14-Dec-2026; v11.4, 14-Dec-2026; v11.3, 11-Dec-2026; v11.2, 11-Dec-2026; v11.1, 10-Dec-2026; v11.0, 3-Dec-2026; v10.2, 2-Dec-2026; v10.1 2-Dec-2026; v10.0 26-Nov-2026): the ERP app for the phone and the laptop. Same page as on Google Apps Script,
    but on a normal website, so it opens in any browser window and can be installed (Install app / Add to Home Screen).
    It talks to the Apps Script with fetch (POST, text/plain, no cookies, no Google account). The Apps Script checks
    everything: email + own password (or the one-time code the first time), which ERP opens, the sign out after no click.
@@ -109,7 +109,7 @@
 })();
 </script>
 
-<!-- NGB MIS ERP · website / app edition v11.13 (29-Dec-2026) of the Index (HTML file) · v11.13 · 29-Dec-2026 (Site and PO / PI / Call-up no.: the site under the party and the PO/PI/CALL-UP NO. · DATE column in the Sale Register, the DN tabs and the Outstanding Bill Register; sps / spd parts, spSync in the background; OSV 1.4.0) · v11.12 · 24-Dec-2026 (remarks as a chat with the CRMs: Work resolved, the bell's Open / Resolved tabs, the row that blinks, REMARKS in the Outstanding Bill Register and the Advance Customer List; part chat, CHV 1.0.0; OSV 1.3.0, ADV 1.2.0) · v11.11 · 19-Dec-2026 (BG: the ICICI BANK BG module, BG Dashboard, Expiry & Return, Analysis, BG Register, the BG popup; part bg, BGV 1.0.0) · v11.10 · 18-Dec-2026 (Yellow strip: the date and time now; part clk, NOWCLK 1.0.0) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
+<!-- NGB MIS ERP · website / app edition v11.14 (30-Dec-2026) of the Index (HTML file) · v11.14 · 30-Dec-2026 (Mark billed asks the invoice no. and date: a popup in Unbilled DN; Delivery notes shows them; the main admin and sub admins with MARK BILLED Yes) · v11.13 · 29-Dec-2026 (Site and PO / PI / Call-up no.: the site under the party and the PO/PI/CALL-UP NO. · DATE column in the Sale Register, the DN tabs and the Outstanding Bill Register; sps / spd parts, spSync in the background; OSV 1.4.0) · v11.12 · 24-Dec-2026 (remarks as a chat with the CRMs: Work resolved, the bell's Open / Resolved tabs, the row that blinks, REMARKS in the Outstanding Bill Register and the Advance Customer List; part chat, CHV 1.0.0; OSV 1.3.0, ADV 1.2.0) · v11.11 · 19-Dec-2026 (BG: the ICICI BANK BG module, BG Dashboard, Expiry & Return, Analysis, BG Register, the BG popup; part bg, BGV 1.0.0) · v11.10 · 18-Dec-2026 (Yellow strip: the date and time now; part clk, NOWCLK 1.0.0) · v11.9 · 17-Dec-2026 (Outstanding: an older bill's popup; part tv takes the bill date: No Tally copy of this older bill) · v11.8 · 16-Dec-2026 (Advance: Clear all filters clears everything, the search only on the Customer List, the CUSTOMER list follows the company; part adv = ADV 1.1.0) · v11.7 · 16-Dec-2026 (DN-Bill Report: a bill that credit notes cancelled in full is left out; goes with Code.gs v11.7) · v11.6 · 16-Dec-2026 (Outstanding: the Bill to Payment Report in place of the All Company Summary, OSV 1.2.0) · v11.5 · 14-Dec-2026 (Advance: the ADVANCE module, Advance Dashboard, Customer List, the company popup; part adv) · v11.4 · 14-Dec-2026 (Users › CAN SEE choice 3: the All Company ERP of the own projects of a CRM, My CRM Target; Sub Admins › SEE ALL) · v11.3 · 11-Dec-2026 (Outstanding: the company / product popup, OSV 1.1.0) · v11.2 · 11-Dec-2026 (Users › CAN SEE: All Company ERP with / without Target ERP) · v11.1 · 10-Dec-2026 (Outstanding: the OSV module, part 'os'; getOutstanding) · v11.0 · 3-Dec-2026 (a click on a DN / invoice no. opens it as Tally prints it: the TV popup, getTallyVoucher) · v10.2 · 2-Dec-2026 (the DN-Bill Report is in the DN menu now, right under DN Dashboard, not in the Sale menu; the page itself does not change) · v10.1 · 2-Dec-2026 (Register and DN-Bill Report open at once: the other N.G. Brothers sheets are read in the background after the first page; Google gets 40 seconds to answer a read, then the page says so and shows Try again instead of waiting for ever) · v10.0 · 27-Nov-2026 (the app for the phone and the laptop: one sign-in page, the email first, then your own password, First time / Forgot password by a 6-digit OTP, Install app, Users › CAN SEE decides which ERP opens, App Login Log; goes with Code.gs v10.0, Access.gs v10.0 and the new App.gs) · v9.10 · 27-Nov-2026 (Users › CAN SEE: Target ERP · own targets → the login page sends the email to the NGB Target ERP; Target ERP · all CRMs → after the code only the Target dashboard; goes with Access.gs and Code.gs v9.10) · v9.9 · 27-Nov-2026 (no approval for new people: with Mail Settings › Approval for new people = Off a company email that is not on the list opens the ERP after the code, and the code page asks a new person for their full name once; goes with Access.gs v9.9, Code.gs v9.8 does not change) · v9.8.1 · 26-Nov-2026 (short screens: the Not billed list and the Remarks list keep their room; Code.gs v9.8 and Access.gs v9.5 do not change) · v9.8 · 26-Nov-2026 (Indinno (ITPL): Mark billed / Not billable in the Unbilled register too, the same way as Zenexel; goes with Code.gs v9.8 and Access.gs v9.5, which does not change) · v9.7 · 26-Nov-2026 (Zenexel: Mark billed / Not billable in the Unbilled register; goes with Code.gs v9.7 and Access.gs v9.5, which does not change) · v9.6 · 24-Nov-2026 (Not billed popup on the DN-Bill Report: click a NOT BILLED amount of "DN month → bill month" to see those DN; goes with Code.gs and Access.gs v9.5, which do not change) · v9.5 · 19-Nov-2026 (remarks beside every Sale invoice, DN and Unbilled DN in the Register; goes with Code.gs and Access.gs v9.5) · v9.4 · 19-Nov-2026 · build 2 (the page code has no comments: Apps Script cut one in the wrong place in build 1) (left bar of icons: Company, Module, Menu; skeleton loading; each page reads only its own sheets) · v9.3.1 · 19-Nov-2026 (admin sign in: EMAIL ID, USER ID, PASSWORD; first time or forgot: a code by email) · v9.3 · 19-Nov-2026 (sub admins: own user ID + password, rights per person) · v9.2 · 18-Nov-2026 (the admin signs in with Admin ID + password) · v9 · 17-Nov-2026 (Admin → User → Sub user, email + OTP sign-in) · based on v8 · 13-Nov-2026 (DN-Bill Report page; v7: NGB / ZIPL / ITPL tabs, ₹ … L, Target ERP button) · goes with Code.gs v8 (13-Nov-2026) -->
 <script>
 
 
@@ -128,9 +128,9 @@
       + 'paste Index again (Script_Copy_Kit.html, Copy Index) and Save. The last line of Index must be &lt;/html&gt;. '
       + 'Then Deploy, Manage deployments, Edit, Version: New version, Deploy, and press Ctrl+Shift+R on this page. '
       + 'If the Index file is complete, open this link in a Chrome Incognito window (Ctrl+Shift+N): if it opens there, a Chrome extension or setting is blocking it.</p>'
-      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.13 · 29-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
+      + '<p style="margin:0;font-size:12px;color:#5b6b80">Index v11.14 · 30-Dec-2026' + (ua ? ' · ' + ua.join(' ') : '') + '</p></div>';
   }
-  var BUILT = 'engine 368 lines, longest 208 (line 297) · tv 1317 lines, longest 12127 (line 247) · os 1132 lines, longest 5077 (line 19) · adv 420 lines, longest 2941 (line 18) · clk 44 lines, longest 161 (line 10) · bg 744 lines, longest 4676 (line 16) · chat 374 lines, longest 1483 (line 17) · ui 5103 lines, longest 854 (line 2481)';    
+  var BUILT = 'engine 370 lines, longest 208 (line 299) · tv 1317 lines, longest 12127 (line 247) · os 1132 lines, longest 5077 (line 19) · adv 420 lines, longest 2941 (line 18) · clk 44 lines, longest 161 (line 10) · bg 744 lines, longest 4676 (line 16) · chat 374 lines, longest 1483 (line 17) · ui 5293 lines, longest 854 (line 2668)';    
   function scan() {
     try {
       var ss = document.getElementsByTagName('script'), r = [], i, t, ls, j, mx, at, m;
@@ -1408,6 +1408,77 @@ tr:hover .rmk-add,.rmk-add:focus-visible{border-style:solid;border-color:var(--a
 .rmk-save[disabled]{opacity:.5;cursor:default;transform:none}
 .rmk-grab{display:none}
 @keyframes rmkUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+/* v11.14 (30-Dec-2026): Mark billed asks the invoice no. and the invoice date (a popup in the Remarks popup's look) */
+.mw.mb-mw .mbox.mb-box{width:min(640px,100%);display:flex;flex-direction:column;overflow:visible}
+.mb-box>*{flex:none}
+.mb-box .mtop{border-radius:22px 22px 0 0;--ac2:#22C55E}
+.mb-box .mtop h2{font-size:25px;flex-wrap:wrap;row-gap:6px;padding-right:44px}
+.mb-box .mtop h2 .pill{font-size:12px;padding:4px 10px}
+.mb-body{padding:22px 24px 6px}
+.mb-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
+.mb-f{display:flex;flex-direction:column;gap:7px;position:relative;min-width:0}
+.mb-l{font-size:11px;font-weight:700;letter-spacing:.13em;color:#475569}
+.mb-l i{color:#DC2626;font-style:normal;margin-left:3px}
+.mb-in{display:flex;align-items:center;gap:9px;height:46px;border:1.5px solid #D9E0EA;border-radius:12px;padding:0 6px 0 12px;background:#fff;color:#64748B}
+.mb-in:focus-within{border-color:#F59E0B;box-shadow:0 0 0 4px rgba(245,158,11,.16)}
+.mb-in.good{border-color:#16A34A}
+.mb-in.good:focus-within{box-shadow:0 0 0 4px rgba(22,163,74,.14)}
+.mb-in.bad{border-color:#DC2626;box-shadow:0 0 0 4px rgba(220,38,38,.12)}
+.mb-in input{border:0;outline:0;font:inherit;font-size:15px;font-weight:650;flex:1;min-width:0;width:100%;height:100%;color:#0F172A;background:transparent;font-variant-numeric:tabular-nums}
+.mb-in input::placeholder{color:#94A3B8;font-weight:500}
+.mb-in input[readonly]{color:#64748B}
+.mb-calb{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:#F1F5F9;color:#334155;flex:none}
+.mb-in:focus-within .mb-calb,.mb-calb[aria-expanded="true"]{background:#FEF3C7;color:#B45309}
+.mb-msg{font-size:12px;line-height:1.4;display:flex;gap:6px;align-items:flex-start;min-height:17px}
+.mb-msg svg{flex:none;margin-top:1px}
+.mb-h{color:#64748B}
+.mb-e{color:#B91C1C;font-weight:600;font-size:12.5px}
+.mb-ok{color:#15803D;font-weight:600;font-size:12.5px}
+.mb-what{margin:18px 0 4px;padding:12px 14px;border-radius:12px;background:#F0FDF4;border:1px solid #BBF7D0;color:#14532D;font-size:13px;line-height:1.55;display:flex;gap:10px}
+.mb-what svg{flex:none;margin-top:2px;color:#16A34A}
+.mb-gb{display:inline-flex;align-items:center;gap:4px;color:#15803D;font-weight:700;white-space:nowrap;vertical-align:-2px}
+.mb-gb svg{margin:0 !important;color:#16A34A}
+.mb-err{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#FEF2F2;border:1px solid #FECACA;color:#991B1B;font-size:12.5px;font-weight:600;line-height:1.45;display:flex;gap:8px;align-items:flex-start}
+.mb-err[hidden]{display:none}
+.mb-err svg{flex:none;margin-top:1px}
+.mb-foot{display:flex;align-items:center;gap:10px;padding:14px 24px 18px;margin-top:10px;border-top:1px solid #EEF2F7}
+.mb-who{flex:1;min-width:0;font-size:12px;color:#64748B;display:flex;gap:7px;align-items:center;line-height:1.4}
+.mb-who svg{flex:none}
+.mb-foot .btn{margin-top:0}
+.mb-save{background:linear-gradient(135deg,#22A45D,#15803D);color:#fff;box-shadow:0 8px 18px -8px #15803D}
+.mb-save[disabled]{opacity:.42;box-shadow:none;cursor:default}
+.mb-cal{position:absolute;z-index:5;top:76px;right:0;width:300px;background:#fff;border:1px solid #E2E8F0;border-radius:16px;box-shadow:0 24px 48px -16px rgba(15,23,42,.35);padding:14px 14px 12px}
+.mb-cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.mb-cal-h b{font-size:14px;font-weight:700;color:#0F172A}
+.mb-cal-h button{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:#F1F5F9;color:#334155;font-size:16px;font-weight:700}
+.mb-cal-h button[disabled]{opacity:.35;cursor:default}
+.mb-cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.mb-cal-g .wd{font-size:10.5px;font-weight:700;color:#94A3B8;letter-spacing:.06em;padding:2px 0 4px}
+.mb-cal-g .d{height:32px;display:grid;place-items:center;border-radius:9px;font-size:13px;font-weight:600;color:#0F172A;font-variant-numeric:tabular-nums;background:none}
+.mb-cal-g .d:hover:not([disabled]){background:#F1F5F9}
+.mb-cal-g .d.off{color:#CBD5E1;text-decoration:line-through;text-decoration-color:#E2E8F0;cursor:default}
+.mb-cal-g .d.dn{box-shadow:inset 0 0 0 1.5px #94A3B8}
+.mb-cal-g .d.today{box-shadow:inset 0 0 0 1.5px #F59E0B;color:#B45309}
+.mb-cal-g .d.sel{background:linear-gradient(135deg,#22A45D,#15803D);color:#fff;box-shadow:0 6px 14px -6px #15803D}
+.mb-cal-f{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:10px;padding-top:9px;border-top:1px solid #F1F5F9;font-size:11.5px;color:#64748B}
+.mb-cal-f i{font-style:normal;display:inline-flex;align-items:center;gap:5px;flex:none}
+.mb-cal-f i::before{content:"";width:12px;height:12px;border-radius:4px;box-shadow:inset 0 0 0 1.5px #F59E0B}
+.mb-hand{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:0 6px;border-radius:6px;background:#EEF2FF;color:#3730A3;font-size:10px;font-weight:700;letter-spacing:.03em;vertical-align:1px;line-height:1.7}
+.mb-invl{display:block;margin-top:5px;font-size:11.5px;line-height:1.3;color:#0F172A;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mb-invl small{display:inline;color:#64748B;font-weight:500;font-size:11px}
+@media (max-width:860px){
+  .mw.mb-mw{padding:0;place-items:end stretch}
+  .mw.mb-mw .mbox.mb-box{width:100%;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;animation:rmkUp .35s var(--ease) both}
+  .mb-box .mtop{padding:16px 16px 14px}
+  .mb-box .mtop h2{font-size:19px;gap:8px}
+  .mb-box .mtop .mclose{right:12px;top:12px}
+  .mb-body{padding:16px 16px 4px}
+  .mb-grid{grid-template-columns:1fr;gap:14px}
+  .mb-cal{position:static;width:auto;box-shadow:none;margin-top:2px}
+  .mb-foot{padding:12px 16px 16px;flex-wrap:wrap}
+  .mb-who{flex-basis:100%}
+  .mb-foot .btn{flex:1;justify-content:center}
+}
 @media (max-width:860px){
   th.rmk-h,td.rmk{display:none}
   .reg td.vno b{display:inline-block}
@@ -2086,7 +2157,7 @@ table.reg td.party.sp-alt small{display:block;font-size:11.5px;color:#64748B;mar
 <div class="nojs">
 <b>JavaScript is turned off for this page</b>
 <p>The ERP needs JavaScript. In Chrome: ⋮ menu → Settings → Privacy and security → Site settings → JavaScript → choose “Sites can use JavaScript”, and remove script.google.com and googleusercontent.com from “Not allowed to use JavaScript”. A script-blocker extension can do the same: allow this site there. Then reload this page.</p>
-<p class="bver">Index v11.13 · 29-Dec-2026</p>
+<p class="bver">Index v11.14 · 30-Dec-2026</p>
 </div>
 </noscript>
 <div class="boot">
@@ -2101,13 +2172,14 @@ table.reg td.party.sp-alt small{display:block;font-size:11.5px;color:#64748B;mar
 <li>If it does not open there either, the Index file in Apps Script is not complete: paste it again (the last line must be &lt;/html&gt;), Save, and deploy a new version.</li>
 </ol>
 </div>
-<p class="bver">Index v11.13 · 29-Dec-2026</p>
+<p class="bver">Index v11.14 · 30-Dec-2026</p>
 </div>
 </div>
 </main>
 </div>
 <div class="mw" id="modal" hidden></div>
 <div class="mw rmk-mw" id="rmkModal" hidden></div>
+<div class="mw mb-mw" id="mbModal" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <script>'NGB-ERP part engine';
  
@@ -2187,8 +2259,10 @@ function buildModel(raw, localOverride, asOnIso) {
     const o = ov[r.no];
     if (o) st = (typeof o === 'string' ? o : o.status) || st;
     r.status = st; r.manual = !!o;
-    r.invNo = m ? m.no : (o && o.inv) || ''; r.invD = m ? m.d : '';
-    r.tat = m && st === 'BILLED' ? Math.max(0, m.dn - r.dn) : null;
+    const oo = o && typeof o === 'object' ? o : null, hd = !m && oo && st === 'BILLED' && /^\d{4}-\d{2}-\d{2}$/.test(oo.d || '') ? oo.d : '';   
+    r.invNo = m ? m.no : (o && o.inv) || ''; r.invD = m ? m.d : hd;
+    r.tat = m && st === 'BILLED' ? Math.max(0, m.dn - r.dn) : hd ? Math.max(0, dayNum(hd) - r.dn) : null;   
+    r.hand = !m && oo ? { by: String(oo.by || ''), at: String(oo.at || '') } : null;   
     r.age = st === 'UNBILLED' ? Math.max(0, asOn - r.dn) : null;
     r.bucket = r.age == null ? '' : bucketOf(r.age);
   }
@@ -2453,7 +2527,7 @@ function kpiUnb(rows, refShareVal) {
     { id: 1, name: 'DN billed % (value)', def: 'Billed DN value ÷ (billed + unbilled)', unit: '%', t: T.billedVal, a: base ? bv / base : 0 },
     { id: 2, name: 'Unbilled % (value)', def: 'Unbilled DN value ÷ (billed + unbilled), lower is better', unit: '%', t: T.unbVal, a: base ? uv / base : 0, low: true },
     { id: 3, name: 'DN billed % (count)', def: 'Billed DN ÷ (billed + unbilled DN)', unit: '%', t: T.billedCnt, a: (b.length + u.length) ? b.length / (b.length + u.length) : 0 },
-    { id: 4, name: 'Average billing TAT', def: 'Invoice date − DN date, billed DN with a matched invoice', unit: 'Days', t: T.tat, a: avgTat, low: true },
+    { id: 4, name: 'Average billing TAT', def: 'Invoice date − DN date, billed DN with a matched or marked invoice', unit: 'Days', t: T.tat, a: avgTat, low: true },
     { id: 5, name: `Billed within ${T.X} days`, def: 'Share of billed DN with TAT ≤ ' + T.X + ' days', unit: '%', t: T.within, a: within },
     { id: 6, name: `Unbilled older than ${T.Y} days`, def: 'Share of unbilled value older than ' + T.Y + ' days', unit: '%', t: T.old, a: old, low: true },
     { id: 7, name: 'Invoices with DN number', def: 'Invoices (excl. Others Internal) carrying a DN reference', unit: '%', t: T.dnref, a: refShareVal },
@@ -6512,7 +6586,7 @@ var NOWCLK = (function () {
  
 (function () {
 'use strict';
-const APP_VER = 'v11.13 · 29-Dec-2026';
+const APP_VER = 'v11.14 · 30-Dec-2026';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LK = 1e5;
@@ -6572,6 +6646,7 @@ function deltaHtml(ch) {
 
  
 const IC = {
+ pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
  trend:'<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>',
  truck:'<path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>',
  hourglass:'<path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/>',
@@ -8533,8 +8608,22 @@ const tvA = (cat, no, opt) => (tvOk() && no ? TV.link(S.co, cat, no, opt) : esc(
 const tvAs = (cat, text, billed) => (tvOk() ? TV.links(S.co, cat, text, billed ? { billed: billed } : null) : esc(text));
 const tvFirst = t => (tvOk() ? TV.firstNo(t) : '');
 function tvShut() { if (tvOk()) TV.close(); }   
+
+
+function billTip(r) {
+  if (!r.hand) return r.invNo || (r.manual ? 'Marked in DN Override' : '');
+  const a = [];
+  if (r.invNo || r.invD) a.push('Invoice ' + (r.invNo || '—') + (r.invD ? ' dt. ' + fD(r.invD) : ''));
+  a.push(r.hand.by ? 'Marked billed in the ERP by ' + r.hand.by + (r.hand.at ? ' on ' + fD(r.hand.at) : '') + ' (DN Override)' : 'Marked billed in DN Override');
+  return a.join('\n');
+}
+function billCell(r) {
+  const p = billPill(r);
+  if (r.status !== 'BILLED' || !r.hand || !(r.invNo || r.invD)) return p;
+  return p + `<span class="mb-hand">${ic('pen', 10, 2.6)}MARKED</span><span class="mb-invl">${esc(r.invNo || '—')}${r.invD ? ` <small>· ${fD(r.invD)}</small>` : ''}</span>`;
+}
 function billPill(r) {
-  if (r.status === 'BILLED') return `<span class="pill p-good" title="${esc(r.invNo || (r.manual ? 'Marked in DN Override' : ''))}">${ic('checkc', 12, 2.4)}Billed${r.tat != null ? ' · ' + r.tat + ' d' : r.manual ? ' · override' : ''}</span>`;
+  if (r.status === 'BILLED') return `<span class="pill p-good" title="${esc(billTip(r))}">${ic('checkc', 12, 2.4)}Billed${r.tat != null ? ' · ' + r.tat + ' d' : r.manual ? ' · override' : ''}</span>`;
   if (r.status === 'UNBILLED') return `<span class="pill p-warn">${ic('hourglass', 12, 2.4)}Unbilled · ${r.age} d</span>`;
   return `<span class="pill p-info">${ic('info', 12)}${esc(titleCase(r.status))}</span>`;
 }
@@ -8559,8 +8648,7 @@ function regBody() {
     chips = [['#E2F6F3', '#0D9488', 'truck', `DN · ${fN(N)}`, RL(sum(rs))], ['#E7F7EE', '#0F7A37', 'checkc', `Billed · ${fN(b.length)}`, RL(sum(b))], ['#FFF3DD', '#B45309', 'hourglass', `Unbilled · ${fN(u.length)}`, RL(sum(u))], ['#F1F4F8', '#475569', 'calendar', 'Latest DN', latest ? `${fD(
         latest.d)} · ${tvA('DN', latest.no)}` : '—']];
     head = '<th>DN NO. · DATE</th><th>PARTY · SITE / RO</th>' + (spOnD() ? spTh() : '') + '<th>SEG.</th><th>COMPANY</th><th>PRODUCT</th><th>UNIT</th><th class="r">VALUE (₹)</th><th>BILLING</th>' + rmkTh();
-    line = (r, k) => `<tr style="--d:${k * 18}ms"${rmkTrA(r)}><td class="two vno"><b>${tvA('DN', r.no, { billed: r.status === 'BILLED' ? tvFirst(r.invNo) : '' })}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${partyCell(r)}${spOnD() ? spTd(r.po) : ''}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod', r.prod)}</td><td>${esc(r.unit)}</td><td class="r"><b>${Ru(r.v)}</b></td><td>${billPill(
-        r)}</td>${rmkTd(r)}</tr>`;
+    line = (r, k) => `<tr style="--d:${k * 18}ms"${rmkTrA(r)}><td class="two vno"><b>${tvA('DN', r.no, { billed: r.status === 'BILLED' ? tvFirst(r.invNo) : '' })}</b>${rmkMini(r)}<small>${fD(r.d)}</small></td>${partyCell(r)}${spOnD() ? spTd(r.po) : ''}<td>${segTag(r.seg)}</td><td>${lnk('comp', r.comp)}</td><td>${lnk('prod', r.prod)}</td><td>${esc(r.unit)}</td><td class="r"><b>${Ru(r.v)}</b></td><td>${billCell(r)}</td>${rmkTd(r)}</tr>`;
   } else {
     const o60 = rs.filter(r => r.age > TARGETS.UNB.Y), oldest = rs.reduce((x, r) => (!x || r.age > x.age ? r : x), null), avg = N ? sumA(rs.map(r => r.age)) / N : 0;
     chips = [['#FFF3DD', '#B45309', 'hourglass', `Unbilled DN · ${fN(N)}`, RL(sum(rs))], ['#FDECEC', '#C2302F', 'alert', `Over ${TARGETS.UNB.Y} days · ${fN(o60.length)}`, RL(sum(o60))], ['#F1F4F8', '#475569', 'clock', 'Oldest DN', oldest ? `${oldest.age} days · ${fD(oldest.d)}` : '—'], ['#EEF4FF',
@@ -8585,7 +8673,7 @@ function pageReg() {
   const tabs = [['SALE', 'Sale invoices'], ['DN', 'Delivery notes'], ['UNB', 'Unbilled DN']].map(([k, n]) => `<button type="button" class="rtab rp${S.mod === k ? ' on' : ''}" data-mod="${k}" aria-pressed="${S.mod === k}" style="--c:${MOD[k].c};--c2:${MOD[k].c2}"><i></i>${n}<em>${fN(cnt[
       k])}</em></button>`).join('');
   const right = `${PERM.export ? `<button type="button" class="btn xl rp" id="xlsBtn">${ic('download', 16)}Export to Excel</button>` : ''}${GAS && PERM.drive ? `<button type="button" class="btn ghost rp" id="driveBtn">${ic('cloud', 16)}Save to Google Drive</button>` : ''}`;
-  const rnote = unb ? (CAN_EDIT ? 'Mark billed / Not billable saves to ' + (S.co === 'NGB' ? 'DN Override' : 'ERP Setting › DN Override') + ' and removes the DN everywhere' : S.co !== 'NGB' ? 'Billed = the DN number is written in a bill (Delivery Note No. & Date)' + (ovrOn() ? ' or marked in DN Override' : '') : isViewer() ? '' : 'Only editors can mark DN billed') : S.mod === 'SALE' ?
+  const rnote = unb ? (CAN_EDIT ? 'Mark billed / Not billable saves to ' + (S.co === 'NGB' ? 'DN Override' : 'ERP Setting › DN Override') + ' and removes the DN everywhere' : S.co !== 'NGB' ? 'Billed = the DN number is written in a bill (Delivery Note No. & Date)' + (ovrOn() ? ' or marked in DN Override' : '') : isViewer() ? '' : 'Mark billed: the main admin and the sub admins with MARK BILLED Yes') : S.mod === 'SALE' ?
       'Credit notes in red' : S.co !== 'NGB' ? 'Billing status from the DN numbers written in the bills' + (ovrOn() ? ' + DN Override' : '') : 'Billing status from invoices + DN Override';
   return pageHead('Register', `Every Sale invoice, DN and Unbilled DN for the current filters · search${PERM.export ? ', export' : ''}${CAN_EDIT ? ' or mark billed' : ''}`, right) + context() + `<div class="card">
     <div class="rtop"><div class="rtabs" role="group" aria-label="Register">${tabs}</div><span class="rnote">${rnote}</span></div>
@@ -8594,24 +8682,196 @@ function pageReg() {
           ''}>${n}</option>`).join('')}</select></label></div></div>
     <div id="regBody">${regBody()}</div></div>`;
 }
-function saveMark(no, status, txt, co) {
-  if (!no || MARKING) return;
-  if (!GAS) { toast('Marking works only inside the Google web app.', 'err'); return; }
+function saveMark(no, status, txt, co, invD, ui) {   
+  const bad = m => { if (ui) ui.bad(m); else toast(m, 'err'); };
+  if (!no) return;
+  if (MARKING) { if (ui) ui.bad('Another DN is being saved: try again in a moment.'); return; }
+  if (!GAS) { bad('Marking works only inside the Google web app.'); return; }
   co = co || S.co;    
-  const nr = CACHE[co] && CACHE[co].raw; if (!nr) return;    
-  MARKING = true; toast('Saving <b>' + esc(no) + '</b> to DN Override…', 'info', 0);
+  const nr = CACHE[co] && CACHE[co].raw; if (!nr) { if (ui) ui.bad('Reload the page (F5) and try again.'); return; }
+  const bill = status === 'BILLED', who = ADM.sub ? ADM.sub.name + ' (sub admin)' : 'Main admin';
+  MARKING = true; if (!ui) toast('Saving <b>' + esc(no) + '</b> to DN Override…', 'info', 0);
   gsr()
     .withSuccessHandler(() => {
       MARKING = false;
       nr.override = Object.assign({}, nr.override || {});
-      if (status === 'UNBILLED') delete nr.override[no]; else nr.override[no] = status;
-      MARK = null; if (S.co === co) { rebuild(); render(true); }
+      if (status === 'UNBILLED') delete nr.override[no];
+      else nr.override[no] = bill && invD ? { status: status, inv: txt, d: invD, by: who, at: mbToday() } : status;   
+      MARK = null; if (ui) ui.ok(); if (S.co === co) { rebuild(); render(true); }
       if (status === 'UNBILLED') toast('<b>' + esc(no) + '</b> is back in the unbilled list.', 'ok');
-      else toast('<b>' + esc(no) + '</b> marked ' + (status === 'BILLED' ? 'billed' : 'not billable') + ' and removed from the unbilled list (saved to DN Override). <button type="button" class="tbtn" data-mk="undo" data-no="' + esc(no) + '" data-mco="' + esc(co) + '">Undo</button>', 'ok', 15000);
+      else toast('<b>' + esc(no) + '</b> marked ' + (bill ? 'billed' + (invD ? ' · invoice <b>' + esc(txt) + '</b> dt. <b>' + fD(invD) + '</b>' : '') : 'not billable') + ' and removed from the unbilled list (saved to DN Override). <button type="button" class="tbtn" data-mk="undo" data-no="' + esc(no) + '" data-mco="' + esc(co) + '">Undo</button>', 'ok', 15000);
     })
-    .withFailureHandler(err => { MARKING = false; toast('Could not save <b>' + esc(no) + '</b>: ' + esc(err && err.message ? err.message : err) + '. Nothing was changed; try again.', 'err', 0); })
-    .markDnFromErp(no, status, status === 'BILLED' ? txt : '', status === 'BILLED' ? '' : txt, co);
+    .withFailureHandler(err => { MARKING = false; const m = err && err.message ? err.message : String(err); if (ui) ui.bad(m); else toast('Could not save <b>' + esc(no) + '</b>: ' + esc(m) + '. Nothing was changed; try again.', 'err', 0); })
+    .markDnFromErp(no, status, bill ? txt : '', bill ? '' : txt, co, bill ? (invD || '') : '');
 }
+
+
+
+
+const MB = { cur: null };
+const MB_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MB_MONL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const mbToday = () => new Date(Date.now() + 330 * 6e4).toISOString().slice(0, 10);
+const mbIso = (y, m, d) => y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
+const mbD4 = iso => { const [y, m, d] = iso.split('-'); return d + '-' + MB_MON[+m - 1] + '-' + y; };   
+ 
+function mbParse(s) {
+  s = String(s || '').trim(); if (!s) return '';
+  let y, m, d, x;
+  if ((x = /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})$/.exec(s))) { y = +x[1]; m = +x[2]; d = +x[3]; }
+  else if ((x = /^(\d{1,2})[-/. ](\d{1,2})[-/. ](\d{2}|\d{4})$/.exec(s))) { d = +x[1]; m = +x[2]; y = +x[3]; }
+  else if ((x = /^(\d{1,2})[-/. ]*([A-Za-z]{3,9})[-/., ]*(\d{2}|\d{4})$/.exec(s))) {
+    const w = x[2].toLowerCase(); d = +x[1]; y = +x[3];
+    m = MB_MONL.findIndex(n => n.toLowerCase().indexOf(w) === 0 || (w === 'sept' && n === 'September')) + 1;
+    if (!m) return null;
+  } else return null;
+  if (y < 100) y += 2000;
+  if (y < 2000 || y > 2099 || m < 1 || m > 12 || d < 1) return null;
+  const t = new Date(Date.UTC(y, m - 1, d));
+  return t.getUTCMonth() === m - 1 && t.getUTCDate() === d ? mbIso(y, m, d) : null;
+}
+function mbOpen(no, from) {
+  const r = MODEL && MODEL.dn.find(x => x.no === no), m = $('#mbModal'); if (!r || !m) return;
+  if (MARK) { MARK = null; renderRegBody(); }
+  MB.cur = { no: no, co: S.co, dn: r.d, r: r, tInv: false, tDate: false, bDate: false, cal: '', busy: false };
+  m.innerHTML = mbHtml(); m.hidden = false;
+  const i = $('#mbInv'); if (i) i.focus();
+}
+function mbHtml() {
+  const c = MB.cur, r = c.r, ngb = c.co === 'NGB', who = ADM.sub ? ADM.sub.name + ' (sub admin)' : 'Main admin';
+  const line = [fD(r.d), r.party, r.ro, r.comp, r.prod, Ru(r.v)].filter(x => x && x !== '—').join(' · ');
+  return `<div class="mback"></div><div class="mbox mb-box" role="dialog" aria-modal="true" aria-labelledby="mbTtl">`
+    + `<div class="mtop"><div class="mk">${ic('checkc', 14, 2.4)}MARK BILLED · UNBILLED DN</div><h2 id="mbTtl">${esc(c.no)}${billPill(r)}</h2><p>${esc(line)}</p>`
+    + `<button type="button" class="mclose rp" data-mb="x" aria-label="Close">${ic('x', 18, 2.4)}</button></div>`
+    + `<div class="mb-body"><div class="mb-grid">`
+    + `<div class="mb-f"><label class="mb-l" for="mbInv">INVOICE NO.<i>*</i></label><div class="mb-in" id="mbInvW">${ic('receipt', 18)}<input id="mbInv" type="text" maxlength="60" autocomplete="off" spellcheck="false" placeholder="${ngb ? 'e.g. NG/W/IN/26/91458' : 'As in Tally'}" aria-describedby="mbInvM"></div>`
+    + `<span class="mb-msg mb-h" id="mbInvM" aria-live="polite">The bill made for this DN, as in Tally</span></div>`
+    + `<div class="mb-f"><label class="mb-l" for="mbDate">INVOICE DATE<i>*</i></label><div class="mb-in" id="mbDateW"><input id="mbDate" type="text" maxlength="20" autocomplete="off" spellcheck="false" placeholder="dd-mm-yyyy" aria-describedby="mbDateM">`
+    + `<button type="button" class="mb-calb" data-mb="cal" aria-label="Pick the date from a calendar" aria-expanded="false">${ic('calendar', 16)}</button></div>`
+    + `<span class="mb-msg mb-h" id="mbDateM" aria-live="polite">From the DN date (${fD(r.d)}) to today</span><div id="mbCal"></div></div></div>`
+    + `<div class="mb-what">${ic('info', 17)}<div>After saving, this DN leaves the unbilled list everywhere: Unbilled DN, DN-Bill Report${ngb ? ', the dashboards and the CRM’s page' : ' and the dashboards'}. Delivery notes shows <b class="mb-gb">${ic('checkc', 13, 2.4)}Billed</b> with this invoice no. and date. Undo works for 15 seconds.</div></div>`
+    + `<div class="mb-err" id="mbErr" role="alert" hidden></div></div>`
+    + `<div class="mb-foot"><span class="mb-who" id="mbWho">${ic('user', 14)}Saved to ${ngb ? 'DN Override' : 'ERP Setting › DN Override'} as ${esc(who)} · ${fD(mbToday())}</span>`
+    + `<button type="button" class="btn ghost rp" data-mb="cancel">Cancel</button><button type="button" class="btn mb-save rp" id="mbSave" data-mb="save" disabled>${ic('check', 14, 2.6)}Mark billed</button></div></div>`;
+}
+function mbMsg(k, err, help, good) {
+  const w = $('#mb' + k + 'W'), m = $('#mb' + k + 'M'); if (!w || !m) return;
+  w.classList.toggle('bad', !!err); w.classList.toggle('good', !err && good);
+  const okLine = !err && good && k === 'Date';
+  m.className = 'mb-msg ' + (err ? 'mb-e' : okLine ? 'mb-ok' : 'mb-h');
+  m.innerHTML = err ? ic('alert', 14, 2.4) + esc(err) : (okLine ? ic('checkc', 13, 2.4) : '') + esc(help);
+}
+ 
+function mbCheck(force) {
+  const c = MB.cur, iv = $('#mbInv'), dv = $('#mbDate'); if (!c || !iv || !dv) return null;
+  if (force) { c.tInv = true; c.tDate = true; c.bDate = true; }
+  const inv = iv.value.trim(), raw = dv.value.trim(), d = mbParse(raw), today = mbToday();
+  let ei = '', ed = '', good = '';
+  if (!inv && (c.tInv || d)) ei = 'Write the invoice no.';   
+  if (d === null) { if (c.bDate || raw.length >= 8) ed = 'Not a real date: type dd-mm-yyyy or pick it from the calendar'; }
+  else if (!d) { if (c.tDate && c.bDate) ed = 'Write the invoice date (dd-mm-yyyy) or pick it from the calendar'; }
+  else if (d < c.dn) ed = 'The invoice date can’t be before the DN date (' + fD(c.dn) + ')';
+  else if (d > today) ed = 'The invoice date can’t be after today (' + fD(today) + ')';
+  else good = d;
+  const tat = good ? Math.round(dayNum(good) - dayNum(c.dn)) : null;
+  mbMsg('Inv', ei, 'The bill made for this DN, as in Tally', !!inv);
+  mbMsg('Date', ed, good ? (tat === 0 ? 'Billed the same day as the DN' : 'Billed ' + tat + ' day' + (tat === 1 ? '' : 's') + ' after the DN') : 'From the DN date (' + fD(c.dn) + ') to today', !!good);
+  const s = $('#mbSave'); if (s && !c.busy) s.disabled = !(inv && good);
+  return inv && good ? { inv: inv, d: good } : null;
+}
+function mbCalHtml() {
+  const c = MB.cur, today = mbToday(), sel = mbParse(($('#mbDate') || {}).value) || '', y = +c.cal.slice(0, 4), m = +c.cal.slice(5, 7);
+  const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), n = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  let g = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'].map(w => `<span class="wd">${w}</span>`).join('');
+  for (let i = 0; i < first; i++) g += '<span></span>';
+  for (let d = 1; d <= n; d++) {
+    const s = mbIso(y, m, d), off = s < c.dn || s > today;
+    g += `<button type="button" class="d${off ? ' off' : ''}${s === c.dn ? ' dn' : ''}${s === today ? ' today' : ''}${s === sel ? ' sel' : ''}" data-mbd="${s}"${off ? ' disabled' : ''} aria-label="${d} ${MB_MONL[m - 1]} ${y}${s === today ? ', today' : ''}"${s === sel ? ' aria-pressed="true"' : ''}>${d}</button>`;
+  }
+  return `<div class="mb-cal" role="group" aria-label="Pick the invoice date"><div class="mb-cal-h"><button type="button" data-mbm="-1"${c.cal > c.dn.slice(0, 7) ? '' : ' disabled'} aria-label="The month before">‹</button>`
+    + `<b>${MB_MONL[m - 1]} ${y}</b><button type="button" data-mbm="1"${c.cal < today.slice(0, 7) ? '' : ' disabled'} aria-label="The next month">›</button></div>`
+    + `<div class="mb-cal-g">${g}</div><div class="mb-cal-f"><i>Today</i><span>Days before the DN or after today can’t be picked</span></div></div>`;
+}
+function mbCal(open) {
+  const c = MB.cur, box = $('#mbCal'), cb = document.querySelector('#mbModal [data-mb="cal"]'); if (!c || !box) return;
+  if (open) {
+    const t = mbToday(), sel = mbParse(($('#mbDate') || {}).value);
+    let ym = (sel && sel >= c.dn && sel <= t ? sel : t).slice(0, 7);
+    if (ym < c.dn.slice(0, 7)) ym = c.dn.slice(0, 7);
+    c.cal = ym; box.innerHTML = mbCalHtml();
+  } else { c.cal = ''; box.innerHTML = ''; }
+  if (cb) cb.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function mbMonth(k) {
+  const c = MB.cur; if (!c || !c.cal) return;
+  let y = +c.cal.slice(0, 4), m = +c.cal.slice(5, 7) + k;
+  if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; }
+  c.cal = y + '-' + String(m).padStart(2, '0'); $('#mbCal').innerHTML = mbCalHtml();
+}
+function mbErr(msg) { const e = $('#mbErr'); if (e) { e.hidden = !msg; e.innerHTML = msg ? ic('alert', 14, 2.4) + esc(msg) : ''; } }
+function mbBusy(on) {
+  const c = MB.cur; if (!c) return; c.busy = on;
+  ['#mbInv', '#mbDate'].forEach(k => { const i = $(k); if (i) i.readOnly = on; });
+  document.querySelectorAll('#mbModal [data-mb="cancel"], #mbModal [data-mb="x"], #mbModal [data-mb="cal"]').forEach(b => { b.disabled = on; });
+  const s = $('#mbSave'); if (s) { s.innerHTML = on ? ic('refresh', 14, 2.4) + 'Saving…' : ic('check', 14, 2.6) + 'Mark billed'; s.disabled = on; }
+  if (!on) mbCheck();
+}
+function mbSave() {
+  const c = MB.cur; if (!c || c.busy) return;
+  const v = mbCheck(true);
+  if (!v) { const b = document.querySelector('#mbModal .mb-in.bad input'); if (b) b.focus(); return; }
+  if (c.cal) mbCal(false);
+  mbErr(''); mbBusy(true);
+  saveMark(c.no, 'BILLED', v.inv, c.co, v.d, { ok: () => mbClose(true), bad: m => { if (MB.cur !== c) return; mbBusy(false); mbErr('Not saved: ' + m); } });
+}
+function mbClose(quiet) {
+  const c = MB.cur; MB.cur = null;
+  const m = $('#mbModal'); if (m) { m.hidden = true; m.innerHTML = ''; }
+  if (c && !quiet) { const b = document.querySelector('#regBody [data-ov="BILLED"][data-no="' + CSS.escape(c.no) + '"]'); if (b) b.focus(); }
+}
+function mbClick(tg) {
+  const c = MB.cur; if (!c || !tg || !tg.closest || !tg.closest('#mbModal')) return false;
+  if (c.busy) return true;
+  if (tg.classList.contains('mback')) { mbClose(); return true; }
+  const b = tg.closest('[data-mb],[data-mbd],[data-mbm]');
+  if (!b || b.disabled) { if (c.cal && !tg.closest('#mbCal')) mbCal(false); return true; }   
+  if (b.dataset.mb === 'x' || b.dataset.mb === 'cancel') { mbClose(); return true; }
+  if (b.dataset.mb === 'cal') { mbCal(!c.cal); return true; }
+  if (b.dataset.mbm) { mbMonth(+b.dataset.mbm); return true; }
+  if (b.dataset.mbd) { const dv = $('#mbDate'); if (dv) { dv.value = mbD4(b.dataset.mbd); c.tDate = true; c.bDate = true; } mbCal(false); mbCheck(); if (dv) dv.focus(); return true; }
+  if (b.dataset.mb === 'save') { mbSave(); return true; }
+  return true;
+}
+function mbKey(e) {
+  const c = MB.cur; if (!c) return false;
+  if (e.key === 'Escape') { e.preventDefault(); if (c.busy) return true; if (c.cal) { mbCal(false); const d = $('#mbDate'); if (d) d.focus(); } else mbClose(); return true; }
+  if (e.key === 'Enter' && e.target && (e.target.id === 'mbInv' || e.target.id === 'mbDate')) { e.preventDefault(); mbSave(); return true; }
+  if (e.key === 'Tab') {   
+    const f = [...document.querySelectorAll('#mbModal .mb-box input, #mbModal .mb-box button')].filter(x => !x.disabled && x.offsetParent !== null);
+    const i = f.indexOf(document.activeElement);
+    if (f.length && e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (f.length && !e.shiftKey && (i < 0 || i === f.length - 1)) { e.preventDefault(); f[0].focus(); }
+  }
+  return true;   
+}
+function mbInput(e) {
+  const c = MB.cur, id = e.target && e.target.id; if (!c || (id !== 'mbInv' && id !== 'mbDate')) return false;
+  if (id === 'mbInv') c.tInv = true;
+  else {
+    c.tDate = true;
+    const d = mbParse(e.target.value);
+    if (c.cal && d && d >= c.dn && d <= mbToday()) { c.cal = d.slice(0, 7); $('#mbCal').innerHTML = mbCalHtml(); }
+  }
+  mbErr(''); mbCheck();
+  return true;
+}
+document.addEventListener('focusout', e => {   
+  const c = MB.cur, t = e.target; if (!c || !t || t.id !== 'mbDate') return;
+  const to = e.relatedTarget; if (to && to.closest && to.closest('#mbCal, [data-mb="cal"]')) return;   
+  c.bDate = true;
+  const d = mbParse(t.value); if (d) { t.value = mbD4(d); c.tDate = true; }
+  mbCheck();
+});
 
  
 
@@ -8972,6 +9232,7 @@ function modalUnb() {
 function modalVer() {
   const sk = RAW && RAW.targets && RAW.targets.skipped;
   const V = [
+    ['v11.14', '30-Dec-2026', 'Mark billed asks the invoice no. and the invoice date: in Unbilled DN, Mark billed (next to REMARKS) opens a popup with Invoice No. and Invoice Date (typed or from a calendar; not before the DN date, not after today); they are saved in DN Override next to the mark, and Delivery notes shows them under the Billed pill with the days from the DN. The main admin and every sub admin with MARK BILLED Yes see the buttons, on the website too. The NGB Target ERP CRM page shows the same.'],
     ['v11.13', '29-Dec-2026', 'Site and PO / PI / Call-up no.: the Sale Register, the Outstanding Bill Register and the DN tabs (Delivery notes, Unbilled DN) show the site of each bill or DN under the party and its PO / PI / call-up no. and date in a new column PO/PI/CALL-UP NO. · DATE, both read from the Tally voucher (Consignee, Order No.); search finds them and Export to Excel carries them. The NGB Target ERP CRM page shows the same.'],
     ['v11.12', '24-Dec-2026', 'Remarks as a chat with the CRMs: a REMARKS place on every row of the Outstanding Bill Register and the Advance Customer List too. A remark of a CRM comes to the bell of the admin and the sub admins, who answer in the same box; Work resolved (admin, sub admin or CRM) closes the work on both sides, the Resolved tab keeps it 30 days; a remark to a CRM makes that row blink on their page and shows in their bell. The NGB Target ERP CRM page writes to the same Remarks tab.'],
     ['v11.11', '19-Dec-2026', 'BG: a new module after Advance, named after the bank in Mail Settings › BG bank (ICICI BANK BG), with BG Dashboard, Expiry & Return, Analysis and BG Register, from the BG sheet (BG Analysis Dashboard › BG Master, only read). Click a BG no. for its popup with Open BG PDF. The admin and SEE ALL sub admins always see it; others only when they are in Mail Settings › Who can see BG (emails).'],
@@ -9422,7 +9683,7 @@ function osOpen() {
   if (AD.on) { AD.on = false; adSave(); if (AD_OK) ADV.closePop(); }   
   if (BG.on) { BG.on = false; bgSave(); if (BG_OK) BGV.closePop(); }   
   if (!OS.on) { OS.on = true; osSt().page = 'dash'; }
-  osSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
+  osSave(); MARK = null; rmkClose(); mbClose(true); S.modal = null; S.mstack = [];
   try { window.scrollTo(0, 0); } catch (e) {   }
   render();
   if (OS.data && !OS.load && Date.now() - OS.at > 15 * 60 * 1000) osLoad(true);
@@ -9677,7 +9938,7 @@ function adOpen() {
   if (OS.on) { OS.on = false; osSave(); if (OS_OK && OSV.closePop) OSV.closePop(); }   
   if (BG.on) { BG.on = false; bgSave(); if (BG_OK) BGV.closePop(); }   
   if (!AD.on) AD.on = true;
-  adSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
+  adSave(); MARK = null; rmkClose(); mbClose(true); S.modal = null; S.mstack = [];
   try { window.scrollTo(0, 0); } catch (e) {   }
   render();
   if (AD.data && !AD.load && Date.now() - AD.at > 15 * 60 * 1000) adLoad(true);
@@ -9940,7 +10201,7 @@ function bgOpen() {
   if (OS.on) { OS.on = false; osSave(); if (OS_OK && OSV.closePop) OSV.closePop(); }   
   if (AD.on) { AD.on = false; adSave(); if (AD_OK) ADV.closePop(); }   
   if (!BG.on) BG.on = true;
-  bgSave(); MARK = null; rmkClose(); S.modal = null; S.mstack = [];
+  bgSave(); MARK = null; rmkClose(); mbClose(true); S.modal = null; S.mstack = [];
   try { window.scrollTo(0, 0); } catch (e) {   }
   render();
   if (BG.data && !BG.load && Date.now() - BG.at > 15 * 60 * 1000) bgLoad(true);
@@ -10205,7 +10466,7 @@ function loadLate(co, ask, auto, soft) {
 function setCo(k) {
   if (!GAS || k === S.co) return;
   Object.assign(S, { co: k, seg: 'ALL', month: 'ALL', comp: 'ALL', prod: 'ALL', unit: 'ALL', q: '', pg: 1, sort: 'def', tm: null, modal: null, mstack: [] });
-  MARK = null; saveUi(); rmkClose();
+  MARK = null; saveUi(); rmkClose(); mbClose(true);
   if (osOn()) { osCo(k); return; }   
   if (adOn()) { adCo(k); return; }   
   if (bgOn()) { bgCo(k); return; }   
@@ -10244,6 +10505,7 @@ document.addEventListener('pointerleave', clearHover);
 document.addEventListener('click', e => {
   const tg = e.target;
   if (NOTE.open) { if (!inBell(tg)) noteClose(); else if (tg.closest('#bellPanel')) NOTE.pin = true; }
+  if (mbClick(tg)) return;   
   if (rmkClick(tg)) return;    
   if (tg.classList && tg.classList.contains('mback')) { closeModal(); return; }
   const ce = tg.closest('.chart');
@@ -10279,6 +10541,7 @@ document.addEventListener('click', e => {
     TLINK.url = ''; setTimeout(() => v9TLink(true), 2500);    
   }
   if (t.id === 'sortBtn') { S.sort = S.sort === 'rev' ? 'def' : 'rev'; S.pg = 1; renderRegBody(); return; }
+  if (t.dataset.ov === 'BILLED') { mbOpen(t.dataset.no, t); return; }   
   if (t.dataset.ov) { MARK = { no: t.dataset.no, status: t.dataset.ov, co: S.co }; renderRegBody(); const i = $('#mkInv'); if (i) i.focus(); return; }
   if (t.dataset.mk === 'cancel') { MARK = null; renderRegBody(); return; }
   if (t.dataset.mk === 'save') { const i = $('#mkInv'); if (MARK) saveMark(MARK.no, MARK.status, i ? i.value.trim() : '', MARK.co); return; }
@@ -10311,9 +10574,10 @@ document.addEventListener('change', e => {
   if (t.id === 'rowsSel') { S.size = +t.value; S.pg = 1; saveUi(); renderRegBody(); }
 });
 let qT;
-document.addEventListener('input', e => { if (e.target.id === 'rmkTa') { rmkCount(); return; } if (e.target.id === 'nbQ') { nbFilter(); return; } if (e.target.id === 'dbQ') { clearTimeout(qT); const v = e.target.value; qT = setTimeout(() => { DBS.q = v; DBS.pg = 1; renderDbBody(); }, 200); return; } if (e.target.id === 'regQ') { clearTimeout(qT); const v = e.target.value; qT = setTimeout(() => { S.q =
+document.addEventListener('input', e => { if (mbInput(e)) return; if (e.target.id === 'rmkTa') { rmkCount(); return; } if (e.target.id === 'nbQ') { nbFilter(); return; } if (e.target.id === 'dbQ') { clearTimeout(qT); const v = e.target.value; qT = setTimeout(() => { DBS.q = v; DBS.pg = 1; renderDbBody(); }, 200); return; } if (e.target.id === 'regQ') { clearTimeout(qT); const v = e.target.value; qT = setTimeout(() => { S.q =
     v; S.pg = 1; renderRegBody(); }, 200); } });
 document.addEventListener('keydown', e => {
+  if (mbKey(e)) return;   
   if (rmkKey(e)) return;    
   if (e.target.id === 'mkInv') {
     if (e.key === 'Enter') { e.preventDefault(); if (MARK) saveMark(MARK.no, MARK.status, e.target.value.trim(), MARK.co); }
@@ -10498,7 +10762,7 @@ function v9Clear() {
   document.body.classList.add('v9wait');
   const m = $('#main'); if (m) m.innerHTML = '';
   if (S.modal) { S.modal = null; S.mstack = []; const md = $('#modal'); if (md) { md.hidden = true; md.innerHTML = ''; } }
-  rmkClose(true); RMK.drafts = {}; RMK.fail = {}; RMK.told = false; RMK.busy = '';    
+  rmkClose(true); mbClose(true); MARKING = false; RMK.drafts = {}; RMK.fail = {}; RMK.told = false; RMK.busy = '';    
 }
 function v9SignOut(why) {
   if (ROLE === 'admin' && ADM.t) { admSignOut(why); return; }    
@@ -11582,7 +11846,7 @@ function railWide(on, by) {
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;
     const s = railEl(); if (!s || !s.classList.contains('wide')) return;
-    if (S.modal || NOTE.open || ($('#notePop') && !$('#notePop').hidden) || e.target.id === 'mkInv') return;    
+    if (S.modal || MB.cur || NOTE.open || ($('#notePop') && !$('#notePop').hidden) || e.target.id === 'mkInv') return;    
     railWide(false);
   }, true);
   const mq = () => { railWide(false); renderSide(); };
